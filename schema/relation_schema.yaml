@@ -1,0 +1,366 @@
+schema_version: '3.0'
+relations:
+  P1001:
+    label: applies to jurisdiction
+    description: 'the item (institution, law, public office, public register, etc)
+      or statement belongs to or has power over or applies to the value (a territorial
+      jurisdiction: a country, state, municipality, etc)'
+  P102:
+    label: member of political party
+    description: the political party of which a person is or has been a member or
+      otherwise affiliated
+  P1056:
+    label: product or material produced
+    description: material or product, including services, produced or provided by
+      an organization, industry, facility, or process
+  P108:
+    label: employer
+    description: person or organization for which the subject works or worked
+  P112:
+    label: founded by
+    description: founder or co-founder of this organization, religion, place or entity
+  P118:
+    label: league or competition
+    description: league or competition in which team or player has played, or in which
+      an event occurs
+  P1198:
+    label: unemployment rate
+    description: portion of a workforce population that is not employed
+  P123:
+    label: publisher
+    description: organization or person responsible for publishing a work, such as
+      a book, periodical, printed music, podcast, game or software
+  P127:
+    label: owned by
+    description: owner of the subject
+  P131:
+    label: located in the administrative territorial entity
+    description: the item is located on the territory of the following administrative
+      entity. Use "location" for specifying locations that are non-administrative places
+      and for items about events.
+  P1336:
+    label: territory claimed by
+    description: administrative divisions that claim control of a given area
+  P1344:
+    label: participant in
+    description: event in which a person, organization or creative work was/is a participant;
+      inverse of "participant".
+  P136:
+    label: genre
+    description: creative work's genre or an artist's field of work.
+  P1365:
+    label: replaces
+    description: person, state or item replaced. Use "follows" if the previous item was not replaced or
+      predecessor and successor are identical
+  P1366:
+    label: replaced by
+    description: other person or item which continues the item by replacing it in
+      its role. Use "followed by" if the item is not replaced nor identical,
+      but adds to the series (e.g. books in a series).
+  P137:
+    label: operator
+    description: person, profession, organization or entity that operates the equipment,
+      facility, or service
+  P1376:
+    label: capital of
+    description: country, state, department, canton or other administrative division
+      of which the municipality is the governmental seat
+  P140:
+    label: religion or worldview
+    description: religion of a person, organization or religious building, or associated
+      with this subject
+  P1412:
+    label: languages spoken, written or signed
+    description: language(s) that a person or a people speaks, writes or signs, including
+      the native language(s)
+  P1441:
+    label: present in work
+    description: this (fictional or fictionalized) entity, place, or person appears
+      in that work as part of the narration (use "part of" for works being part of other works)
+  P150:
+    label: contains the administrative territorial entity
+    description: (list of) direct subdivisions of an administrative territorial entity
+  P155:
+    label: follows
+    description: immediately prior item in a series of which the subject is a part,
+      preferably use as qualifier of "part of the series" [if the subject has replaced the preceding
+      item, e.g. political offices, use "replaces"]
+  P156:
+    label: followed by
+    description: immediately following item in a series of which the subject is a
+      part, preferably use as qualifier of "part of the series" [if the subject has been replaced,
+      e.g. political offices, use "replaced by"]
+  P159:
+    label: headquarters location
+    description: city or town where an organization's headquarters is or has been
+      situated. Use "location" qualifier for specific building
+  P161:
+    label: cast member
+    description: actor in the subject production [use "character role" and/or
+      "name of the character role" as qualifiers] [use "voice actor" for voice-only role] - 
+      [use "recorded participant" for non-fiction productions]
+  P162:
+    label: producer
+    description: person(s) who produced the film, musical work, theatrical production,
+      etc. (for film, this does not include executive producers, associate producers,
+      etc.) [for production company, use "production company", video games - use "developer"]
+  P166:
+    label: award received
+    description: award or recognition received by a person, organization or creative
+      work
+  P17:
+    label: country
+    description: sovereign state that this item is in (not to be used for human beings)
+  P170:
+    label: creator
+    description: maker of this creative work or other object (where no more specific
+      property exists)
+  P171:
+    label: parent taxon
+    description: closest parent taxon of the taxon in question
+  P172:
+    label: ethnic group
+    description: subject's ethnicity (consensus is that a VERY high standard of proof
+      is needed for this field to be used. In general this means 1) the subject claims
+      it themselves, or 2) it is widely agreed on by scholars, or 3) is fictional
+      and portrayed as such)
+  P175:
+    label: performer
+    description: actor, musician, band or other performer associated with this role
+      or musical work
+  P176:
+    label: manufacturer
+    description: (main or final) manufacturer or producer of this product
+  P178:
+    label: developer
+    description: organization or person that developed the item
+  P179:
+    label: part of the series
+    description: series which contains the subject
+  P19:
+    label: place of birth
+    description: most specific known birth location of a person, animal or fictional
+      character
+  P190:
+    label: twinned administrative body
+    description: twin towns, sister cities, twinned municipalities and other localities
+      that have a partnership or cooperative agreement, either legally or informally
+      acknowledged by their governments
+  P194:
+    label: legislative body
+    description: legislative body governing this entity; political institution with
+      elected representatives, such as a parliament/legislature or council
+  P20:
+    label: place of death
+    description: most specific known (e.g. city instead of country, or hospital instead
+      of city) death location of a person, animal or fictional character
+  P205:
+    label: basin country
+    description: country that have drainage to/from or border the body of water
+  P206:
+    label: located in or next to body of water
+    description: body of water on or next to which a place is located
+  P22:
+    label: father
+    description: male parent of the subject. For stepfather, use "stepparent"
+  P241:
+    label: military branch
+    description: branch to which this military unit, award, office, or person belongs,
+      e.g. Royal Navy
+  P25:
+    label: mother
+    description: female parent of the subject. For stepmother, use "stepparent"
+  P26:
+    label: spouse
+    description: the subject has the object as their spouse (husband, wife, partner,
+      etc.). Use "unmarried partner" for non-married companions
+  P264:
+    label: record label
+    description: brand and trademark associated with the marketing of subject music
+      recordings and music videos
+  P27:
+    label: country of citizenship
+    description: the object is a country that recognizes the subject as its citizen
+  P272:
+    label: production company
+    description: company that produced this film, audio or performing arts work
+  P276:
+    label: location
+    description: location of the object, structure or event; use "located in the administrative
+     territorial entity" to indicate the containing administrative entity,
+      or "located in/on physical feature" for geographic entities
+  P279:
+    label: subclass of
+    description: 'this item is a subclass (subset) of that item; ALL instances of
+      this item are instances of that item; different from "instance of", e.g.:
+      volcano is a subclass of mountain; Everest is an instance of mountain'
+  P30:
+    label: continent
+    description: continent of which the subject is a part
+  P31:
+    label: instance of
+    description: 'type to which this subject corresponds/belongs. Different from
+      "subclass of"; for example: K2 is an instance of mountain; volcano is a subclass
+      of mountain'
+  P3373:
+    label: sibling
+    description: the subject and the object have at least one common parent (brother,
+      sister, etc. including half-siblings); use "relative" for siblings-in-law
+      (brother-in-law, sister-in-law, etc.) and step-siblings (step-brothers, step-sisters,
+      etc.)
+  P35:
+    label: head of state
+    description: official with the highest formal authority in a country/state
+  P355:
+    label: child organization or unit
+    description: child organization/unit of a organization/unit; for companies, generally
+      a fully owned separate corp., see "business division"; opposite of "parent
+      org./unit"; use "instance of" to distinguish org. and org. unit
+  P36:
+    label: capital
+    description: seat of government of a country, province, state or other type of
+      administrative territorial entity
+  P361:
+    label: part of
+    description: object of which the subject is a part (if this subject is already
+      part of object A which is a part of object B, then please only make the subject
+      part of object A), inverse property of "has part"
+  P364:
+    label: original language of film or TV show
+    description: language in which a film or a performance work was originally created.
+      Deprecated for written works and songs; use "language of work or name" instead
+  P37:
+    label: official language
+    description: language designated as official by this item
+  P39:
+    label: position held
+    description: subject currently or formerly holds the object position or public
+      office
+  P40:
+    label: child
+    description: subject has object as child. Do not use for stepchildren—use "relative", 
+     qualified with "kinship to subject"
+  P400:
+    label: platform
+    description: platform for which a work was developed or released, or the specific
+      platform version of a software product
+  P403:
+    label: mouth of the watercourse
+    description: the body of water to which the watercourse drains
+  P449:
+    label: original broadcaster
+    description: network(s) or service(s) that originally broadcast a radio or television
+      program
+  P463:
+    label: member of
+    description: organization, club or musical group to which the subject belongs.
+      Do not use for membership in ethnic or social groups, nor for holding a political
+      position, such as a member of parliament (use "position held" for that)
+  P488:
+    label: chairperson
+    description: presiding member of an organization, group or body
+  P495:
+    label: country of origin
+    description: country of origin of this item (creative work, food, phrase, product,
+      etc.)
+  P50:
+    label: author
+    description: main creator(s) of a written work (use on works, not humans)
+  P527:
+    label: has part(s)
+    description: part of this subject; inverse property of "part of".
+  P54:
+    label: member of sports team
+    description: sports teams or clubs that the subject represents or represented
+  P551:
+    label: residence
+    description: the place where the person is or has been, resident
+  P569:
+    label: date of birth
+    description: date on which the subject was born
+  P57:
+    label: director
+    description: director(s) of film, TV-series, stageplay, video game or similar
+  P570:
+    label: date of death
+    description: date on which the subject died
+  P571:
+    label: inception
+    description: time when an entity begins to exist
+  P576:
+    label: dissolved, abolished or demolished date
+    description: point in time at which the subject (organisation, building) ceased
+      to exist
+  P577:
+    label: publication date
+    description: date or point in time when a work or product was first published
+      or released
+  P58:
+    label: screenwriter
+    description: person(s) who wrote the script for subject item
+  P580:
+    label: start time
+    description: time an entity begins to exist or a statement starts being valid
+  P582:
+    label: end time
+    description: moment when an entity ceases to exist and a statement stops being
+      entirely valid or no longer be true
+  P585:
+    label: point in time
+    description: date something took place, existed or a statement was true
+  P6:
+    label: head of government
+    description: head of the executive power of this town, city, municipality, state,
+      country, or other governmental body
+  P607:
+    label: participated in conflict
+    description: battles, wars or other military engagements in which the person or
+      item participated
+  P674:
+    label: characters
+    description: characters which appear in this item (like plays, operas, operettas,
+      books, comics, films, TV series, video games)
+  P676:
+    label: lyricist
+    description: author of song lyrics
+  P69:
+    label: educated at
+    description: educational institution attended by subject
+  P706:
+    label: located in/on physical feature
+    description: located on the specified (geo)physical feature. Should not be used
+      when the value is only political/administrative ("located in the administrative territorial entity")
+      Use "located in or next to body of water"for things in/on bodies of water.
+  P710:
+    label: participant
+    description: person, group of people or organization (object) that actively takes/took
+      part in an event or process (subject).
+  P737:
+    label: influenced by
+    description: the subject (person, idea, etc.) was influenced or inspired by this
+      object entity, e.g. "Heidegger was influenced by Aristotle"
+  P740:
+    label: location of formation
+    description: location where a group or organization was formed
+  P749:
+    label: parent organization or unit
+    description: parent organization or unit of an organization or unit, opposite
+      of "child organization or unit"; use "instance of" to distinguish organization
+      and organization unit
+  P800:
+    label: notable work
+    description: notable scientific, artistic or literary work, or other work of significance
+      among subject's works
+  P807:
+    label: separated from
+    description: subject was founded or started by separating from identified object
+  P840:
+    label: narrative location
+    description: the narrative of the work is set in this location
+  P86:
+    label: composer
+    description: person(s) who wrote the music [for lyricist, use "lyricist"]
+  P937:
+    label: work location
+    description: location where persons or organisations were actively participating
+      in employment, business or other work

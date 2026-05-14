@@ -1,0 +1,2078 @@
+====================================================================================================
+DOCUMENT: Berlin_movement
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+The Berlin movement was an anti - Semitic intellectual and political movement in the German Empire
+in the 1880s . The movement was a collection of unassociated individuals and organizations . The
+movement developed in the aftermath of the Panic of 1873 that led to a recession in the United
+States and parts of the western European economy . It assailed Jews and capitalism ; along with this
+critique it opposed liberalism and it represented a fear of social democracy . Finally , the
+movement came out of a racial conception of national identity on the part of the German middle class
+. The movement had several leaders . The journalist and author Otto Glagau led a journal , Der
+Kulturkämpfer , [ The Culture Warrior ] that propagated these ideas . The Lutheran theologian and
+politician , Adolf Stoecker , led the Christian Social Party . He was the only elected
+representative of the party in the Reichstag . The movement lost strength after the CSP 's losses in
+the 1887 elections . Additionally , the Chancellor Otto von Bismarck distanced himself from the
+party . The significance of the movement laid in its being the first anti - Semitic movement in
+modern Germany .
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (17 total):
+----------------------------------------------------------------------------------------------------
+1. Berlin movement [MISC]
+2. German Empire [LOC]
+3. 1880s [TIME]
+4. 1873 [TIME]
+5. United States [LOC]
+6. European [LOC]
+7. Jews [ORG]
+8. German [LOC]
+9. Otto Glagau [PER]
+10. Der Kulturkämpfer [MISC]
+11. Lutheran [ORG]
+12. Adolf Stoecker [PER]
+13. Christian Social Party [ORG]
+14. Reichstag [ORG]
+15. 1887 [TIME]
+16. Otto von Bismarck [PER]
+17. Germany [LOC]
+
+GOLD STANDARD TRIPLES (9 total):
+----------------------------------------------------------------------------------------------------
+1. (Otto Glagau) --[country of citizenship]--> (Germany)
+2. (Adolf Stoecker) --[member of political party]--> (Christian Social Party)
+3. (Adolf Stoecker) --[country of citizenship]--> (Germany)
+4. (Otto von Bismarck) --[country of citizenship]--> (German Empire)
+5. (Otto von Bismarck) --[country of citizenship]--> (Germany)
+6. (Der Kulturkämpfer) --[author]--> (Otto Glagau)
+7. (German Empire) --[replaced by]--> (Germany)
+8. (Germany) --[replaces]--> (German Empire)
+9. (Germany) --[follows]--> (German Empire)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-baseline-no-adapter
+Model: qwen3.5-9b-baseline-no-adapter | Iteration: 0
+Entity F1: 0.750 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (12 total):
+----------------------------------------------------------------------------------------------------
+1. Berlin movement [MISC]
+2. German Empire [ORG]
+3. 1880s [TIME]
+4. 1873 [NUM]
+5. United States [LOC]
+6. Otto Glagau [PER]
+7. Der Kulturkämpfer [MISC] (aliases: The Culture Warrior)
+8. Adolf Stoecker [PER]
+9. Christian Social Party [ORG] (aliases: CSP)
+10. Reichstag [ORG]
+11. 1887 [NUM]
+12. Otto von Bismarck [PER]
+
+✗ HALLUCINATED ENTITIES (not in gold) (3 total):
+----------------------------------------------------------------------------------------------------
+1. Panic of 1873 [MISC]
+2. western European [LOC]
+3. modern Germany [LOC]
+
+ MISSED ENTITIES (in gold, not extracted) (5 total):
+----------------------------------------------------------------------------------------------------
+1. European [LOC]
+2. Jews [ORG]
+3. German [LOC]
+4. Lutheran [ORG]
+5. Germany [LOC]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (18 total):
+----------------------------------------------------------------------------------------------------
+1. (Berlin movement) --[instance of]--> (movement)
+2. (Berlin movement) --[applies to jurisdiction]--> (German Empire)
+3. (Berlin movement) --[start time]--> (1880s)
+4. (Berlin movement) --[developed after]--> (Panic of 1873)
+5. (Panic of 1873) --[led to]--> (recession in the United States)
+6. (Panic of 1873) --[led to]--> (recession in western European economy)
+7. (Otto Glagau) --[led]--> (Der Kulturkämpfer)
+8. (Otto Glagau) --[occupation]--> (journalist)
+9. (Otto Glagau) --[occupation]--> (author)
+10. (Der Kulturkämpfer) --[alias]--> (The Culture Warrior)
+11. (Adolf Stoecker) --[led]--> (Christian Social Party)
+12. (Adolf Stoecker) --[occupation]--> (Lutheran theologian)
+13. (Adolf Stoecker) --[occupation]--> (politician)
+14. (Christian Social Party) --[member of]--> (Reichstag)
+15. (Christian Social Party) --[election result]--> (1887)
+16. (Otto von Bismarck) --[position held]--> (Chancellor)
+17. (Otto von Bismarck) --[distanced himself from]--> (Christian Social Party)
+18. (Berlin movement) --[located in]--> (modern Germany)
+
+ MISSED TRIPLES (in gold, not extracted) (9 total):
+----------------------------------------------------------------------------------------------------
+1. (Otto Glagau) --[country of citizenship]--> (Germany)
+2. (Adolf Stoecker) --[member of political party]--> (Christian Social Party)
+3. (Adolf Stoecker) --[country of citizenship]--> (Germany)
+4. (Otto von Bismarck) --[country of citizenship]--> (German Empire)
+5. (Otto von Bismarck) --[country of citizenship]--> (Germany)
+6. (Der Kulturkämpfer) --[author]--> (Otto Glagau)
+7. (German Empire) --[replaced by]--> (Germany)
+8. (Germany) --[replaces]--> (German Empire)
+9. (Germany) --[follows]--> (German Empire)
+
+ RELATION LABEL MISMATCHES (1 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Adolf Stoecker) --[led]--> (Christian Social Party)
+   GOLD: (Adolf Stoecker) --[member of political party]--> (Christian Social Party)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-kg-two-adapter
+Model: qwen3.5-9b-docred-kg-two-adapter-v2 | Iteration: 0
+Entity F1: 0.778 | Triple F1: 0.444
+====================================================================================================
+
+✓ MATCHED ENTITIES (14 total):
+----------------------------------------------------------------------------------------------------
+1. Berlin movement [MISC]
+2. German Empire [LOC]
+3. European [LOC]
+4. Jews [ORG]
+5. German [LOC]
+6. Otto Glagau [PER]
+7. Der Kulturkämpfer [MISC] (aliases: The Culture Warrior)
+8. Lutheran [ORG]
+9. Adolf Stoecker [PER]
+10. Christian Social Party [ORG]
+11. Reichstag [ORG]
+12. 1887 [TIME]
+13. Otto von Bismarck [PER]
+14. Germany [LOC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (5 total):
+----------------------------------------------------------------------------------------------------
+1. Semitic [ORG]
+2. the 1880s [TIME]
+3. Panic of 1873 [MISC]
+4. the United States [LOC]
+5. CSP [ORG]
+
+ MISSED ENTITIES (in gold, not extracted) (3 total):
+----------------------------------------------------------------------------------------------------
+1. 1880s [TIME]
+2. 1873 [TIME]
+3. United States [LOC]
+
+ MATCHED TRIPLES (4 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Otto Glagau) --[country of citizenship]--> (Germany)
+2. PRED: (Adolf Stoecker) --[member of political party]--> (Christian Social Party)
+3. PRED: (Adolf Stoecker) --[country of citizenship]--> (Germany)
+4. PRED: (Otto von Bismarck) --[country of citizenship]--> (Germany)
+
+ HALLUCINATED TRIPLES (not in gold) (5 total):
+----------------------------------------------------------------------------------------------------
+1. (Christian Social Party) --[country]--> (Germany)
+2. (Christian Social Party) --[chairperson]--> (Adolf Stoecker)
+3. (Reichstag) --[country]--> (Germany)
+4. (Reichstag) --[applies to jurisdiction]--> (Germany)
+5. (CSP) --[country]--> (Germany)
+
+ MISSED TRIPLES (in gold, not extracted) (5 total):
+----------------------------------------------------------------------------------------------------
+1. (Otto von Bismarck) --[country of citizenship]--> (German Empire)
+2. (Der Kulturkämpfer) --[author]--> (Otto Glagau)
+3. (German Empire) --[replaced by]--> (Germany)
+4. (Germany) --[replaces]--> (German Empire)
+5. (Germany) --[follows]--> (German Empire)
+
+
+
+====================================================================================================
+DOCUMENT: Bertel_Thorvaldsen
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+Bertel Thorvaldsen (; 19 November 1770 – 24 March 1844 ) was a Danish sculptor of international fame
+, who spent most of his life ( 1797–1838 ) in Italy . Thorvaldsen was born in Copenhagen into a
+Danish / Icelandic family of humble means , and was accepted to the Royal Danish Academy of Art when
+he was eleven years old . Working part - time with his father , who was a wood carver , Thorvaldsen
+won many honors and medals at the academy . He was awarded a stipend to travel to Rome and continue
+his education . In Rome , Thorvaldsen made a name for himself as a sculptor . Maintaining a large
+workshop in the city , he worked in a heroic neo - classicist style . His patrons resided all over
+Europe . Upon his return to Denmark in 1838 , Thorvaldsen was received as a national hero . The
+Thorvaldsen Museum was erected to house his works next to Christiansborg Palace . Thorvaldsen is
+buried within the courtyard of the museum . In his time , he was seen as the successor of master
+sculptor Antonio Canova . His strict adherence to classical norms has tended to estrange modern
+audiences . Among his more famous public monuments are the statues of Nicolaus Copernicus and Józef
+Poniatowski in Warsaw ; the statue of Maximilian I in Munich ; and the tomb monument of Pope Pius
+VII , the only work by a non - Catholic in St. Peter 's Basilica .
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (24 total):
+----------------------------------------------------------------------------------------------------
+1. Bertel Thorvaldsen [PER]
+2. 19 November 1770 [TIME]
+3. 24 March 1844 [TIME]
+4. Danish [LOC]
+5. 1797–1838 [TIME]
+6. Italy [LOC]
+7. Copenhagen [LOC]
+8. Icelandic [LOC]
+9. Royal Danish Academy of Art [ORG]
+10. eleven [NUM]
+11. Rome [LOC]
+12. Europe [LOC]
+13. 1838 [TIME]
+14. Thorvaldsen Museum [LOC]
+15. Christiansborg Palace [LOC]
+16. Antonio Canova [PER]
+17. Nicolaus Copernicus [PER]
+18. Józef Poniatowski [PER]
+19. Warsaw [LOC]
+20. Maximilian I [PER]
+21. Munich [LOC]
+22. Pope Pius VII [PER]
+23. Catholic [ORG]
+24. St. Peter 's Basilica [LOC]
+
+GOLD STANDARD TRIPLES (11 total):
+----------------------------------------------------------------------------------------------------
+1. (Royal Danish Academy of Art) --[country]--> (Danish)
+2. (Bertel Thorvaldsen) --[educated at]--> (Royal Danish Academy of Art)
+3. (Bertel Thorvaldsen) --[work location]--> (Rome)
+4. (Bertel Thorvaldsen) --[date of birth]--> (19 November 1770)
+5. (Bertel Thorvaldsen) --[date of death]--> (24 March 1844)
+6. (Bertel Thorvaldsen) --[place of birth]--> (Copenhagen)
+7. (Bertel Thorvaldsen) --[residence]--> (Copenhagen)
+8. (Bertel Thorvaldsen) --[country of citizenship]--> (Danish)
+9. (Copenhagen) --[country]--> (Danish)
+10. (Thorvaldsen Museum) --[country]--> (Danish)
+11. (Christiansborg Palace) --[country]--> (Danish)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-baseline-no-adapter
+Model: qwen3.5-9b-baseline-no-adapter | Iteration: 0
+Entity F1: 0.898 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (21 total):
+----------------------------------------------------------------------------------------------------
+1. Bertel Thorvaldsen [PER]
+2. 19 November 1770 [TIME]
+3. 24 March 1844 [TIME]
+4. 1797–1838 [TIME]
+5. Italy [LOC]
+6. Copenhagen [LOC]
+7. Icelandic [MISC]
+8. Royal Danish Academy of Art [ORG]
+9. eleven [NUM]
+10. Rome [LOC]
+11. Europe [LOC]
+12. 1838 [TIME]
+13. Thorvaldsen Museum [ORG]
+14. Christiansborg Palace [LOC]
+15. Antonio Canova [PER]
+16. Nicolaus Copernicus [PER]
+17. Józef Poniatowski [PER]
+18. Warsaw [LOC]
+19. Maximilian I [PER]
+20. Munich [LOC]
+21. Pope Pius VII [PER]
+
+✗ HALLUCINATED ENTITIES (not in gold) (3 total):
+----------------------------------------------------------------------------------------------------
+1. Danish [MISC]
+2. Denmark [LOC]
+3. St. Peter's Basilica [LOC]
+
+ MISSED ENTITIES (in gold, not extracted) (2 total):
+----------------------------------------------------------------------------------------------------
+1. Catholic [ORG]
+2. St. Peter 's Basilica [LOC]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (11 total):
+----------------------------------------------------------------------------------------------------
+1. (Royal Danish Academy of Art) --[country]--> (Danish)
+2. (Bertel Thorvaldsen) --[educated at]--> (Royal Danish Academy of Art)
+3. (Bertel Thorvaldsen) --[work location]--> (Rome)
+4. (Bertel Thorvaldsen) --[date of birth]--> (19 November 1770)
+5. (Bertel Thorvaldsen) --[date of death]--> (24 March 1844)
+6. (Bertel Thorvaldsen) --[place of birth]--> (Copenhagen)
+7. (Bertel Thorvaldsen) --[residence]--> (Copenhagen)
+8. (Bertel Thorvaldsen) --[country of citizenship]--> (Danish)
+9. (Copenhagen) --[country]--> (Danish)
+10. (Thorvaldsen Museum) --[country]--> (Danish)
+11. (Christiansborg Palace) --[country]--> (Danish)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-kg-two-adapter
+Model: qwen3.5-9b-docred-kg-two-adapter-v2 | Iteration: 0
+Entity F1: 0.939 | Triple F1: 0.145
+====================================================================================================
+
+✓ MATCHED ENTITIES (23 total):
+----------------------------------------------------------------------------------------------------
+1. Bertel Thorvaldsen [PER] (aliases: Thorvaldsen)
+2. 19 November 1770 [TIME]
+3. 24 March 1844 [TIME]
+4. Danish [LOC]
+5. 1797–1838 [TIME]
+6. Italy [LOC]
+7. Copenhagen [LOC]
+8. Icelandic [LOC]
+9. Royal Danish Academy of Art [ORG]
+10. Rome [LOC]
+11. Europe [LOC]
+12. 1838 [TIME]
+13. Thorvaldsen Museum [LOC]
+14. Christiansborg Palace [LOC]
+15. Antonio Canova [PER]
+16. Nicolaus Copernicus [PER]
+17. Józef Poniatowski [PER]
+18. Warsaw [LOC]
+19. Maximilian I [PER]
+20. Munich [LOC]
+21. Pope Pius VII [PER]
+22. Catholic [ORG]
+23. St. Peter 's Basilica [LOC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (2 total):
+----------------------------------------------------------------------------------------------------
+1. eleven years [TIME]
+2. Denmark [LOC]
+
+ MISSED ENTITIES (in gold, not extracted) (1 total):
+----------------------------------------------------------------------------------------------------
+1. eleven [NUM]
+
+ MATCHED TRIPLES (4 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Bertel Thorvaldsen) --[date of birth]--> (19 November 1770)
+2. PRED: (Bertel Thorvaldsen) --[date of death]--> (24 March 1844)
+3. PRED: (Bertel Thorvaldsen) --[place of birth]--> (Copenhagen)
+4. PRED: (Bertel Thorvaldsen) --[educated at]--> (Royal Danish Academy of Art)
+
+ HALLUCINATED TRIPLES (not in gold) (40 total):
+----------------------------------------------------------------------------------------------------
+1. (Bertel Thorvaldsen) --[country of citizenship]--> (Denmark)
+2. (Bertel Thorvaldsen) --[languages spoken, written or signed]--> (Danish)
+3. (Bertel Thorvaldsen) --[languages spoken, written or signed]--> (Icelandic)
+4. (Copenhagen) --[country]--> (Denmark)
+5. (Royal Danish Academy of Art) --[country]--> (Denmark)
+6. (Denmark) --[contains the administrative territorial entity]--> (Copenhagen)
+7. (Denmark) --[official language]--> (Danish)
+8. (Denmark) --[official language]--> (Icelandic)
+9. (St. Peter 's Basilica) --[country]--> (Italy)
+10. (St. Peter 's Basilica) --[located in the administrative territorial entity]--> (Rome)
+11. (St. Peter 's Basilica) --[located in the administrative territorial entity]--> (Italy)
+12. (St. Peter 's Basilica) --[part of]--> (Rome)
+13. (St. Peter 's Basilica) --[part of]--> (Italy)
+14. (Rome) --[country]--> (Italy)
+15. (Rome) --[located in the administrative territorial entity]--> (Italy)
+16. (Rome) --[continent]--> (Europe)
+17. (Rome) --[part of]--> (Italy)
+18. (Rome) --[part of]--> (Europe)
+19. (Italy) --[contains the administrative territorial entity]--> (Rome)
+20. (Italy) --[continent]--> (Europe)
+21. (Italy) --[part of]--> (Europe)
+22. (Europe) --[has part(s)]--> (Italy)
+23. (Europe) --[has part(s)]--> (Denmark)
+24. (Denmark) --[continent]--> (Europe)
+25. (Denmark) --[part of]--> (Europe)
+26. (Thorvaldsen Museum) --[country]--> (Denmark)
+27. (Christiansborg Palace) --[country]--> (Denmark)
+28. (Antonio Canova) --[country of citizenship]--> (Italy)
+29. (Antonio Canova) --[country]--> (Italy)
+30. (Antonio Canova) --[country of citizenship]--> (Denmark)
+31. (Antonio Canova) --[country]--> (Denmark)
+32. (Nicolaus Copernicus) --[country of citizenship]--> (Denmark)
+33. (Nicolaus Copernicus) --[country]--> (Denmark)
+34. (Józef Poniatowski) --[country of citizenship]--> (Denmark)
+35. (Józef Poniatowski) --[country]--> (Denmark)
+36. (Maximilian I) --[country of citizenship]--> (Denmark)
+37. (Maximilian I) --[country]--> (Denmark)
+38. (Pope Pius VII) --[country of citizenship]--> (Italy)
+39. (Pope Pius VII) --[country]--> (Italy)
+40. (Pope Pius VII) --[religion or worldview]--> (Catholic)
+
+ MISSED TRIPLES (in gold, not extracted) (7 total):
+----------------------------------------------------------------------------------------------------
+1. (Royal Danish Academy of Art) --[country]--> (Danish)
+2. (Bertel Thorvaldsen) --[work location]--> (Rome)
+3. (Bertel Thorvaldsen) --[residence]--> (Copenhagen)
+4. (Bertel Thorvaldsen) --[country of citizenship]--> (Danish)
+5. (Copenhagen) --[country]--> (Danish)
+6. (Thorvaldsen Museum) --[country]--> (Danish)
+7. (Christiansborg Palace) --[country]--> (Danish)
+
+ RELATION LABEL MISMATCHES (1 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Bertel Thorvaldsen) --[languages spoken, written or signed]--> (Danish)
+   GOLD: (Bertel Thorvaldsen) --[country of citizenship]--> (Danish)
+
+
+
+====================================================================================================
+DOCUMENT: Department_of_Defence_(Australia)
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+The Department of Defence is a department of the Government of Australia charged with the
+responsibility to defend Australia and its national interests . Along with the Australian Defence
+Force ( ADF ) , it forms part of the Australian Defence Organisation ( ADO ) and is accountable to
+the Commonwealth Parliament , on behalf of the Australian people , for the efficiency and
+effectiveness with which it carries out the Government 's defence policy . The head of the
+Department , who leads it on a daily basis , is the Secretary of the Department of Defence ( SECDEF
+) , currently Greg Moriarty . The Secretary reports to the Minister of Defence , currently The Hon .
+Christopher Pyne MP , following appointment by Prime Minister Scott Morrison in August 2018 .
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (11 total):
+----------------------------------------------------------------------------------------------------
+1. Department of Defence [ORG]
+2. Government of Australia [ORG]
+3. Australia [LOC]
+4. Australian Defence Force [ORG]
+5. Australian Defence Organisation [ORG]
+6. Commonwealth Parliament [ORG]
+7. Australian [LOC]
+8. Greg Moriarty [PER]
+9. Christopher Pyne MP [PER]
+10. Scott Morrison [PER]
+11. August 2018 [TIME]
+
+GOLD STANDARD TRIPLES (19 total):
+----------------------------------------------------------------------------------------------------
+1. (Department of Defence) --[country]--> (Australia)
+2. (Department of Defence) --[parent organization or unit]--> (Australian Defence Organisation)
+3. (Department of Defence) --[part of]--> (Government of Australia)
+4. (Australia) --[head of government]--> (Scott Morrison)
+5. (Australian Defence Force) --[country]--> (Australia)
+6. (Australian Defence Force) --[parent organization or unit]--> (Australian Defence Organisation)
+7. (Australian Defence Organisation) --[child organization or unit]--> (Department of Defence)
+8. (Australian Defence Organisation) --[has part(s)]--> (Department of Defence)
+9. (Australian Defence Organisation) --[country]--> (Australia)
+10. (Australian Defence Organisation) --[child organization or unit]--> (Australian Defence Force)
+11. (Australian Defence Organisation) --[has part(s)]--> (Australian Defence Force)
+12. (Commonwealth Parliament) --[country]--> (Australia)
+13. (Greg Moriarty) --[country of citizenship]--> (Australia)
+14. (Scott Morrison) --[country of citizenship]--> (Australia)
+15. (Government of Australia) --[country]--> (Australia)
+16. (Christopher Pyne MP) --[country of citizenship]--> (Australia)
+17. (Australia) --[legislative body]--> (Commonwealth Parliament)
+18. (Commonwealth Parliament) --[applies to jurisdiction]--> (Australia)
+19. (Government of Australia) --[applies to jurisdiction]--> (Australia)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-baseline-no-adapter
+Model: qwen3.5-9b-baseline-no-adapter | Iteration: 0
+Entity F1: 0.783 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (9 total):
+----------------------------------------------------------------------------------------------------
+1. Department of Defence [ORG]
+2. Government of Australia [ORG]
+3. Australia [LOC]
+4. Australian Defence Force [ORG] (aliases: ADF)
+5. Australian Defence Organisation [ORG] (aliases: ADO)
+6. Commonwealth Parliament [ORG]
+7. Greg Moriarty [PER]
+8. Scott Morrison [PER]
+9. August 2018 [TIME]
+
+✗ HALLUCINATED ENTITIES (not in gold) (3 total):
+----------------------------------------------------------------------------------------------------
+1. Secretary of the Department of Defence [PER] (aliases: SECDEF)
+2. Minister of Defence [PER]
+3. The Hon. Christopher Pyne MP [PER]
+
+ MISSED ENTITIES (in gold, not extracted) (2 total):
+----------------------------------------------------------------------------------------------------
+1. Australian [LOC]
+2. Christopher Pyne MP [PER]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (15 total):
+----------------------------------------------------------------------------------------------------
+1. (Department of Defence) --[member of]--> (Government of Australia)
+2. (Department of Defence) --[located in the administrative territorial entity]--> (Australia)
+3. (Department of Defence) --[part of]--> (Australian Defence Organisation)
+4. (Department of Defence) --[part of]--> (Australian Defence Force)
+5. (Department of Defence) --[accountable to]--> (Commonwealth Parliament)
+6. (Secretary of the Department of Defence) --[employer]--> (Department of Defence)
+7. (Greg Moriarty) --[position held]--> (Secretary of the Department of Defence)
+8. (Greg Moriarty) --[employer]--> (Department of Defence)
+9. (Secretary of the Department of Defence) --[reports to]--> (Minister of Defence)
+10. (The Hon. Christopher Pyne MP) --[position held]--> (Minister of Defence)
+11. (The Hon. Christopher Pyne MP) --[employer]--> (Department of Defence)
+12. (The Hon. Christopher Pyne MP) --[appointed by]--> (Scott Morrison)
+13. (Scott Morrison) --[position held]--> (Prime Minister)
+14. (Scott Morrison) --[appointed]--> (The Hon. Christopher Pyne MP)
+15. (The Hon. Christopher Pyne MP) --[appointed]--> (August 2018)
+
+ MISSED TRIPLES (in gold, not extracted) (19 total):
+----------------------------------------------------------------------------------------------------
+1. (Department of Defence) --[country]--> (Australia)
+2. (Department of Defence) --[parent organization or unit]--> (Australian Defence Organisation)
+3. (Department of Defence) --[part of]--> (Government of Australia)
+4. (Australia) --[head of government]--> (Scott Morrison)
+5. (Australian Defence Force) --[country]--> (Australia)
+6. (Australian Defence Force) --[parent organization or unit]--> (Australian Defence Organisation)
+7. (Australian Defence Organisation) --[child organization or unit]--> (Department of Defence)
+8. (Australian Defence Organisation) --[has part(s)]--> (Department of Defence)
+9. (Australian Defence Organisation) --[country]--> (Australia)
+10. (Australian Defence Organisation) --[child organization or unit]--> (Australian Defence Force)
+11. (Australian Defence Organisation) --[has part(s)]--> (Australian Defence Force)
+12. (Commonwealth Parliament) --[country]--> (Australia)
+13. (Greg Moriarty) --[country of citizenship]--> (Australia)
+14. (Scott Morrison) --[country of citizenship]--> (Australia)
+15. (Government of Australia) --[country]--> (Australia)
+16. (Christopher Pyne MP) --[country of citizenship]--> (Australia)
+17. (Australia) --[legislative body]--> (Commonwealth Parliament)
+18. (Commonwealth Parliament) --[applies to jurisdiction]--> (Australia)
+19. (Government of Australia) --[applies to jurisdiction]--> (Australia)
+
+ RELATION LABEL MISMATCHES (3 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Department of Defence) --[member of]--> (Government of Australia)
+   GOLD: (Department of Defence) --[part of]--> (Government of Australia)
+2. PRED: (Department of Defence) --[located in the administrative territorial entity]--> (Australia)
+   GOLD: (Department of Defence) --[country]--> (Australia)
+3. PRED: (Department of Defence) --[part of]--> (Australian Defence Organisation)
+   GOLD: (Department of Defence) --[parent organization or unit]--> (Australian Defence Organisation)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-kg-two-adapter
+Model: qwen3.5-9b-docred-kg-two-adapter-v2 | Iteration: 0
+Entity F1: 0.769 | Triple F1: 0.564
+====================================================================================================
+
+✓ MATCHED ENTITIES (9 total):
+----------------------------------------------------------------------------------------------------
+1. Government of Australia [ORG]
+2. Australia [LOC]
+3. Australian Defence Force [ORG] (aliases: ADF)
+4. Australian Defence Organisation [ORG] (aliases: ADO)
+5. Commonwealth Parliament [ORG]
+6. Australian [LOC]
+7. Greg Moriarty [PER]
+8. Scott Morrison [PER]
+9. August 2018 [TIME]
+
+✗ HALLUCINATED ENTITIES (not in gold) (5 total):
+----------------------------------------------------------------------------------------------------
+1. Department of Defence [ORG]
+2. SECDEF [MISC]
+3. Minister of Defence [MISC]
+4. Hon [MISC]
+5. Christopher Pyne [PER]
+
+ MISSED ENTITIES (in gold, not extracted) (1 total):
+----------------------------------------------------------------------------------------------------
+1. Christopher Pyne MP [PER]
+
+ MATCHED TRIPLES (11 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Government of Australia) --[country]--> (Australia)
+2. PRED: (Government of Australia) --[applies to jurisdiction]--> (Australia)
+3. PRED: (Australia) --[head of government]--> (Scott Morrison)
+4. PRED: (Australian Defence Force) --[country]--> (Australia)
+5. PRED: (Australian Defence Organisation) --[country]--> (Australia)
+6. PRED: (Australian Defence Organisation) --[has part(s)]--> (Australian Defence Force)
+7. PRED: (Commonwealth Parliament) --[country]--> (Australia)
+8. PRED: (Commonwealth Parliament) --[applies to jurisdiction]--> (Australia)
+9. PRED: (Department of Defence) --[country]--> (Australia)
+10. PRED: (Scott Morrison) --[country of citizenship]--> (Australia)
+11. PRED: (Greg Moriarty) --[country of citizenship]--> (Australia)
+
+ HALLUCINATED TRIPLES (not in gold) (9 total):
+----------------------------------------------------------------------------------------------------
+1. (Australian Defence Force) --[part of]--> (Australian Defence Organisation)
+2. (Department of Defence) --[part of]--> (Australian Defence Organisation)
+3. (Department of Defence) --[country]--> (Australia)
+4. (Department of Defence) --[part of]--> (Australian Defence Organisation)
+5. (Scott Morrison) --[country of citizenship]--> (Australian)
+6. (Greg Moriarty) --[country of citizenship]--> (Australian)
+7. (Christopher Pyne) --[country of citizenship]--> (Australia)
+8. (Christopher Pyne) --[country of citizenship]--> (Australian)
+9. (Australian) --[head of government]--> (Scott Morrison)
+
+ MISSED TRIPLES (in gold, not extracted) (8 total):
+----------------------------------------------------------------------------------------------------
+1. (Department of Defence) --[parent organization or unit]--> (Australian Defence Organisation)
+2. (Department of Defence) --[part of]--> (Government of Australia)
+3. (Australian Defence Force) --[parent organization or unit]--> (Australian Defence Organisation)
+4. (Australian Defence Organisation) --[child organization or unit]--> (Department of Defence)
+5. (Australian Defence Organisation) --[has part(s)]--> (Department of Defence)
+6. (Australian Defence Organisation) --[child organization or unit]--> (Australian Defence Force)
+7. (Christopher Pyne MP) --[country of citizenship]--> (Australia)
+8. (Australia) --[legislative body]--> (Commonwealth Parliament)
+
+ RELATION LABEL MISMATCHES (2 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Australian Defence Force) --[part of]--> (Australian Defence Organisation)
+   GOLD: (Australian Defence Force) --[parent organization or unit]--> (Australian Defence Organisation)
+2. PRED: (Department of Defence) --[part of]--> (Australian Defence Organisation)
+   GOLD: (Department of Defence) --[parent organization or unit]--> (Australian Defence Organisation)
+
+
+
+====================================================================================================
+DOCUMENT: Ice_giant
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+An ice giant is a giant planet composed mainly of elements heavier than hydrogen and helium , such
+as oxygen , carbon , nitrogen , and sulfur . There are two known ice giants in the Solar System :
+Uranus and Neptune . In astrophysics and planetary science the term " ices " refers to volatile
+chemical compounds with freezing points above about 100   K , such as water , ammonia , or methane ,
+with freezing points of 273   K , 195   K , and 91   K , respectively ( see Volatiles ) . In the
+1990s , it was realized that Uranus and Neptune are a distinct class of giant planet , separate from
+the other giant planets , Jupiter and Saturn . They have become known as ice giants . Their
+constituent compounds were solids when they were primarily incorporated into the planets during
+their formation , either directly in the form of ices or trapped in water ice . Today , very little
+of the water in Uranus and Neptune remains in the form of ice . Instead , water primarily exists as
+supercritical fluid at the temperatures and pressures within them . Ice giants consist of only about
+20 % hydrogen and helium in mass , as opposed to the Solar System 's gas giants , Jupiter and Saturn
+, which are both more than 90 % hydrogen and helium in mass .
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (13 total):
+----------------------------------------------------------------------------------------------------
+1. two [NUM]
+2. Solar System [MISC]
+3. Uranus [LOC]
+4. Neptune [LOC]
+5. 100   K [NUM]
+6. 273   K [NUM]
+7. 195   K [NUM]
+8. 91   K [NUM]
+9. the 1990s [TIME]
+10. Jupiter [LOC]
+11. Saturn [LOC]
+12. 20 % [NUM]
+13. 90% [NUM]
+
+GOLD STANDARD TRIPLES (8 total):
+----------------------------------------------------------------------------------------------------
+1. (Solar System) --[has part(s)]--> (Neptune)
+2. (Solar System) --[has part(s)]--> (Jupiter)
+3. (Solar System) --[has part(s)]--> (Saturn)
+4. (Solar System) --[has part(s)]--> (Uranus)
+5. (Neptune) --[part of]--> (Solar System)
+6. (Jupiter) --[part of]--> (Solar System)
+7. (Saturn) --[part of]--> (Solar System)
+8. (Uranus) --[part of]--> (Solar System)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-baseline-no-adapter
+Model: qwen3.5-9b-baseline-no-adapter | Iteration: 0
+Entity F1: 0.800 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (10 total):
+----------------------------------------------------------------------------------------------------
+1. Uranus [LOC]
+2. Neptune [LOC]
+3. Solar System [LOC]
+4. Jupiter [LOC]
+5. Saturn [LOC]
+6. 20 % [NUM]
+7. 100 K [NUM]
+8. 273 K [NUM]
+9. 195 K [NUM]
+10. 91 K [NUM]
+
+✗ HALLUCINATED ENTITIES (not in gold) (2 total):
+----------------------------------------------------------------------------------------------------
+1. 1990s [TIME]
+2. 90 % [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (3 total):
+----------------------------------------------------------------------------------------------------
+1. two [NUM]
+2. the 1990s [TIME]
+3. 90% [NUM]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (8 total):
+----------------------------------------------------------------------------------------------------
+1. (Solar System) --[has part(s)]--> (Neptune)
+2. (Solar System) --[has part(s)]--> (Jupiter)
+3. (Solar System) --[has part(s)]--> (Saturn)
+4. (Solar System) --[has part(s)]--> (Uranus)
+5. (Neptune) --[part of]--> (Solar System)
+6. (Jupiter) --[part of]--> (Solar System)
+7. (Saturn) --[part of]--> (Solar System)
+8. (Uranus) --[part of]--> (Solar System)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-kg-two-adapter
+Model: qwen3.5-9b-docred-kg-two-adapter-v2 | Iteration: 0
+Entity F1: 0.889 | Triple F1: 0.667
+====================================================================================================
+
+✓ MATCHED ENTITIES (12 total):
+----------------------------------------------------------------------------------------------------
+1. two [NUM]
+2. Solar System [LOC]
+3. Uranus [LOC]
+4. Neptune [LOC]
+5. 100   K [NUM]
+6. 273   K [NUM]
+7. 195   K [NUM]
+8. 91   K [NUM]
+9. the 1990s [TIME]
+10. Jupiter [LOC]
+11. Saturn [LOC]
+12. 20 % [NUM]
+
+✗ HALLUCINATED ENTITIES (not in gold) (2 total):
+----------------------------------------------------------------------------------------------------
+1. Volatiles [MISC]
+2. 90 % [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (1 total):
+----------------------------------------------------------------------------------------------------
+1. 90% [NUM]
+
+ MATCHED TRIPLES (4 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Uranus) --[part of]--> (Solar System)
+2. PRED: (Neptune) --[part of]--> (Solar System)
+3. PRED: (Jupiter) --[part of]--> (Solar System)
+4. PRED: (Saturn) --[part of]--> (Solar System)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (4 total):
+----------------------------------------------------------------------------------------------------
+1. (Solar System) --[has part(s)]--> (Neptune)
+2. (Solar System) --[has part(s)]--> (Jupiter)
+3. (Solar System) --[has part(s)]--> (Saturn)
+4. (Solar System) --[has part(s)]--> (Uranus)
+
+
+
+====================================================================================================
+DOCUMENT: Paul_Kocher
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+Paul Carl Kocher ( born June 11 , 1973 ) is an American cryptographer and cryptography consultant ,
+currently the president and chief scientist of Cryptography Research , Inc. Among his most
+significant achievements are the development of timing attacks that can break implementations of RSA
+, DSA and fixed - exponent Diffie – Hellman that operate in non - constant time , as well as the co
+- development of power analysis and differential power analysis . He also contributed to the design
+of Deep Crack , a DES brute - force key search machine . He was one of the architects of the Secure
+Sockets Layer ( SSL ) 3.0 protocol , a cryptographic protocol for secure communications on the
+Internet . Kocher grew up in Oregon . He received a bachelor 's degree in biology from Stanford
+University in 1991 , where he worked part - time with Martin Hellman . Kocher was elected to the
+U.S. National Academy of Engineering in 2009 for his contributions to cryptography and Internet
+security .
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (16 total):
+----------------------------------------------------------------------------------------------------
+1. Paul Carl Kocher [PER]
+2. June 11 , 1973 [TIME]
+3. American [LOC]
+4. Cryptography Research, Inc. [ORG]
+5. RSA [MISC]
+6. DSA [MISC]
+7. Diffie – Hellman [MISC]
+8. Deep Crack [MISC]
+9. DES [MISC]
+10. Secure Sockets Layer ( SSL ) 3.0 protocol [MISC]
+11. Oregon [LOC]
+12. Stanford University [ORG]
+13. 1991 [TIME]
+14. Martin Hellman [PER]
+15. U.S. National Academy of Engineering [ORG]
+16. 2009 [TIME]
+
+GOLD STANDARD TRIPLES (4 total):
+----------------------------------------------------------------------------------------------------
+1. (Paul Carl Kocher) --[educated at]--> (Stanford University)
+2. (Paul Carl Kocher) --[member of]--> (U.S. National Academy of Engineering)
+3. (Martin Hellman) --[employer]--> (Stanford University)
+4. (U.S. National Academy of Engineering) --[country]--> (American)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-baseline-no-adapter
+Model: qwen3.5-9b-baseline-no-adapter | Iteration: 0
+Entity F1: 0.788 | Triple F1: 0.182
+====================================================================================================
+
+✓ MATCHED ENTITIES (13 total):
+----------------------------------------------------------------------------------------------------
+1. Paul Carl Kocher [PER]
+2. Cryptography Research [ORG] (aliases: Cryptography Research, Inc.)
+3. RSA [MISC]
+4. DSA [MISC]
+5. Diffie – Hellman [MISC]
+6. Deep Crack [MISC]
+7. DES [MISC]
+8. Oregon [LOC]
+9. Stanford University [ORG]
+10. 1991 [NUM]
+11. Martin Hellman [PER]
+12. U.S. National Academy of Engineering [ORG]
+13. 2009 [NUM]
+
+✗ HALLUCINATED ENTITIES (not in gold) (4 total):
+----------------------------------------------------------------------------------------------------
+1. June 11 [TIME]
+2. 1973 [NUM]
+3. Secure Sockets Layer [MISC] (aliases: SSL)
+4. SSL 3.0 [MISC]
+
+ MISSED ENTITIES (in gold, not extracted) (3 total):
+----------------------------------------------------------------------------------------------------
+1. June 11 , 1973 [TIME]
+2. American [LOC]
+3. Secure Sockets Layer ( SSL ) 3.0 protocol [MISC]
+
+ MATCHED TRIPLES (2 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Paul Carl Kocher) --[educated at]--> (Stanford University)
+2. PRED: (Paul Carl Kocher) --[member of]--> (U.S. National Academy of Engineering)
+
+ HALLUCINATED TRIPLES (not in gold) (16 total):
+----------------------------------------------------------------------------------------------------
+1. (Paul Carl Kocher) --[date of birth]--> (June 11)
+2. (Paul Carl Kocher) --[date of birth]--> (1973)
+3. (Paul Carl Kocher) --[employer]--> (Cryptography Research)
+4. (Paul Carl Kocher) --[position held]--> (president)
+5. (Paul Carl Kocher) --[position held]--> (chief scientist)
+6. (Paul Carl Kocher) --[notable work]--> (RSA)
+7. (Paul Carl Kocher) --[notable work]--> (DSA)
+8. (Paul Carl Kocher) --[notable work]--> (Diffie – Hellman)
+9. (Paul Carl Kocher) --[notable work]--> (Deep Crack)
+10. (Paul Carl Kocher) --[notable work]--> (DES)
+11. (Paul Carl Kocher) --[notable work]--> (Secure Sockets Layer)
+12. (Paul Carl Kocher) --[notable work]--> (SSL 3.0)
+13. (Paul Carl Kocher) --[residence]--> (Oregon)
+14. (Paul Carl Kocher) --[influenced by]--> (Martin Hellman)
+15. (Cryptography Research) --[inception]--> (1973)
+16. (U.S. National Academy of Engineering) --[inception]--> (2009)
+
+ MISSED TRIPLES (in gold, not extracted) (2 total):
+----------------------------------------------------------------------------------------------------
+1. (Martin Hellman) --[employer]--> (Stanford University)
+2. (U.S. National Academy of Engineering) --[country]--> (American)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-kg-two-adapter
+Model: qwen3.5-9b-docred-kg-two-adapter-v2 | Iteration: 0
+Entity F1: 0.824 | Triple F1: 0.400
+====================================================================================================
+
+✓ MATCHED ENTITIES (14 total):
+----------------------------------------------------------------------------------------------------
+1. Paul Carl Kocher [PER] (aliases: Kocher)
+2. American [LOC]
+3. Cryptography Research, Inc. [ORG]
+4. RSA [MISC]
+5. DSA [MISC]
+6. Diffie – Hellman [MISC]
+7. Deep Crack [MISC]
+8. DES [MISC]
+9. Oregon [LOC]
+10. Stanford University [ORG]
+11. 1991 [TIME]
+12. Martin Hellman [PER]
+13. U.S. National Academy of Engineering [ORG]
+14. 2009 [TIME]
+
+✗ HALLUCINATED ENTITIES (not in gold) (4 total):
+----------------------------------------------------------------------------------------------------
+1. June 11, 1973 [TIME]
+2. Secure Sockets Layer [MISC]
+3. SSL [MISC]
+4. Internet [MISC]
+
+ MISSED ENTITIES (in gold, not extracted) (2 total):
+----------------------------------------------------------------------------------------------------
+1. June 11 , 1973 [TIME]
+2. Secure Sockets Layer ( SSL ) 3.0 protocol [MISC]
+
+ MATCHED TRIPLES (4 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Paul Carl Kocher) --[educated at]--> (Stanford University)
+2. PRED: (Paul Carl Kocher) --[member of]--> (U.S. National Academy of Engineering)
+3. PRED: (Martin Hellman) --[employer]--> (Stanford University)
+4. PRED: (U.S. National Academy of Engineering) --[country]--> (American)
+
+ HALLUCINATED TRIPLES (not in gold) (12 total):
+----------------------------------------------------------------------------------------------------
+1. (Paul Carl Kocher) --[date of birth]--> (June 11, 1973)
+2. (Paul Carl Kocher) --[country of citizenship]--> (American)
+3. (Paul Carl Kocher) --[employer]--> (Cryptography Research, Inc.)
+4. (Paul Carl Kocher) --[member of]--> (American)
+5. (Oregon) --[located in the administrative territorial entity]--> (American)
+6. (Oregon) --[country]--> (American)
+7. (American) --[contains the administrative territorial entity]--> (Oregon)
+8. (Stanford University) --[located in the administrative territorial entity]--> (Oregon)
+9. (Stanford University) --[country]--> (American)
+10. (Martin Hellman) --[educated at]--> (Stanford University)
+11. (Martin Hellman) --[country of citizenship]--> (American)
+12. (Cryptography Research, Inc.) --[country]--> (American)
+
+ MISSED TRIPLES (in gold, not extracted) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+
+
+====================================================================================================
+DOCUMENT: SR_West_Country_and_Battle_of_Britain_classes
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+The SR West Country and Battle of Britain classes , collectively known as Light Pacifics or
+informally as Spam Cans , are air - smoothed 4 - 6 - 2 Pacific steam locomotives designed for the
+Southern Railway by its Chief Mechanical Engineer Oliver Bulleid . Incorporating a number of new
+developments in British steam locomotive technology , they were amongst the first British designs to
+use welding in the construction process , and to use steel fireboxes , which meant that components
+could be more easily constructed under wartime austerity and post - war economy . They were designed
+to be lighter in weight than their sister locomotives , the Merchant Navy class , to permit use on a
+wider variety of routes , including in the south - west of England and the Kent coast . They were a
+mixed - traffic design , being equally adept at hauling passenger and freight trains , and were used
+on all types of services , frequently far below their capabilities . A total of 110   locomotives
+were constructed between 1945 and 1950 , named after West Country resorts or Royal Air Force ( RAF )
+and other subjects associated with the Battle of Britain . Due to problems with some of the new
+features , such as the Bulleid chain - driven valve gear , sixty locomotives were rebuilt by British
+Railways during the late 1950s . This produced a design highly similar to the rebuilt Merchant Navy
+class . The classes operated until July 1967 , when the last steam locomotives on the Southern
+Region were withdrawn . Although most were scrapped , twenty locomotives found new homes on heritage
+railways in Britain .
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (23 total):
+----------------------------------------------------------------------------------------------------
+1. SR West Country and Battle of Britain classes [MISC]
+2. 4 [NUM]
+3. Pacific [MISC]
+4. Southern Railway [LOC]
+5. Oliver Bulleid [PER]
+6. British [LOC]
+7. Merchant Navy class [MISC]
+8. England [LOC]
+9. Kent [LOC]
+10. 110 [NUM]
+11. 1945 [TIME]
+12. 1950 [TIME]
+13. West Country [LOC]
+14. Royal Air Force [ORG]
+15. Battle of Britain [MISC]
+16. Bulleid chain - driven valve gear [MISC]
+17. sixty [NUM]
+18. British Railways [ORG]
+19. the late 1950s [TIME]
+20. July 1967 [TIME]
+21. Southern Region [LOC]
+22. twenty [NUM]
+23. Britain [LOC]
+
+GOLD STANDARD TRIPLES (8 total):
+----------------------------------------------------------------------------------------------------
+1. (West Country) --[country]--> (British)
+2. (Royal Air Force) --[country]--> (British)
+3. (Oliver Bulleid) --[employer]--> (Southern Railway)
+4. (Battle of Britain) --[location]--> (British)
+5. (Battle of Britain) --[country]--> (British)
+6. (SR West Country and Battle of Britain classes) --[operator]--> (Southern Railway)
+7. (SR West Country and Battle of Britain classes) --[country]--> (British)
+8. (Southern Railway) --[country]--> (British)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-baseline-no-adapter
+Model: qwen3.5-9b-baseline-no-adapter | Iteration: 0
+Entity F1: 0.636 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (13 total):
+----------------------------------------------------------------------------------------------------
+1. Battle of Britain [MISC]
+2. Southern Railway [ORG]
+3. Oliver Bulleid [PER]
+4. British Railways [ORG]
+5. 110 [NUM]
+6. 1945 [TIME]
+7. 1950 [TIME]
+8. RAF [ORG] (aliases: Royal Air Force)
+9. sixty [NUM]
+10. July 1967 [TIME]
+11. Southern Region [ORG]
+12. Britain [LOC]
+13. twenty [NUM]
+
+✗ HALLUCINATED ENTITIES (not in gold) (7 total):
+----------------------------------------------------------------------------------------------------
+1. SR West Country [MISC]
+2. Light Pacifics [MISC] (aliases: Spam Cans)
+3. south-west of England [LOC]
+4. Kent coast [LOC]
+5. Bulleid chain-driven valve gear [MISC]
+6. late 1950s [TIME]
+7. Merchant Navy class [MISC]
+
+ MISSED ENTITIES (in gold, not extracted) (9 total):
+----------------------------------------------------------------------------------------------------
+1. SR West Country and Battle of Britain classes [MISC]
+2. 4 [NUM]
+3. Pacific [MISC]
+4. British [LOC]
+5. England [LOC]
+6. Kent [LOC]
+7. West Country [LOC]
+8. Bulleid chain - driven valve gear [MISC]
+9. the late 1950s [TIME]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (8 total):
+----------------------------------------------------------------------------------------------------
+1. (West Country) --[country]--> (British)
+2. (Royal Air Force) --[country]--> (British)
+3. (Oliver Bulleid) --[employer]--> (Southern Railway)
+4. (Battle of Britain) --[location]--> (British)
+5. (Battle of Britain) --[country]--> (British)
+6. (SR West Country and Battle of Britain classes) --[operator]--> (Southern Railway)
+7. (SR West Country and Battle of Britain classes) --[country]--> (British)
+8. (Southern Railway) --[country]--> (British)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-kg-two-adapter
+Model: qwen3.5-9b-docred-kg-two-adapter-v2 | Iteration: 0
+Entity F1: 0.816 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (20 total):
+----------------------------------------------------------------------------------------------------
+1. Battle of Britain [MISC]
+2. 4 [NUM]
+3. Pacific [MISC]
+4. Southern Railway [ORG]
+5. Oliver Bulleid [PER]
+6. British [LOC]
+7. England [LOC]
+8. Kent [LOC]
+9. 110 [NUM]
+10. 1945 [TIME]
+11. 1950 [TIME]
+12. West Country [LOC]
+13. Royal Air Force [ORG] (aliases: RAF)
+14. sixty [NUM]
+15. British Railways [ORG]
+16. the late 1950s [TIME]
+17. July 1967 [TIME]
+18. Southern Region [LOC]
+19. twenty [NUM]
+20. Britain [LOC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (6 total):
+----------------------------------------------------------------------------------------------------
+1. SR West Country [MISC]
+2. Light Pacifics [MISC]
+3. Spam Cans [MISC]
+4. 6 [NUM]
+5. Merchant Navy [MISC]
+6. Bulleid [PER]
+
+ MISSED ENTITIES (in gold, not extracted) (3 total):
+----------------------------------------------------------------------------------------------------
+1. SR West Country and Battle of Britain classes [MISC]
+2. Merchant Navy class [MISC]
+3. Bulleid chain - driven valve gear [MISC]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (8 total):
+----------------------------------------------------------------------------------------------------
+1. (West Country) --[country]--> (British)
+2. (Royal Air Force) --[country]--> (British)
+3. (Oliver Bulleid) --[employer]--> (Southern Railway)
+4. (Battle of Britain) --[location]--> (British)
+5. (Battle of Britain) --[country]--> (British)
+6. (SR West Country and Battle of Britain classes) --[operator]--> (Southern Railway)
+7. (SR West Country and Battle of Britain classes) --[country]--> (British)
+8. (Southern Railway) --[country]--> (British)
+
+
+
+====================================================================================================
+DOCUMENT: Samuel_G._Freedman
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+Samuel G. Freedman is an American author and journalist and currently a professor at the Columbia
+University Graduate School of Journalism . He has authored six nonfiction books , including Who She
+Was : A Son 's Search for His Mother 's Life , a book about his mother 's life as a teenager and
+young woman , and Letters to a Young Journalist . Freedman has also won the National Jewish Book
+Award in 2000 in the Non - Fiction category for Jew vs. Jew : The Struggle for the Soul of American
+Jewry , and his book The Inheritance : How Three Families Moved from Roosevelt to Reagan and Beyond
+was a finalist for the 1997 Pulitzer Prize . Additionally , he currently writes The New York Times
+column " On Religion " and formerly wrote The Jerusalem Post column " In the Diaspora . " His latest
+book , Breaking the Line : The Season in Black College Football That Transformed the Sport and
+Changed the Course of Civil Rights , was published in New York , in August 2013 by Simon & Schuster
+.
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (21 total):
+----------------------------------------------------------------------------------------------------
+1. Samuel G. Freedman [PER]
+2. American [LOC]
+3. Columbia University Graduate School of Journalism [ORG]
+4. six [NUM]
+5. Who She Was : A Son 's Search for His Mother 's Life [MISC]
+6. Letters to a Young Journalist [MISC]
+7. National Jewish Book Award [MISC]
+8. 2000 [TIME]
+9. Non - Fiction [MISC]
+10. Jew vs. Jew : The Struggle for the Soul of American Jewry [MISC]
+11. The Inheritance : How Three Families Moved from Roosevelt to Reagan and Beyond [MISC]
+12. 1997 [TIME]
+13. Pulitzer Prize [MISC]
+14. The New York Times [ORG]
+15. On Religion [MISC]
+16. The Jerusalem Post [ORG]
+17. In the Diaspora [MISC]
+18. Breaking the Line : The Season in Black College Football That Transformed the Sport and Changed the Course of Civil Rights [MISC]
+19. New York [LOC]
+20. August 2013 [TIME]
+21. Simon & Schuster [ORG]
+
+GOLD STANDARD TRIPLES (2 total):
+----------------------------------------------------------------------------------------------------
+1. (Samuel G. Freedman) --[employer]--> (Columbia University Graduate School of Journalism)
+2. (Samuel G. Freedman) --[country of citizenship]--> (American)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-baseline-no-adapter
+Model: qwen3.5-9b-baseline-no-adapter | Iteration: 0
+Entity F1: 0.923 | Triple F1: 0.133
+====================================================================================================
+
+✓ MATCHED ENTITIES (18 total):
+----------------------------------------------------------------------------------------------------
+1. Samuel G. Freedman [PER]
+2. Columbia University Graduate School of Journalism [ORG]
+3. Who She Was : A Son 's Search for His Mother 's Life [MISC]
+4. Letters to a Young Journalist [MISC]
+5. National Jewish Book Award [MISC]
+6. 2000 [TIME]
+7. Jew vs. Jew : The Struggle for the Soul of American Jewry [MISC]
+8. The Inheritance : How Three Families Moved from Roosevelt to Reagan and Beyond [MISC]
+9. 1997 [TIME]
+10. Pulitzer Prize [MISC]
+11. The New York Times [ORG]
+12. On Religion [MISC]
+13. The Jerusalem Post [ORG]
+14. In the Diaspora [MISC]
+15. Breaking the Line : The Season in Black College Football That Transformed the Sport and Changed the Course of Civil Rights [MISC]
+16. New York [LOC]
+17. August 2013 [TIME]
+18. Simon & Schuster [ORG]
+
+✗ HALLUCINATED ENTITIES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED ENTITIES (in gold, not extracted) (3 total):
+----------------------------------------------------------------------------------------------------
+1. American [LOC]
+2. six [NUM]
+3. Non - Fiction [MISC]
+
+ MATCHED TRIPLES (1 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Samuel G. Freedman) --[employer]--> (Columbia University Graduate School of Journalism)
+
+ HALLUCINATED TRIPLES (not in gold) (12 total):
+----------------------------------------------------------------------------------------------------
+1. (Samuel G. Freedman) --[creator]--> (Who She Was : A Son 's Search for His Mother 's Life)
+2. (Samuel G. Freedman) --[creator]--> (Letters to a Young Journalist)
+3. (Samuel G. Freedman) --[award received]--> (National Jewish Book Award)
+4. (Samuel G. Freedman) --[creator]--> (Jew vs. Jew : The Struggle for the Soul of American Jewry)
+5. (Samuel G. Freedman) --[award received]--> (Pulitzer Prize)
+6. (Samuel G. Freedman) --[creator]--> (The Inheritance : How Three Families Moved from Roosevelt to Reagan and Beyond)
+7. (Samuel G. Freedman) --[creator]--> (On Religion)
+8. (Samuel G. Freedman) --[creator]--> (In the Diaspora)
+9. (Samuel G. Freedman) --[creator]--> (Breaking the Line : The Season in Black College Football That Transformed the Sport and Changed the Course of Civil Rights)
+10. (Breaking the Line : The Season in Black College Football That Transformed the Sport and Changed the Course of Civil Rights) --[publication date]--> (August 2013)
+11. (Breaking the Line : The Season in Black College Football That Transformed the Sport and Changed the Course of Civil Rights) --[publisher]--> (Simon & Schuster)
+12. (Breaking the Line : The Season in Black College Football That Transformed the Sport and Changed the Course of Civil Rights) --[location]--> (New York)
+
+ MISSED TRIPLES (in gold, not extracted) (1 total):
+----------------------------------------------------------------------------------------------------
+1. (Samuel G. Freedman) --[country of citizenship]--> (American)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-kg-two-adapter
+Model: qwen3.5-9b-docred-kg-two-adapter-v2 | Iteration: 0
+Entity F1: 1.000 | Triple F1: 0.091
+====================================================================================================
+
+✓ MATCHED ENTITIES (21 total):
+----------------------------------------------------------------------------------------------------
+1. Samuel G. Freedman [PER] (aliases: Freedman)
+2. American [LOC]
+3. Columbia University Graduate School of Journalism [ORG]
+4. six [NUM]
+5. Who She Was : A Son 's Search for His Mother 's Life [MISC]
+6. Letters to a Young Journalist [MISC]
+7. National Jewish Book Award [MISC]
+8. 2000 [TIME]
+9. Non - Fiction [MISC]
+10. Jew vs. Jew : The Struggle for the Soul of American Jewry [MISC]
+11. The Inheritance : How Three Families Moved from Roosevelt to Reagan and Beyond [MISC]
+12. 1997 [TIME]
+13. Pulitzer Prize [MISC]
+14. The New York Times [MISC]
+15. On Religion [MISC]
+16. The Jerusalem Post [MISC]
+17. In the Diaspora [MISC]
+18. Breaking the Line : The Season in Black College Football That Transformed the Sport and Changed the Course of Civil Rights [MISC]
+19. New York [LOC]
+20. August 2013 [TIME]
+21. Simon & Schuster [ORG]
+
+✗ HALLUCINATED ENTITIES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED ENTITIES (in gold, not extracted) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MATCHED TRIPLES (1 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Samuel G. Freedman) --[country of citizenship]--> (American)
+
+ HALLUCINATED TRIPLES (not in gold) (19 total):
+----------------------------------------------------------------------------------------------------
+1. (Samuel G. Freedman) --[educated at]--> (Columbia University Graduate School of Journalism)
+2. (Samuel G. Freedman) --[award received]--> (National Jewish Book Award)
+3. (Samuel G. Freedman) --[award received]--> (Pulitzer Prize)
+4. (Letters to a Young Journalist) --[author]--> (Samuel G. Freedman)
+5. (Letters to a Young Journalist) --[author]--> (American)
+6. (Jew vs. Jew : The Struggle for the Soul of American Jewry) --[author]--> (Samuel G. Freedman)
+7. (Jew vs. Jew : The Struggle for the Soul of American Jewry) --[author]--> (American)
+8. (The Inheritance : How Three Families Moved from Roosevelt to Reagan and Beyond) --[author]--> (Samuel G. Freedman)
+9. (The Inheritance : How Three Families Moved from Roosevelt to Reagan and Beyond) --[author]--> (American)
+10. (On Religion) --[author]--> (Samuel G. Freedman)
+11. (On Religion) --[author]--> (American)
+12. (In the Diaspora) --[author]--> (Samuel G. Freedman)
+13. (In the Diaspora) --[author]--> (American)
+14. (Breaking the Line : The Season in Black College Football That Transformed the Sport and Changed the Course of Civil Rights) --[author]--> (Samuel G. Freedman)
+15. (Breaking the Line : The Season in Black College Football That Transformed the Sport and Changed the Course of Civil Rights) --[author]--> (American)
+16. (Breaking the Line : The Season in Black College Football That Transformed the Sport and Changed the Course of Civil Rights) --[publication date]--> (August 2013)
+17. (Breaking the Line : The Season in Black College Football That Transformed the Sport and Changed the Course of Civil Rights) --[publisher]--> (Simon & Schuster)
+18. (Who She Was : A Son 's Search for His Mother 's Life) --[author]--> (Samuel G. Freedman)
+19. (Who She Was : A Son 's Search for His Mother 's Life) --[author]--> (American)
+
+ MISSED TRIPLES (in gold, not extracted) (1 total):
+----------------------------------------------------------------------------------------------------
+1. (Samuel G. Freedman) --[employer]--> (Columbia University Graduate School of Journalism)
+
+ RELATION LABEL MISMATCHES (1 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Samuel G. Freedman) --[educated at]--> (Columbia University Graduate School of Journalism)
+   GOLD: (Samuel G. Freedman) --[employer]--> (Columbia University Graduate School of Journalism)
+
+
+
+====================================================================================================
+DOCUMENT: Shaji_Kailas
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+Shaji Kailas is an Indian film director best known for his hard - hitting Malayalam commercial films
+of the 1990s . Shaji got a break in the industry with the comedy film Dr. Pasupathy ( 1990 ) . He 's
+known for his collaboration with screenwriters Renji Panicker and Ranijth . With Renji Panicker ,
+Shaji made popular political thrillers such as Thalastaanam ( 1992 ) , Sthalathe Pradhana Payyans (
+1993 ) , Ekalavyan ( 1993 ) , Mafia ( 1993 ) , Commissioner ( 1994 ) , and The King ( 1995 ) . Shaji
+'s collaboration with Ranijth brought forth stories set in a feudal background , such as Aaraam
+Thampuran ( 1997 ) , Narasimham ( 2000 ) , and Valliettan ( 2000 ) .
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (22 total):
+----------------------------------------------------------------------------------------------------
+1. Shaji Kailas [PER]
+2. Indian [LOC]
+3. Malayalam [MISC]
+4. the 1990s [TIME]
+5. Dr. Pasupathy [MISC]
+6. Renji Panicker [PER]
+7. Ranijth [PER]
+8. Thalastaanam [MISC]
+9. 1992 [TIME]
+10. Sthalathe Pradhana Payyans [MISC]
+11. 1993 [TIME]
+12. Ekalavyan [MISC]
+13. Mafia [MISC]
+14. Commissioner [MISC]
+15. 1994 [TIME]
+16. The King [MISC]
+17. 1995 [TIME]
+18. Aaraam Thampuran [MISC]
+19. 1997 [TIME]
+20. Narasimham [MISC]
+21. 2000 [TIME]
+22. Valliettan [MISC]
+
+GOLD STANDARD TRIPLES (40 total):
+----------------------------------------------------------------------------------------------------
+1. (Shaji Kailas) --[languages spoken, written or signed]--> (Malayalam)
+2. (The King) --[director]--> (Shaji Kailas)
+3. (The King) --[screenwriter]--> (Renji Panicker)
+4. (The King) --[original language of film or TV show]--> (Malayalam)
+5. (The King) --[publication date]--> (1995)
+6. (Thalastaanam) --[director]--> (Shaji Kailas)
+7. (Thalastaanam) --[screenwriter]--> (Renji Panicker)
+8. (Thalastaanam) --[publication date]--> (1992)
+9. (Thalastaanam) --[original language of film or TV show]--> (Malayalam)
+10. (Sthalathe Pradhana Payyans) --[director]--> (Shaji Kailas)
+11. (Sthalathe Pradhana Payyans) --[screenwriter]--> (Renji Panicker)
+12. (Sthalathe Pradhana Payyans) --[publication date]--> (1993)
+13. (Sthalathe Pradhana Payyans) --[original language of film or TV show]--> (Malayalam)
+14. (Ekalavyan) --[director]--> (Shaji Kailas)
+15. (Ekalavyan) --[publication date]--> (1993)
+16. (Ekalavyan) --[original language of film or TV show]--> (Malayalam)
+17. (Mafia) --[director]--> (Shaji Kailas)
+18. (Mafia) --[screenwriter]--> (Renji Panicker)
+19. (Mafia) --[publication date]--> (1993)
+20. (Mafia) --[original language of film or TV show]--> (Malayalam)
+21. (Commissioner) --[director]--> (Shaji Kailas)
+22. (Commissioner) --[screenwriter]--> (Renji Panicker)
+23. (Commissioner) --[publication date]--> (1994)
+24. (Commissioner) --[original language of film or TV show]--> (Malayalam)
+25. (Ranijth) --[languages spoken, written or signed]--> (Malayalam)
+26. (Aaraam Thampuran) --[director]--> (Shaji Kailas)
+27. (Aaraam Thampuran) --[publication date]--> (1997)
+28. (Aaraam Thampuran) --[original language of film or TV show]--> (Malayalam)
+29. (Aaraam Thampuran) --[screenwriter]--> (Ranijth)
+30. (Narasimham) --[director]--> (Shaji Kailas)
+31. (Narasimham) --[publication date]--> (2000)
+32. (Narasimham) --[original language of film or TV show]--> (Malayalam)
+33. (Valliettan) --[director]--> (Shaji Kailas)
+34. (Valliettan) --[publication date]--> (2000)
+35. (Valliettan) --[original language of film or TV show]--> (Malayalam)
+36. (Valliettan) --[screenwriter]--> (Ranijth)
+37. (Dr. Pasupathy) --[director]--> (Shaji Kailas)
+38. (Dr. Pasupathy) --[publication date]--> (the 1990s)
+39. (Dr. Pasupathy) --[original language of film or TV show]--> (Malayalam)
+40. (Ekalavyan) --[screenwriter]--> (Renji Panicker)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-baseline-no-adapter
+Model: qwen3.5-9b-baseline-no-adapter | Iteration: 0
+Entity F1: 0.875 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (19 total):
+----------------------------------------------------------------------------------------------------
+1. Shaji Kailas [PER]
+2. Indian [LOC]
+3. Malayalam [MISC]
+4. Dr. Pasupathy [MISC]
+5. Renji Panicker [PER]
+6. Ranijth [PER]
+7. Thalastaanam [MISC]
+8. 1992 [NUM]
+9. Sthalathe Pradhana Payyans [MISC]
+10. Ekalavyan [MISC]
+11. Mafia [MISC]
+12. Commissioner [MISC]
+13. 1994 [NUM]
+14. The King [MISC]
+15. 1995 [NUM]
+16. Aaraam Thampuran [MISC]
+17. 1997 [NUM]
+18. Narasimham [MISC]
+19. Valliettan [MISC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (5 total):
+----------------------------------------------------------------------------------------------------
+1. 1990s [TIME]
+2. 1990 [NUM]
+3. 1993 [NUM]
+4. 1993 [NUM]
+5. 2000 [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (1 total):
+----------------------------------------------------------------------------------------------------
+1. the 1990s [TIME]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (40 total):
+----------------------------------------------------------------------------------------------------
+1. (Shaji Kailas) --[languages spoken, written or signed]--> (Malayalam)
+2. (The King) --[director]--> (Shaji Kailas)
+3. (The King) --[screenwriter]--> (Renji Panicker)
+4. (The King) --[original language of film or TV show]--> (Malayalam)
+5. (The King) --[publication date]--> (1995)
+6. (Thalastaanam) --[director]--> (Shaji Kailas)
+7. (Thalastaanam) --[screenwriter]--> (Renji Panicker)
+8. (Thalastaanam) --[publication date]--> (1992)
+9. (Thalastaanam) --[original language of film or TV show]--> (Malayalam)
+10. (Sthalathe Pradhana Payyans) --[director]--> (Shaji Kailas)
+11. (Sthalathe Pradhana Payyans) --[screenwriter]--> (Renji Panicker)
+12. (Sthalathe Pradhana Payyans) --[publication date]--> (1993)
+13. (Sthalathe Pradhana Payyans) --[original language of film or TV show]--> (Malayalam)
+14. (Ekalavyan) --[director]--> (Shaji Kailas)
+15. (Ekalavyan) --[publication date]--> (1993)
+16. (Ekalavyan) --[original language of film or TV show]--> (Malayalam)
+17. (Mafia) --[director]--> (Shaji Kailas)
+18. (Mafia) --[screenwriter]--> (Renji Panicker)
+19. (Mafia) --[publication date]--> (1993)
+20. (Mafia) --[original language of film or TV show]--> (Malayalam)
+21. (Commissioner) --[director]--> (Shaji Kailas)
+22. (Commissioner) --[screenwriter]--> (Renji Panicker)
+23. (Commissioner) --[publication date]--> (1994)
+24. (Commissioner) --[original language of film or TV show]--> (Malayalam)
+25. (Ranijth) --[languages spoken, written or signed]--> (Malayalam)
+26. (Aaraam Thampuran) --[director]--> (Shaji Kailas)
+27. (Aaraam Thampuran) --[publication date]--> (1997)
+28. (Aaraam Thampuran) --[original language of film or TV show]--> (Malayalam)
+29. (Aaraam Thampuran) --[screenwriter]--> (Ranijth)
+30. (Narasimham) --[director]--> (Shaji Kailas)
+31. (Narasimham) --[publication date]--> (2000)
+32. (Narasimham) --[original language of film or TV show]--> (Malayalam)
+33. (Valliettan) --[director]--> (Shaji Kailas)
+34. (Valliettan) --[publication date]--> (2000)
+35. (Valliettan) --[original language of film or TV show]--> (Malayalam)
+36. (Valliettan) --[screenwriter]--> (Ranijth)
+37. (Dr. Pasupathy) --[director]--> (Shaji Kailas)
+38. (Dr. Pasupathy) --[publication date]--> (the 1990s)
+39. (Dr. Pasupathy) --[original language of film or TV show]--> (Malayalam)
+40. (Ekalavyan) --[screenwriter]--> (Renji Panicker)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-kg-two-adapter
+Model: qwen3.5-9b-docred-kg-two-adapter-v2 | Iteration: 0
+Entity F1: 0.978 | Triple F1: 0.633
+====================================================================================================
+
+✓ MATCHED ENTITIES (22 total):
+----------------------------------------------------------------------------------------------------
+1. Shaji Kailas [PER] (aliases: Shaji)
+2. Indian [LOC]
+3. Malayalam [MISC]
+4. the 1990s [TIME]
+5. Dr. Pasupathy [MISC]
+6. Renji Panicker [PER]
+7. Ranijth [PER]
+8. Thalastaanam [MISC]
+9. 1992 [TIME]
+10. Sthalathe Pradhana Payyans [MISC]
+11. 1993 [TIME]
+12. Ekalavyan [MISC]
+13. Mafia [MISC]
+14. Commissioner [MISC]
+15. 1994 [TIME]
+16. The King [MISC]
+17. 1995 [TIME]
+18. Aaraam Thampuran [MISC]
+19. 1997 [TIME]
+20. Narasimham [MISC]
+21. 2000 [TIME]
+22. Valliettan [MISC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (1 total):
+----------------------------------------------------------------------------------------------------
+1. 1990 [TIME]
+
+ MISSED ENTITIES (in gold, not extracted) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MATCHED TRIPLES (19 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Dr. Pasupathy) --[director]--> (Shaji Kailas)
+2. PRED: (Thalastaanam) --[publication date]--> (1992)
+3. PRED: (Thalastaanam) --[director]--> (Shaji Kailas)
+4. PRED: (Sthalathe Pradhana Payyans) --[publication date]--> (1993)
+5. PRED: (Sthalathe Pradhana Payyans) --[director]--> (Shaji Kailas)
+6. PRED: (Ekalavyan) --[publication date]--> (1993)
+7. PRED: (Ekalavyan) --[director]--> (Shaji Kailas)
+8. PRED: (Mafia) --[publication date]--> (1993)
+9. PRED: (Mafia) --[director]--> (Shaji Kailas)
+10. PRED: (Commissioner) --[publication date]--> (1994)
+11. PRED: (Commissioner) --[director]--> (Shaji Kailas)
+12. PRED: (The King) --[publication date]--> (1995)
+13. PRED: (The King) --[director]--> (Shaji Kailas)
+14. PRED: (Aaraam Thampuran) --[publication date]--> (1997)
+15. PRED: (Aaraam Thampuran) --[director]--> (Shaji Kailas)
+16. PRED: (Narasimham) --[publication date]--> (2000)
+17. PRED: (Narasimham) --[director]--> (Shaji Kailas)
+18. PRED: (Valliettan) --[publication date]--> (2000)
+19. PRED: (Valliettan) --[director]--> (Shaji Kailas)
+
+ HALLUCINATED TRIPLES (not in gold) (1 total):
+----------------------------------------------------------------------------------------------------
+1. (Dr. Pasupathy) --[publication date]--> (1990)
+
+ MISSED TRIPLES (in gold, not extracted) (21 total):
+----------------------------------------------------------------------------------------------------
+1. (Shaji Kailas) --[languages spoken, written or signed]--> (Malayalam)
+2. (The King) --[screenwriter]--> (Renji Panicker)
+3. (The King) --[original language of film or TV show]--> (Malayalam)
+4. (Thalastaanam) --[screenwriter]--> (Renji Panicker)
+5. (Thalastaanam) --[original language of film or TV show]--> (Malayalam)
+6. (Sthalathe Pradhana Payyans) --[screenwriter]--> (Renji Panicker)
+7. (Sthalathe Pradhana Payyans) --[original language of film or TV show]--> (Malayalam)
+8. (Ekalavyan) --[original language of film or TV show]--> (Malayalam)
+9. (Mafia) --[screenwriter]--> (Renji Panicker)
+10. (Mafia) --[original language of film or TV show]--> (Malayalam)
+11. (Commissioner) --[screenwriter]--> (Renji Panicker)
+12. (Commissioner) --[original language of film or TV show]--> (Malayalam)
+13. (Ranijth) --[languages spoken, written or signed]--> (Malayalam)
+14. (Aaraam Thampuran) --[original language of film or TV show]--> (Malayalam)
+15. (Aaraam Thampuran) --[screenwriter]--> (Ranijth)
+16. (Narasimham) --[original language of film or TV show]--> (Malayalam)
+17. (Valliettan) --[original language of film or TV show]--> (Malayalam)
+18. (Valliettan) --[screenwriter]--> (Ranijth)
+19. (Dr. Pasupathy) --[publication date]--> (the 1990s)
+20. (Dr. Pasupathy) --[original language of film or TV show]--> (Malayalam)
+21. (Ekalavyan) --[screenwriter]--> (Renji Panicker)
+
+
+
+====================================================================================================
+DOCUMENT: Temple_of_Jupiter_Feretrius
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+The Temple of Jupiter Feretrius ( Latin : Aedes Iuppiter Feretrius ) was the first temple ever built
+in Rome ( the second was Etruscan and became known as the Temple of Jupiter Optimus Maximus ) . Its
+site is uncertain but is thought to have been on the Capitoline Hill . It was said to have been
+dedicated to the god Jupiter by Romulus after his defeat of Acro , king of the Ceninensi , in 752 -
+751 BC . The origin of the epithet ' Feretrius ' is unclear and may relate to one of two Latin verbs
+- ' ferire ' ( making it mean ' he who strikes ' , since the spolia opima was offered there ) or '
+ferre ' ( making it mean ' he to whom [ the spolia opima ] are brought ' ) . According to Cornelius
+Nepos , by the middle years of the first century BC the temple had lost its roof after many years of
+neglect . As a result , the emperor Augustus decided to rebuild it on the suggestion of Titus
+Pomponius Atticus , the wealthy equestrian most famous for being the friend and confidant of Cicero
+. Augustus subsequently included the temple in his autobiography , the Res Gestae Divi Augusti ,
+within the list of monuments and temples in Rome that he paid to have rebuilt . If still in use by
+the 4th - century , it would have been closed during the persecution of pagans in the late Roman
+Empire .
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (21 total):
+----------------------------------------------------------------------------------------------------
+1. Aedes Iuppiter Feretrius [LOC]
+2. Latin [MISC]
+3. Rome [LOC]
+4. Etruscan [LOC]
+5. Capitoline Hill [LOC]
+6. Jupiter [PER]
+7. Romulus [PER]
+8. Acro [PER]
+9. Ceninensi [LOC]
+10. 752 [TIME]
+11. 751 BC [TIME]
+12. Feretrius [MISC]
+13. two [NUM]
+14. Cornelius Nepos [PER]
+15. first century BC [TIME]
+16. Augustus [PER]
+17. Titus Pomponius Atticus [PER]
+18. Cicero [PER]
+19. Res Gestae Divi Augusti [MISC]
+20. 4th - century [TIME]
+21. Roman Empire [LOC]
+
+GOLD STANDARD TRIPLES (23 total):
+----------------------------------------------------------------------------------------------------
+1. (Rome) --[founded by]--> (Romulus)
+2. (Rome) --[has part(s)]--> (Roman Empire)
+3. (Rome) --[country]--> (Roman Empire)
+4. (Rome) --[capital of]--> (Roman Empire)
+5. (Augustus) --[place of birth]--> (Rome)
+6. (Augustus) --[languages spoken, written or signed]--> (Latin)
+7. (Augustus) --[country of citizenship]--> (Roman Empire)
+8. (Res Gestae Divi Augusti) --[author]--> (Augustus)
+9. (Res Gestae Divi Augusti) --[characters]--> (Augustus)
+10. (Aedes Iuppiter Feretrius) --[located in the administrative territorial entity]--> (Rome)
+11. (Romulus) --[place of death]--> (Rome)
+12. (Romulus) --[languages spoken, written or signed]--> (Latin)
+13. (Cornelius Nepos) --[place of death]--> (Rome)
+14. (Cornelius Nepos) --[country of citizenship]--> (Rome)
+15. (Cornelius Nepos) --[languages spoken, written or signed]--> (Latin)
+16. (Titus Pomponius Atticus) --[place of death]--> (Rome)
+17. (Titus Pomponius Atticus) --[country of citizenship]--> (Rome)
+18. (Titus Pomponius Atticus) --[languages spoken, written or signed]--> (Latin)
+19. (Cicero) --[country of citizenship]--> (Rome)
+20. (Cicero) --[languages spoken, written or signed]--> (Latin)
+21. (Roman Empire) --[capital]--> (Rome)
+22. (Roman Empire) --[part of]--> (Rome)
+23. (Roman Empire) --[official language]--> (Latin)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-baseline-no-adapter
+Model: qwen3.5-9b-baseline-no-adapter | Iteration: 0
+Entity F1: 0.737 | Triple F1: 0.048
+====================================================================================================
+
+✓ MATCHED ENTITIES (14 total):
+----------------------------------------------------------------------------------------------------
+1. Temple of Jupiter Feretrius [MISC] (aliases: Aedes Iuppiter Feretrius)
+2. Rome [LOC]
+3. Capitoline Hill [LOC]
+4. Jupiter [PER]
+5. Romulus [PER]
+6. Acro [PER]
+7. Ceninensi [ORG]
+8. Cornelius Nepos [PER]
+9. first century BC [TIME]
+10. Augustus [PER]
+11. Titus Pomponius Atticus [PER]
+12. Cicero [PER]
+13. Res Gestae Divi Augusti [MISC]
+14. 4th - century [TIME]
+
+✗ HALLUCINATED ENTITIES (not in gold) (3 total):
+----------------------------------------------------------------------------------------------------
+1. Temple of Jupiter Optimus Maximus [MISC]
+2. 752 - 751 BC [TIME]
+3. late Roman Empire [ORG]
+
+ MISSED ENTITIES (in gold, not extracted) (7 total):
+----------------------------------------------------------------------------------------------------
+1. Latin [MISC]
+2. Etruscan [LOC]
+3. 752 [TIME]
+4. 751 BC [TIME]
+5. Feretrius [MISC]
+6. two [NUM]
+7. Roman Empire [LOC]
+
+ MATCHED TRIPLES (1 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Temple of Jupiter Feretrius) --[located in the administrative territorial entity]--> (Rome)
+   GOLD: (Aedes Iuppiter Feretrius) --[located in the administrative territorial entity]--> (Rome)
+
+ HALLUCINATED TRIPLES (not in gold) (18 total):
+----------------------------------------------------------------------------------------------------
+1. (Temple of Jupiter Feretrius) --[located in/on physical feature]--> (Capitoline Hill)
+2. (Temple of Jupiter Feretrius) --[dedicated to]--> (Jupiter)
+3. (Temple of Jupiter Feretrius) --[founded by]--> (Romulus)
+4. (Romulus) --[defeated]--> (Acro)
+5. (Acro) --[position held]--> (king)
+6. (Acro) --[member of]--> (Ceninensi)
+7. (Temple of Jupiter Feretrius) --[start time]--> (752 - 751 BC)
+8. (Temple of Jupiter Feretrius) --[replaced by]--> (Temple of Jupiter Optimus Maximus)
+9. (Temple of Jupiter Feretrius) --[participant]--> (Cornelius Nepos)
+10. (Temple of Jupiter Feretrius) --[participant]--> (Augustus)
+11. (Temple of Jupiter Feretrius) --[participant]--> (Titus Pomponius Atticus)
+12. (Augustus) --[position held]--> (emperor)
+13. (Augustus) --[creator]--> (Res Gestae Divi Augusti)
+14. (Res Gestae Divi Augusti) --[about]--> (Augustus)
+15. (Titus Pomponius Atticus) --[friend of]--> (Cicero)
+16. (Titus Pomponius Atticus) --[confidant of]--> (Cicero)
+17. (Temple of Jupiter Feretrius) --[end time]--> (4th - century)
+18. (Temple of Jupiter Feretrius) --[participant]--> (late Roman Empire)
+
+ MISSED TRIPLES (in gold, not extracted) (22 total):
+----------------------------------------------------------------------------------------------------
+1. (Rome) --[founded by]--> (Romulus)
+2. (Rome) --[has part(s)]--> (Roman Empire)
+3. (Rome) --[country]--> (Roman Empire)
+4. (Rome) --[capital of]--> (Roman Empire)
+5. (Augustus) --[place of birth]--> (Rome)
+6. (Augustus) --[languages spoken, written or signed]--> (Latin)
+7. (Augustus) --[country of citizenship]--> (Roman Empire)
+8. (Res Gestae Divi Augusti) --[author]--> (Augustus)
+9. (Res Gestae Divi Augusti) --[characters]--> (Augustus)
+10. (Romulus) --[place of death]--> (Rome)
+11. (Romulus) --[languages spoken, written or signed]--> (Latin)
+12. (Cornelius Nepos) --[place of death]--> (Rome)
+13. (Cornelius Nepos) --[country of citizenship]--> (Rome)
+14. (Cornelius Nepos) --[languages spoken, written or signed]--> (Latin)
+15. (Titus Pomponius Atticus) --[place of death]--> (Rome)
+16. (Titus Pomponius Atticus) --[country of citizenship]--> (Rome)
+17. (Titus Pomponius Atticus) --[languages spoken, written or signed]--> (Latin)
+18. (Cicero) --[country of citizenship]--> (Rome)
+19. (Cicero) --[languages spoken, written or signed]--> (Latin)
+20. (Roman Empire) --[capital]--> (Rome)
+21. (Roman Empire) --[part of]--> (Rome)
+22. (Roman Empire) --[official language]--> (Latin)
+
+ RELATION LABEL MISMATCHES (1 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Res Gestae Divi Augusti) --[about]--> (Augustus)
+   GOLD: (Res Gestae Divi Augusti) --[characters]--> (Augustus)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-kg-two-adapter
+Model: qwen3.5-9b-docred-kg-two-adapter-v2 | Iteration: 0
+Entity F1: 0.952 | Triple F1: 0.188
+====================================================================================================
+
+✓ MATCHED ENTITIES (20 total):
+----------------------------------------------------------------------------------------------------
+1. Temple of Jupiter Feretrius [LOC] (aliases: Aedes Iuppiter Feretrius)
+2. Latin [MISC]
+3. Rome [LOC]
+4. Etruscan [LOC]
+5. Capitoline Hill [LOC]
+6. Jupiter [PER]
+7. Romulus [PER]
+8. Acro [PER]
+9. Ceninensi [LOC]
+10. 752 [TIME]
+11. 751 BC [TIME]
+12. two [NUM]
+13. Cornelius Nepos [PER]
+14. first century BC [TIME]
+15. Augustus [PER]
+16. Titus Pomponius Atticus [PER]
+17. Cicero [PER]
+18. Res Gestae Divi Augusti [MISC]
+19. 4th - century [TIME]
+20. Roman Empire [LOC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (1 total):
+----------------------------------------------------------------------------------------------------
+1. Temple of Jupiter Optimus Maximus [LOC]
+
+ MISSED ENTITIES (in gold, not extracted) (1 total):
+----------------------------------------------------------------------------------------------------
+1. Feretrius [MISC]
+
+ MATCHED TRIPLES (3 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Temple of Jupiter Feretrius) --[located in the administrative territorial entity]--> (Rome)
+   GOLD: (Aedes Iuppiter Feretrius) --[located in the administrative territorial entity]--> (Rome)
+2. PRED: (Rome) --[country]--> (Roman Empire)
+3. PRED: (Roman Empire) --[official language]--> (Latin)
+
+ HALLUCINATED TRIPLES (not in gold) (6 total):
+----------------------------------------------------------------------------------------------------
+1. (Temple of Jupiter Feretrius) --[located in/on physical feature]--> (Capitoline Hill)
+2. (Temple of Jupiter Feretrius) --[country]--> (Roman Empire)
+3. (Temple of Jupiter Optimus Maximus) --[located in the administrative territorial entity]--> (Rome)
+4. (Temple of Jupiter Optimus Maximus) --[country]--> (Roman Empire)
+5. (Capitoline Hill) --[located in the administrative territorial entity]--> (Rome)
+6. (Capitoline Hill) --[country]--> (Roman Empire)
+
+ MISSED TRIPLES (in gold, not extracted) (20 total):
+----------------------------------------------------------------------------------------------------
+1. (Rome) --[founded by]--> (Romulus)
+2. (Rome) --[has part(s)]--> (Roman Empire)
+3. (Rome) --[capital of]--> (Roman Empire)
+4. (Augustus) --[place of birth]--> (Rome)
+5. (Augustus) --[languages spoken, written or signed]--> (Latin)
+6. (Augustus) --[country of citizenship]--> (Roman Empire)
+7. (Res Gestae Divi Augusti) --[author]--> (Augustus)
+8. (Res Gestae Divi Augusti) --[characters]--> (Augustus)
+9. (Romulus) --[place of death]--> (Rome)
+10. (Romulus) --[languages spoken, written or signed]--> (Latin)
+11. (Cornelius Nepos) --[place of death]--> (Rome)
+12. (Cornelius Nepos) --[country of citizenship]--> (Rome)
+13. (Cornelius Nepos) --[languages spoken, written or signed]--> (Latin)
+14. (Titus Pomponius Atticus) --[place of death]--> (Rome)
+15. (Titus Pomponius Atticus) --[country of citizenship]--> (Rome)
+16. (Titus Pomponius Atticus) --[languages spoken, written or signed]--> (Latin)
+17. (Cicero) --[country of citizenship]--> (Rome)
+18. (Cicero) --[languages spoken, written or signed]--> (Latin)
+19. (Roman Empire) --[capital]--> (Rome)
+20. (Roman Empire) --[part of]--> (Rome)
+
+
+
+====================================================================================================
+DOCUMENT: Zhuge_Shang
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+Zhuge Shang ( died 263 ) was a military officer of the state of Shu Han in the Three Kingdoms period
+of China . He was the eldest son of the Shu general Zhuge Zhan and a grandson of Zhuge Liang , the
+first Chancellor of Shu . In 263 , Deng Ai , a general from Shu 's rival state Cao Wei , led an army
+to attack Shu and showed up in Fu ( 涪 ; in present - day Mianyang , Sichuan ) after taking a
+shortcut from Yinping ( 陰平 ; present - day Wen County , Longnan , Gansu ) . Zhuge Zhan led the Shu
+forces to Fu to resist the enemy but retreated to Mianzhu ( 緜竹 ) when he heard that the Shu vanguard
+had been defeated . Deng Ai sent a messenger to ask Zhuge Zhan to surrender , but Zhuge refused and
+executed the messenger . In the ensuing battle at Mianzhu , the Shu forces were defeated and both
+Zhuge Zhan and Zhuge Shang were killed in action . Before joining his father in battle , Zhuge Shang
+sighed , " My father and I received grace from the State . Our failure to eliminate Huang Hao
+earlier on resulted in our State being stuck in this disastrous situation now . What can we do with
+our lives ? "
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (18 total):
+----------------------------------------------------------------------------------------------------
+1. Zhuge Shang [PER]
+2. 263 [TIME]
+3. Shu Han [LOC]
+4. Three Kingdoms period [ORG]
+5. China [LOC]
+6. Shu [LOC]
+7. Zhuge Zhan [PER]
+8. Zhuge Liang [PER]
+9. Deng Ai [PER]
+10. Cao Wei [PER]
+11. 涪 [LOC]
+12. Mianyang [LOC]
+13. Sichuan [LOC]
+14. 陰平 [LOC]
+15. Longnan [LOC]
+16. Gansu [LOC]
+17. 緜竹 [LOC]
+18. Huang Hao [PER]
+
+GOLD STANDARD TRIPLES (25 total):
+----------------------------------------------------------------------------------------------------
+1. (Zhuge Shang) --[country of citizenship]--> (China)
+2. (Zhuge Shang) --[father]--> (Zhuge Zhan)
+3. (Zhuge Shang) --[country of citizenship]--> (Shu Han)
+4. (China) --[contains the administrative territorial entity]--> (Sichuan)
+5. (China) --[contains the administrative territorial entity]--> (Gansu)
+6. (Zhuge Zhan) --[child]--> (Zhuge Shang)
+7. (Zhuge Zhan) --[country of citizenship]--> (China)
+8. (Zhuge Zhan) --[father]--> (Zhuge Liang)
+9. (Zhuge Liang) --[country of citizenship]--> (China)
+10. (Zhuge Liang) --[child]--> (Zhuge Zhan)
+11. (Deng Ai) --[country of citizenship]--> (China)
+12. (Sichuan) --[country]--> (China)
+13. (Sichuan) --[located in the administrative territorial entity]--> (China)
+14. (Sichuan) --[contains the administrative territorial entity]--> (Mianyang)
+15. (Longnan) --[country]--> (China)
+16. (Longnan) --[located in the administrative territorial entity]--> (Gansu)
+17. (Longnan) --[contains the administrative territorial entity]--> (陰平)
+18. (Gansu) --[located in the administrative territorial entity]--> (China)
+19. (Gansu) --[country]--> (China)
+20. (Gansu) --[contains the administrative territorial entity]--> (Longnan)
+21. (Mianyang) --[country]--> (China)
+22. (Mianyang) --[located in the administrative territorial entity]--> (Sichuan)
+23. (緜竹) --[country]--> (China)
+24. (陰平) --[country]--> (China)
+25. (陰平) --[located in the administrative territorial entity]--> (Longnan)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-baseline-no-adapter
+Model: qwen3.5-9b-baseline-no-adapter | Iteration: 0
+Entity F1: 0.889 | Triple F1: 0.163
+====================================================================================================
+
+✓ MATCHED ENTITIES (16 total):
+----------------------------------------------------------------------------------------------------
+1. Zhuge Shang [PER]
+2. 263 [TIME]
+3. Shu Han [ORG] (aliases: Shu)
+4. China [LOC]
+5. Zhuge Zhan [PER]
+6. Zhuge Liang [PER]
+7. Deng Ai [PER]
+8. Cao Wei [ORG] (aliases: Wei)
+9. Fu [LOC] (aliases: 涪)
+10. Mianyang [LOC]
+11. Sichuan [LOC]
+12. Yinping [LOC] (aliases: 陰平)
+13. Longnan [LOC]
+14. Gansu [LOC]
+15. Mianzhu [LOC] (aliases: 緜竹)
+16. Huang Hao [PER]
+
+✗ HALLUCINATED ENTITIES (not in gold) (2 total):
+----------------------------------------------------------------------------------------------------
+1. Three Kingdoms [MISC]
+2. Wen County [LOC]
+
+ MISSED ENTITIES (in gold, not extracted) (2 total):
+----------------------------------------------------------------------------------------------------
+1. Three Kingdoms period [ORG]
+2. Shu [LOC]
+
+ MATCHED TRIPLES (4 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Zhuge Shang) --[father]--> (Zhuge Zhan)
+2. PRED: (Zhuge Zhan) --[child]--> (Zhuge Shang)
+3. PRED: (Mianyang) --[located in the administrative territorial entity]--> (Sichuan)
+4. PRED: (Longnan) --[located in the administrative territorial entity]--> (Gansu)
+
+ HALLUCINATED TRIPLES (not in gold) (20 total):
+----------------------------------------------------------------------------------------------------
+1. (Zhuge Shang) --[died]--> (263)
+2. (Zhuge Shang) --[member of]--> (Shu Han)
+3. (Zhuge Shang) --[grandchild]--> (Zhuge Liang)
+4. (Zhuge Zhan) --[member of]--> (Shu Han)
+5. (Zhuge Liang) --[position held]--> (Chancellor)
+6. (Zhuge Liang) --[member of]--> (Shu Han)
+7. (Deng Ai) --[member of]--> (Cao Wei)
+8. (Deng Ai) --[participant in conflict]--> (attack on Shu)
+9. (Shu Han) --[country]--> (China)
+10. (Shu Han) --[part of]--> (Three Kingdoms)
+11. (Cao Wei) --[country]--> (China)
+12. (Cao Wei) --[part of]--> (Three Kingdoms)
+13. (Fu) --[located in the administrative territorial entity]--> (Mianyang)
+14. (Yinping) --[located in the administrative territorial entity]--> (Wen County)
+15. (Wen County) --[located in the administrative territorial entity]--> (Longnan)
+16. (Mianzhu) --[located in the administrative territorial entity]--> (Sichuan)
+17. (Zhuge Zhan) --[place of death]--> (Mianzhu)
+18. (Zhuge Shang) --[place of death]--> (Mianzhu)
+19. (Zhuge Liang) --[influenced by]--> (Zhuge Zhan)
+20. (Zhuge Zhan) --[influenced by]--> (Zhuge Liang)
+
+ MISSED TRIPLES (in gold, not extracted) (21 total):
+----------------------------------------------------------------------------------------------------
+1. (Zhuge Shang) --[country of citizenship]--> (China)
+2. (Zhuge Shang) --[country of citizenship]--> (Shu Han)
+3. (China) --[contains the administrative territorial entity]--> (Sichuan)
+4. (China) --[contains the administrative territorial entity]--> (Gansu)
+5. (Zhuge Zhan) --[country of citizenship]--> (China)
+6. (Zhuge Zhan) --[father]--> (Zhuge Liang)
+7. (Zhuge Liang) --[country of citizenship]--> (China)
+8. (Zhuge Liang) --[child]--> (Zhuge Zhan)
+9. (Deng Ai) --[country of citizenship]--> (China)
+10. (Sichuan) --[country]--> (China)
+11. (Sichuan) --[located in the administrative territorial entity]--> (China)
+12. (Sichuan) --[contains the administrative territorial entity]--> (Mianyang)
+13. (Longnan) --[country]--> (China)
+14. (Longnan) --[contains the administrative territorial entity]--> (陰平)
+15. (Gansu) --[located in the administrative territorial entity]--> (China)
+16. (Gansu) --[country]--> (China)
+17. (Gansu) --[contains the administrative territorial entity]--> (Longnan)
+18. (Mianyang) --[country]--> (China)
+19. (緜竹) --[country]--> (China)
+20. (陰平) --[country]--> (China)
+21. (陰平) --[located in the administrative territorial entity]--> (Longnan)
+
+ RELATION LABEL MISMATCHES (3 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Zhuge Shang) --[member of]--> (Shu Han)
+   GOLD: (Zhuge Shang) --[country of citizenship]--> (Shu Han)
+2. PRED: (Zhuge Liang) --[influenced by]--> (Zhuge Zhan)
+   GOLD: (Zhuge Liang) --[child]--> (Zhuge Zhan)
+3. PRED: (Zhuge Zhan) --[influenced by]--> (Zhuge Liang)
+   GOLD: (Zhuge Zhan) --[father]--> (Zhuge Liang)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-docred-kg-two-adapter
+Model: qwen3.5-9b-docred-kg-two-adapter-v2 | Iteration: 0
+Entity F1: 0.919 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (17 total):
+----------------------------------------------------------------------------------------------------
+1. Zhuge Shang [PER]
+2. 263 [TIME]
+3. Shu Han [LOC]
+4. China [LOC]
+5. Shu [LOC]
+6. Zhuge Zhan [PER]
+7. Zhuge Liang [PER]
+8. Deng Ai [PER]
+9. Cao Wei [LOC]
+10. Fu [LOC] (aliases: 涪)
+11. Mianyang [LOC]
+12. Sichuan [LOC]
+13. Yinping [LOC] (aliases: 陰平)
+14. Longnan [LOC]
+15. Gansu [LOC]
+16. Mianzhu [LOC] (aliases: 緜竹)
+17. Huang Hao [PER]
+
+✗ HALLUCINATED ENTITIES (not in gold) (2 total):
+----------------------------------------------------------------------------------------------------
+1. Three Kingdoms [MISC]
+2. Wen County [LOC]
+
+ MISSED ENTITIES (in gold, not extracted) (1 total):
+----------------------------------------------------------------------------------------------------
+1. Three Kingdoms period [ORG]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (25 total):
+----------------------------------------------------------------------------------------------------
+1. (Zhuge Shang) --[country of citizenship]--> (China)
+2. (Zhuge Shang) --[father]--> (Zhuge Zhan)
+3. (Zhuge Shang) --[country of citizenship]--> (Shu Han)
+4. (China) --[contains the administrative territorial entity]--> (Sichuan)
+5. (China) --[contains the administrative territorial entity]--> (Gansu)
+6. (Zhuge Zhan) --[child]--> (Zhuge Shang)
+7. (Zhuge Zhan) --[country of citizenship]--> (China)
+8. (Zhuge Zhan) --[father]--> (Zhuge Liang)
+9. (Zhuge Liang) --[country of citizenship]--> (China)
+10. (Zhuge Liang) --[child]--> (Zhuge Zhan)
+11. (Deng Ai) --[country of citizenship]--> (China)
+12. (Sichuan) --[country]--> (China)
+13. (Sichuan) --[located in the administrative territorial entity]--> (China)
+14. (Sichuan) --[contains the administrative territorial entity]--> (Mianyang)
+15. (Longnan) --[country]--> (China)
+16. (Longnan) --[located in the administrative territorial entity]--> (Gansu)
+17. (Longnan) --[contains the administrative territorial entity]--> (陰平)
+18. (Gansu) --[located in the administrative territorial entity]--> (China)
+19. (Gansu) --[country]--> (China)
+20. (Gansu) --[contains the administrative territorial entity]--> (Longnan)
+21. (Mianyang) --[country]--> (China)
+22. (Mianyang) --[located in the administrative territorial entity]--> (Sichuan)
+23. (緜竹) --[country]--> (China)
+24. (陰平) --[country]--> (China)
+25. (陰平) --[located in the administrative territorial entity]--> (Longnan)
+
+
+

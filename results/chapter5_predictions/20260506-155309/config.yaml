@@ -1,0 +1,43 @@
+api:
+  api_key_env: OPENROUTER_API_KEY
+  base_url: https://openrouter.ai/api/v1
+dataset:
+  end: null
+  format: null
+  id_col: id
+  limit: 10
+  path: data/docred_10_subsample.jsonl
+  start: 0
+  text_col: text
+defaults:
+  cache_path: cache/kg_cache.json
+  cache_save_every: 10
+  constrain_relations: false
+  max_retries: 2
+  max_tokens: 16384
+  model: anthropic/claude-opus-4.7
+  reasoning_effort: none
+  request_timeout_s: 120.0
+  results_dir: results
+  seed: null
+  temperature: 0.0
+  top_p: 1.0
+  truncate_chars: 1000000
+  two_step: true
+entity_schema: schema/entity_schema.yaml
+gliner:
+  device: cpu
+  enabled: false
+  entity_labels: null
+  label_to_type_map: null
+  mode: hybrid
+  model_name: urchade/gliner_large-v2.1
+  threshold: 0.5
+models:
+- anthropic/claude-opus-4.7
+prompts:
+  entities: prompts/02_entity_extraction.yaml
+  general: prompts/01_general_kg.yaml
+  relations: prompts/03_relation_extraction.yaml
+relation_schema: schema/relation_schema.yaml
+run_id: 20260506-155309

@@ -1,0 +1,9 @@
+schema_version: '3.0'
+
+entity_types:
+  PER: "Person"
+  ORG: "Organization"
+  LOC: "Location"
+  TIME: "Time expression"
+  NUM: "Number"
+  MISC: "Miscellaneous"

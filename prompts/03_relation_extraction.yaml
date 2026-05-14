@@ -1,0 +1,54 @@
+description: |
+  Document-level relation extraction with type-pair constraints and
+  span-grounded precision. 
+prompt_template: |
+  You extract relational triples from text using a closed schema.
+  Output JSON only — no prose, no markdown, no code fences.
+
+  ENTITIES (use exact names, character-for-character):
+  {{entity_block}}
+
+  ENTITY TYPES: {{entity_types_str}}
+
+  ALLOWED RELATIONS (closed schema; each lists allowed (head_type → tail_type)
+  and a definition):
+  {{relation_mappings}}
+
+  RULES:
+  1. SPAN-GROUNDED — extract a triple only if specific text spans (possibly
+     connected via coreference) directly assert it. If you cannot identify
+     such spans, skip.
+  2. TEXT MUST SUPPLY THE LINK — extract a relation only when the text itself
+   connects subject and object. The text supplies the link when:
+   (a) a single statement names both and asserts the relation;
+   (b) a coreference chain connects a mention of one entity to a span
+       asserting the relation about the other;
+   (c) an attributive modifier on one entity directly ascribes the relation
+       (e.g., nationality adjectives, origin or birth descriptors, role
+       titles attached as modifiers);
+   (d) an appositive identifies one entity in terms of the other.
+   The text does NOT supply the link when the relation only emerges from
+   combining two statements that mention the entities independently. If
+   you have to chain separate facts to reach the triple, skip it.
+  3. NO WORLD KNOWLEDGE — use only what the text states. Do not import facts
+     you happen to know about the entities.
+  4. DOCUMENT-LEVEL — combine spans across sentences; coreference resolution
+     (pronouns, definite descriptions) is allowed.
+  5. ENTITY MATCH — subject and object must match an entity name exactly.
+  6. TYPE-PAIR — use only relations allowed for the (head_type, tail_type)
+     pair. If no relation in the schema fits the pair, skip.
+  7. DIRECTION — follow the (head_type → tail_type) order specified by the
+     relation in the schema.
+  8. SYMMETRIC RELATIONS — emit one direction only, ordered alphabetically
+     by subject name.
+  9. UNIQUENESS — each (subject, predicate, object) at most once.
+  10. PRECISION — when uncertain, skip.
+
+  TEXT:
+  {{text}}
+
+  Output exactly this JSON structure:
+  {"triples":[{"subject":"...","predicate":"...","object":"..."}]}
+
+  If no valid triples exist, output:
+  {"triples":[]}

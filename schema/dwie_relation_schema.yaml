@@ -1,0 +1,197 @@
+schema_version: '3.0'
+relations:
+  based_in0:
+    label: based in (country)
+    description: organization or entity is based in a country
+  in0:
+    label: located in (country)
+    description: entity is located in a country
+  citizen_of:
+    label: citizen of
+    description: person is a citizen of a country
+  based_in0-x:
+    label: based in (country, inferred)
+    description: organization or entity is based in a country (inferred through chain)
+  citizen_of-x:
+    label: citizen of (inferred)
+    description: person is a citizen of a country (inferred through chain)
+  member_of:
+    label: member of
+    description: person or entity is a member of an organization
+  gpe0:
+    label: administrative parent (country)
+    description: geopolitical entity is part of a country
+  in0-x:
+    label: located in (country, inferred)
+    description: entity is located in a country (inferred through chain)
+  agent_of:
+    label: agent of
+    description: person acts as agent or representative of an organization
+  head_of:
+    label: head of
+    description: person is the head or leader of an organization
+  agency_of:
+    label: agency of
+    description: organization is an agency of a government or larger entity
+  player_of:
+    label: player of
+    description: athlete plays for a sports team
+  agency_of-x:
+    label: agency of (inferred)
+    description: organization is an agency of a government (inferred)
+  head_of_state:
+    label: head of state
+    description: person is the head of state of a country
+  head_of_state-x:
+    label: head of state (inferred)
+    description: person is the head of state (inferred)
+  appears_in:
+    label: appears in
+    description: entity appears in a work or event
+  vs:
+    label: versus
+    description: entity is in opposition or competition with another entity
+  head_of_gov:
+    label: head of government
+    description: person is the head of government of a country
+  head_of_gov-x:
+    label: head of government (inferred)
+    description: person is the head of government (inferred)
+  minister_of:
+    label: minister of
+    description: person is a minister of a government
+  minister_of-x:
+    label: minister of (inferred)
+    description: person is a minister (inferred)
+  based_in2:
+    label: based in (city/district)
+    description: organization is based in a city or district
+  event_in0:
+    label: event in (country)
+    description: event takes place in a country
+  part_of:
+    label: part of
+    description: entity is part of a larger entity
+  in2:
+    label: located in (city/district)
+    description: entity is located in a city or district
+  created_by:
+    label: created by
+    description: work or entity was created by a person or organization
+  agent_of-x:
+    label: agent of (inferred)
+    description: person acts as agent of an organization (inferred)
+  award_received:
+    label: award received
+    description: person or entity received an award
+  institution_of:
+    label: institution of
+    description: institution belongs to or is part of a country or organization
+  ministry_of:
+    label: ministry of
+    description: ministry belongs to a government
+  coach_of:
+    label: coach of
+    description: person is the coach of a sports team
+  won_vs:
+    label: won against
+    description: entity won a competition or conflict against another
+  spouse_of:
+    label: spouse of
+    description: person is the spouse of another person
+  directed_by:
+    label: directed by
+    description: work was directed by a person
+  is_meeting:
+    label: is meeting
+    description: event is a meeting between entities
+  event_in2:
+    label: event in (city/district)
+    description: event takes place in a city or district
+  spokesperson_of:
+    label: spokesperson of
+    description: person is the spokesperson of an organization
+  plays_in:
+    label: plays in
+    description: person plays a role in a work
+  gpe1:
+    label: administrative parent (state/region)
+    description: geopolitical entity is part of a state or region
+  product_of:
+    label: product of
+    description: product is made by an organization
+  based_in1:
+    label: based in (state/region)
+    description: organization is based in a state or region
+  child_of:
+    label: child of
+    description: person is the child of another person
+  parent_of:
+    label: parent of
+    description: person is the parent of another person
+  signed_by:
+    label: signed by
+    description: agreement or treaty was signed by a person or entity
+  character_in:
+    label: character in
+    description: fictional character appears in a work
+  law_of:
+    label: law of
+    description: law belongs to a jurisdiction
+  gpe2:
+    label: administrative parent (city/district)
+    description: geopolitical entity is part of a city or district
+  in1:
+    label: located in (state/region)
+    description: entity is located in a state or region
+  mayor_of:
+    label: mayor of
+    description: person is the mayor of a city
+  advisor_of:
+    label: advisor of
+    description: person is an advisor to a person or organization
+  present_in0:
+    label: present in (country)
+    description: entity is present in a country
+  artifact_of:
+    label: artifact of
+    description: artifact belongs to or originates from an entity
+  royalty_of:
+    label: royalty of
+    description: person is royalty of a country
+  founder_of:
+    label: founder of
+    description: person founded an organization
+  sibling:
+    label: sibling
+    description: person is a sibling of another person
+  event_in:
+    label: event in
+    description: event takes place in a location
+  played_by:
+    label: played by
+    description: character is played by an actor
+  brand_of:
+    label: brand of
+    description: brand belongs to a company
+  event_in0-x:
+    label: event in (country, inferred)
+    description: event takes place in a country (inferred)
+  based_in1-x:
+    label: based in (state/region, inferred)
+    description: organization is based in a state or region (inferred)
+  sanctions:
+    label: sanctions
+    description: entity imposes sanctions on another entity
+  based_in2-x:
+    label: based in (city/district, inferred)
+    description: organization is based in a city/district (inferred)
+  publisher:
+    label: publisher
+    description: work is published by an organization
+  event_in1:
+    label: event in (state/region)
+    description: event takes place in a state or region
+  artifact_of-x:
+    label: artifact of (inferred)
+    description: artifact belongs to an entity (inferred)

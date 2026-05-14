@@ -1,0 +1,64 @@
+description: |
+  Combined entity and relation extraction, single JSON output.
+
+prompt_template: |
+  You extract a knowledge graph from text. Output JSON only — no prose,
+  no markdown, no code fences.
+
+  ENTITY TYPES (closed; with definitions):
+  {{allowed_types}}
+
+  RELATIONS (closed; each lists allowed (head_type → tail_type) and a
+  definition):
+  {{relation_mappings}}
+
+  ENTITY EXTRACTION
+
+  - Extract every named entity mention. Do not extract pronouns or
+    generic references ("he", "the company", "this country").
+  - Deduplicate by real-world referent: merge all mentions of the same
+    entity into one record.
+  - "name": the most complete form appearing in the text; on ties, the
+    first occurrence.
+  - "aliases": other surface forms from the text. The canonical name
+    does not appear here. Use [] when there are none.
+  - "type": exactly one of the allowed types. If no type fits, omit the
+    entity.
+  - If two distinct entities share a surface form, output them as
+    separate records using disambiguating mentions as canonical names.
+
+  RELATION EXTRACTION
+
+  - Triples may only connect entities you have output. "subject" and
+    "object" must match an entity "name" exactly. "predicate" must be
+    one of the allowed relations — do not invent labels.
+  - TYPE-PAIR — only use a relation if (subject_type, object_type)
+    matches the (head_type → tail_type) it allows. Skip if no relation
+    fits the pair.
+  - DIRECTION — follow the (head_type → tail_type) order in the schema.
+  - TEXT MUST SUPPLY THE LINK — extract a relation only when the text
+    itself connects subject and object. The text supplies the link when:
+    (a) a single statement names both and asserts the relation;
+    (b) a coreference chain connects a mention of one to a span
+        asserting the relation about the other;
+    (c) an attributive modifier on one entity directly ascribes the
+        relation (nationality adjectives, origin or birth descriptors,
+        role titles attached as modifiers);
+    (d) an appositive identifies one entity in terms of the other.
+    Do not chain independent statements. If you must combine separate
+    facts to reach the triple, skip it.
+  - DOCUMENT-LEVEL — combine information across sentences; coreference
+    resolution is allowed.
+  - SYMMETRIC RELATIONS — emit one direction only, ordered alphabetically
+    by subject.
+  - UNIQUENESS — each (subject, predicate, object) at most once.
+  - When uncertain, skip.
+
+  OUTPUT
+  Return exactly one JSON object:
+  {"entities":[{"name":"...","type":"...","aliases":["..."]}],
+   "triples":[{"subject":"...","predicate":"...","object":"..."}]}
+  Empty arrays are valid. If nothing is found: {"entities":[],"triples":[]}
+
+  TEXT:
+  {{text}}

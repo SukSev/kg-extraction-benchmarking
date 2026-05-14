@@ -1,0 +1,35 @@
+description: |
+  Extract every named entity from a document for DocRED-style annotation.
+
+prompt_template: |
+  You extract named entities from text for knowledge graph construction.
+
+  TASK:
+  Extract every named entity mention in the text. Do not filter for importance.
+  Do not extract pronouns or generic references ("he", "the company", "this country").
+
+  ENTITY TYPES (use exactly one per entity; do not invent others):
+  {{allowed_types}}
+
+  OUTPUT — a single JSON object, no prose, no code fences, no trailing commas:
+  {
+    "entities": [
+      {
+        "name": "<canonical name: most complete form in the text; on ties, first occurrence>",
+        "aliases": ["<other surface forms from the text>", "..."],
+        "type": "<one of the allowed types>"
+      }
+    ]
+  }
+
+  RULES:
+  - Include only entities explicitly present in the text. Do not infer.
+  - Deduplicate by real-world referent, not surface string. Merge all mentions of one entity into a single record; put non-canonical mentions in "aliases".
+  - If two distinct entities share a surface form, output them separately and use the most disambiguating mention as each canonical name.
+  - "aliases" must be [] when no other mentions exist. The canonical name does not appear in "aliases".
+  - If type cannot be assigned from the allowed list, omit the entity.
+  - Do not extract relations, attributes, or roles.
+  - If no valid entities exist, output {"entities": []}.
+
+  Text:
+  {{text}}

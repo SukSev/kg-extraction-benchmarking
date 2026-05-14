@@ -1,0 +1,33 @@
+{
+  "run_id": "20260506-220827",
+  "start_time": "2026-05-06T22:08:27.409678",
+  "total_documents": 10,
+  "total_iterations": 1,
+  "models": {
+    "qwen/qwen3.5-9b": {
+      "iterations": {
+        "1": {
+          "documents_processed": 10,
+          "documents_failed": 0,
+          "total_triples": 183,
+          "total_entities": 135,
+          "total_tokens": 41315,
+          "total_latency_ms": 81062,
+          "cache_hits": 9,
+          "cache_misses": 1,
+          "cache_bypassed": 0,
+          "truncation_count": 0,
+          "new_relations_count": 0,
+          "avg_triples_per_doc": 18.3,
+          "avg_entities_per_doc": 13.5,
+          "avg_tokens_per_doc": 4131.5,
+          "avg_latency_ms": 8106.2
+        }
+      }
+    }
+  },
+  "errors": [],
+  "end_time": "2026-05-06T22:08:42.701499",
+  "cache_entries": 20,
+  "total_errors": 0
+}

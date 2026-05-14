@@ -1,0 +1,65 @@
+#Config.yaml
+api:
+  base_url: "https://openrouter.ai/api/v1"
+  api_key_env: "OPENROUTER_API_KEY"
+
+defaults:
+  model: "gemini-3.1-pro-preview"
+  temperature: 0.0
+  max_tokens: 4096 # Max output tokens
+  truncate_chars: 1000000
+  cache_path: "cache/kg_cache.json"
+  cache_save_every: 10  # Save cache every N documents
+  results_dir: "results"
+  two_step: true  # Whether to do separate entity and relation extraction steps
+  constrain_relations: true  # Enum-constrain relation predicates during generation (prevents out-of-schema predicates)
+  reasoning_effort: "low"  # OpenRouter reasoning.effort: "none" suppresses chain-of-thought; set to null to omit
+  request_timeout_s: 120.0  # Per-request HTTP timeout in seconds
+  max_retries: 2  # Max retries for failed API calls
+  top_p: 1.0
+  #seed: 42
+
+dataset:
+  path: "data/docred_10_subsample.jsonl"
+  id_col: "id"
+  text_col: "text"
+  #start: 15      # Start index (default: 0)
+  #end: 16      # End index (default: null = all)
+  # or
+  limit: 10  # Just take first N
+  
+#models: [anthropic/claude-opus-4.7, qwen/qwen3.5-9b] # When multiple models are listed, each document is processed by all models for comparison.
+
+# GLiNER configuration for entity extraction
+gliner:
+  enabled: false
+  model_name: "urchade/gliner_large-v2.1"  # "urchade/gliner_large-v2.1"
+  device: "cpu"  # or "cuda" for GPU, "mps" for Apple Silicon
+  threshold: 0.5  # Confidence threshold (0.0-1.0)
+  
+  # Mode: "gliner_only" or "hybrid"
+  # - gliner_only: Only extract entities with GLiNER (no relations)
+  # - hybrid: GLiNER for entities + LLM for relations (recommended)
+  mode: "hybrid"
+  
+  # Optional: Specify which entity labels to extract
+  # If not specified, will infer from entity_schema
+  # entity_labels:
+  #   - person
+  #   - organization
+  #   - location
+  
+  # Optional: Custom mapping from GLiNER labels to DocRED entity types
+  # If not specified, will use default mapping
+  # label_to_type_map:
+  #   person: PER
+  #   organization: ORG
+  #   location: LOC
+
+prompts:
+  general: "prompts/01_general_kg.yaml"
+  entities: "prompts/02_entity_extraction.yaml"
+  relations: "prompts/03_relation_extraction.yaml"
+
+entity_schema: "schema/entity_schema.yaml"
+relation_schema: "schema/relation_schema.yaml"

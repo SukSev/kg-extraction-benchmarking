@@ -1,0 +1,54 @@
+{
+  "run_id": "20260506-144813",
+  "start_time": "2026-05-06T14:48:13.871335",
+  "total_documents": 10,
+  "total_iterations": 1,
+  "models": {
+    "anthropic/claude-opus-4.7": {
+      "iterations": {
+        "1": {
+          "documents_processed": 10,
+          "documents_failed": 0,
+          "total_triples": 107,
+          "total_entities": 171,
+          "total_tokens": 56888,
+          "total_latency_ms": 136385,
+          "cache_hits": 0,
+          "cache_misses": 10,
+          "cache_bypassed": 0,
+          "truncation_count": 0,
+          "new_relations_count": 0,
+          "avg_triples_per_doc": 10.7,
+          "avg_entities_per_doc": 17.1,
+          "avg_tokens_per_doc": 5688.8,
+          "avg_latency_ms": 13638.5
+        }
+      }
+    },
+    "qwen/qwen3.5-9b": {
+      "iterations": {
+        "1": {
+          "documents_processed": 2,
+          "documents_failed": 0,
+          "total_triples": 20,
+          "total_entities": 24,
+          "total_tokens": 7752,
+          "total_latency_ms": 45697,
+          "cache_hits": 0,
+          "cache_misses": 2,
+          "cache_bypassed": 0,
+          "truncation_count": 0,
+          "new_relations_count": 0,
+          "avg_triples_per_doc": 10.0,
+          "avg_entities_per_doc": 12.0,
+          "avg_tokens_per_doc": 3876.0,
+          "avg_latency_ms": 22848.5
+        }
+      }
+    }
+  },
+  "errors": [],
+  "end_time": "2026-05-06T15:00:08.729813",
+  "cache_entries": 24,
+  "total_errors": 0
+}

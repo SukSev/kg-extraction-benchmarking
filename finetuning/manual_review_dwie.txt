@@ -1,0 +1,2523 @@
+====================================================================================================
+DOCUMENT: DW_1095032
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+Mzoudi Verdict Postponed Amid New Testimony Al Qaeda is allegedly trying to assassinate Abdelghani
+Mzoudi, who is on trial in Germany for his suspected involvement in the Sept. 11 attacks, a witness
+said on Thursday. The expected verdict has now been postponed. Mzoudi had been released from jail on
+Dec. 11 after an anonymous witness said he was not involved in planning the attacks. A Hamburg court
+had been expected to announce its verdict on Thursday but in a surprising turn of events, judges
+agreed to hear new testimony that allegedly incriminates the 31-year-old. The new witness for the
+prosecution is a former Iranian intelligence agent, according to Mzoudi’s lawyers. A police officer
+who interrogated the man said the witness claimed to have received an e-mail in which Mzoudi is
+named as a member of the outside circle of the Hamburg terrorist cell around Sept. 11 hijacker
+Mohammed Atta. According to the police officer’s testimony, the e-mail mentioned a person, who is on
+trial in Germany and has been released to help law enforcement authorities in their search for
+further members of the terrorist cell. That’s why al Qaeda was allegedly planning to “eliminate”
+Mzoudi, the officer said. He added that the Iranian intelligence agent had asked for money to
+testify against Mzoudi. “He said he had to make a living,” the officer said. Allegedly the agent
+warned U.S. authorities of planned terrorist attacks prior to Sept. 11. The prosecution has asked
+the court to take a 30-day recess in order to evaluate the testimony. On Thursday, judges will also
+hear testimony from a federal prosecutor and another police officer who interrogated the man.
+Acquittal likely until now Mzoudi had been expected to leave the courtroom a free man after his Dec.
+11 release from prison: An anonymous witness had cleared him of any involvement in planning the
+Sept. 11 attacks. Ramzi Binalshibh, the mastermind behind the attacks who is now in U.S. custody, is
+believed to be that witness. The defense has asked the court to acquit their client, while
+prosecutors are calling for a sentence of 15 years in prison for belonging to a terrorist
+organization and abetting murder in more than 3,000 cases. German authorities have said they plan to
+deport Mzoudi to his home country of Morocco in case of an acquittal. Mzoudi has been trying to stay
+in Germany, saying that he fears getting arrested in Morocco or facing extradition to the U.S.
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (14 total):
+----------------------------------------------------------------------------------------------------
+1. Germany [LOC]
+2. Al Qaeda [ORG]
+3. Abdelghani Mzoudi [PER]
+4. Sept. 11 [TIME]
+5. Thursday [TIME]
+6. Dec. 11 [TIME]
+7. Hamburg [LOC]
+8. Iranian [LOC]
+9. hijacker [MISC]
+10. Mohammed Atta [PER]
+11. U.S. [LOC]
+12. Ramzi Binalshibh [PER]
+13. German [LOC]
+14. Morocco [LOC]
+
+GOLD STANDARD TRIPLES (4 total):
+----------------------------------------------------------------------------------------------------
+1. (Abdelghani Mzoudi) --[citizen of]--> (Morocco)
+2. (Hamburg) --[located in (country)]--> (Germany)
+3. (Hamburg) --[located in (country, inferred)]--> (German)
+4. (German) --[administrative parent (country)]--> (Germany)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-baseline-no-adapter
+Model: qwen3.5-9b-dwie-baseline-no-adapter | Iteration: 0
+Entity F1: 0.800 | Triple F1: 0.111
+====================================================================================================
+
+✓ MATCHED ENTITIES (12 total):
+----------------------------------------------------------------------------------------------------
+1. Abdelghani Mzoudi [PER] (aliases: Mzoudi)
+2. Al Qaeda [ORG]
+3. Germany [LOC]
+4. Sept. 11 [TIME]
+5. Thursday [TIME]
+6. Dec. 11 [TIME]
+7. Hamburg [LOC]
+8. Iranian [MISC]
+9. Mohammed Atta [PER]
+10. U.S. [LOC]
+11. Ramzi Binalshibh [PER]
+12. Morocco [LOC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (4 total):
+----------------------------------------------------------------------------------------------------
+1. 31-year-old [NUM]
+2. 30-day [NUM]
+3. 15 years [NUM]
+4. 3,000 [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (2 total):
+----------------------------------------------------------------------------------------------------
+1. hijacker [MISC]
+2. German [LOC]
+
+ MATCHED TRIPLES (1 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Abdelghani Mzoudi) --[citizen of]--> (Morocco)
+
+ HALLUCINATED TRIPLES (not in gold) (13 total):
+----------------------------------------------------------------------------------------------------
+1. (Abdelghani Mzoudi) --[on trial in]--> (Germany)
+2. (Abdelghani Mzoudi) --[member of]--> (Al Qaeda)
+3. (Abdelghani Mzoudi) --[based in]--> (Morocco)
+4. (Abdelghani Mzoudi) --[involved in]--> (Sept. 11)
+5. (Abdelghani Mzoudi) --[involved in]--> (Hamburg)
+6. (Abdelghani Mzoudi) --[age]--> (31-year-old)
+7. (Ramzi Binalshibh) --[mastermind of]--> (Sept. 11)
+8. (Ramzi Binalshibh) --[in custody of]--> (U.S.)
+9. (Mohammed Atta) --[member of]--> (Hamburg terrorist cell)
+10. (Mohammed Atta) --[involved in]--> (Sept. 11)
+11. (German authorities) --[plan to deport]--> (Abdelghani Mzoudi)
+12. (Abdelghani Mzoudi) --[fears arrest in]--> (Morocco)
+13. (Abdelghani Mzoudi) --[fears extradition to]--> (U.S.)
+
+ MISSED TRIPLES (in gold, not extracted) (3 total):
+----------------------------------------------------------------------------------------------------
+1. (Hamburg) --[located in (country)]--> (Germany)
+2. (Hamburg) --[located in (country, inferred)]--> (German)
+3. (German) --[administrative parent (country)]--> (Germany)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-two-adapter
+Model: qwen3.5-9b-dwie-two-adapter | Iteration: 0
+Entity F1: 0.774 | Triple F1: 0.200
+====================================================================================================
+
+✓ MATCHED ENTITIES (12 total):
+----------------------------------------------------------------------------------------------------
+1. Al Qaeda [ORG] (aliases: al Qaeda)
+2. Abdelghani Mzoudi [PER]
+3. Germany [LOC] (aliases: German)
+4. Sept. 11 [TIME]
+5. Thursday [TIME]
+6. Dec. 11 [TIME]
+7. Hamburg [LOC]
+8. Iranian [LOC]
+9. Mohammed Atta [PER]
+10. U.S. [LOC]
+11. Ramzi Binalshibh [PER]
+12. Morocco [LOC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (5 total):
+----------------------------------------------------------------------------------------------------
+1. Mzoudi [PER]
+2. 31-year-old [NUM]
+3. 30-day [TIME]
+4. 15 years [TIME]
+5. 3,000 [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (2 total):
+----------------------------------------------------------------------------------------------------
+1. hijacker [MISC]
+2. German [LOC]
+
+ MATCHED TRIPLES (1 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Abdelghani Mzoudi) --[citizen of]--> (Morocco)
+
+ HALLUCINATED TRIPLES (not in gold) (5 total):
+----------------------------------------------------------------------------------------------------
+1. (Mzoudi) --[citizen of]--> (Morocco)
+2. (Mzoudi) --[country of citizenship]--> (Morocco)
+3. (Abdelghani Mzoudi) --[country of citizenship]--> (Morocco)
+4. (Ramzi Binalshibh) --[country of citizenship]--> (U.S.)
+5. (Ramzi Binalshibh) --[citizen of]--> (U.S.)
+
+ MISSED TRIPLES (in gold, not extracted) (3 total):
+----------------------------------------------------------------------------------------------------
+1. (Hamburg) --[located in (country)]--> (Germany)
+2. (Hamburg) --[located in (country, inferred)]--> (German)
+3. (German) --[administrative parent (country)]--> (Germany)
+
+
+
+====================================================================================================
+DOCUMENT: DW_1213203
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+Eastern Germany's EU Funds in Danger of Drying Up The EU's competition commissioner met with the
+heads of Germany's eastern states to discuss future financial support for the region, which may no
+longer be a top priority following enlargement. The heads of Germany's economically depressed
+eastern states could be forgiven for going on the defensive prior to their meeting in Brandenburg
+with Mario Monti, the European commissioner for competition. With 10 mainly former communist
+countries now in the European Union, eastern Germany's economic problems suddenly don't seem so bad.
+And that means the region is in danger of losing some of the EU's development aid that, together
+with the so-called "solidarity payments" from western Germany, have funded reconstruction projects
+in the former East Germany. Reconstruction far from over During the meeting on Monday, Brandenburg's
+premier Matthias Platzeck said it would be difficult to explain to people in eastern Germany that
+their region would have to take a funding cutback. All the progress that's been made in recent years
+is still very fragile, Platzeck said. Eastern Germany had been completely deindustrialized after the
+collapse of the GDR, and rebuilding the region is far from over, he added. There have been no
+concrete signs yet as to how big a cut in EU subsidies the eastern German states would have to
+reckon with. The European Commission is conducting a comprehensive review of its regional aid policy
+in order to introduce new guidelines and criteria to come into effect on Jan.1, 2007. No reason to
+worry Monti (photo) said it was important for him to talk with eastern German leaders about their
+worries. He assured them that they can be confident about their region's future. Eastern Germany has
+gone from the outer edges to the very center of the EU -- a development that would soon manifest
+itself in further growth and development, he said. Statistically speaking, eastern Germany is no
+longer among the poorest regions in the EU, now that the bloc has expanded eastwards to include
+several ex-communist states with struggling economies. However, unemployment in Germany's eastern
+states is over 20 percent, and despite an estimated €1.25 trillion ($1.5) in aid, the economic gap
+separating east and west hasn't been closed. Platzeck said that parts of the European Commission's
+plan to reform its regional aid policy will only exacerbate the problem. The premier of Saxony-
+Anhalt, Wolfgang Böhmer, said that without financial help from Brussels his state would face a
+budget emergency. Last month, a government-commissioned report came to the conclusion that the east
+German reconstruction project was a failure. But Platzeck said accusations of ineffectiveness are
+unfair. He said 47 of the 50 large-scale development projects in his state of Brandenburg were
+working very well. Brandenburg's state government has already divided the region into two zones, so
+that it can at least apply for the highest level of EU funding for the poorer northern half.
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (18 total):
+----------------------------------------------------------------------------------------------------
+1. East Germany [LOC]
+2. European Union [ORG]
+3. Mario Monti [PER]
+4. Matthias Platzeck [PER]
+5. Germany [LOC]
+6. Brandenburg [LOC]
+7. European [LOC]
+8. Monday [TIME]
+9. premier [MISC]
+10. Eastern Germany [LOC]
+11. German [LOC]
+12. European Commission [ORG]
+13. Jan.1, 2007 [TIME]
+14. €1.25 trillion [NUM]
+15. $1.5 [NUM]
+16. Saxony-Anhalt [LOC]
+17. Wolfgang Böhmer [PER]
+18. Brussels [LOC]
+
+GOLD STANDARD TRIPLES (16 total):
+----------------------------------------------------------------------------------------------------
+1. (Mario Monti) --[member of]--> (European Union)
+2. (Matthias Platzeck) --[agent of]--> (Brandenburg)
+3. (Matthias Platzeck) --[citizen of]--> (Germany)
+4. (Matthias Platzeck) --[citizen of (inferred)]--> (German)
+5. (Matthias Platzeck) --[head of government]--> (Brandenburg)
+6. (Brandenburg) --[located in (country)]--> (Germany)
+7. (Brandenburg) --[located in (country, inferred)]--> (German)
+8. (German) --[administrative parent (country)]--> (Germany)
+9. (European Commission) --[institution of]--> (European Union)
+10. (European Commission) --[part of]--> (European Union)
+11. (Saxony-Anhalt) --[located in (country)]--> (Germany)
+12. (Saxony-Anhalt) --[located in (country, inferred)]--> (German)
+13. (Wolfgang Böhmer) --[agent of]--> (Saxony-Anhalt)
+14. (Wolfgang Böhmer) --[citizen of]--> (Germany)
+15. (Wolfgang Böhmer) --[citizen of (inferred)]--> (German)
+16. (Wolfgang Böhmer) --[head of government]--> (Saxony-Anhalt)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-baseline-no-adapter
+Model: qwen3.5-9b-dwie-baseline-no-adapter | Iteration: 0
+Entity F1: 0.667 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (12 total):
+----------------------------------------------------------------------------------------------------
+1. Eastern Germany [LOC]
+2. EU [ORG] (aliases: European Union, European Commission, the bloc)
+3. Mario Monti [PER] (aliases: Monti)
+4. Matthias Platzeck [PER] (aliases: Platzeck)
+5. Wolfgang Böhmer [PER] (aliases: Böhmer)
+6. Germany [LOC] (aliases: western Germany, eastern Germany, east German, Germany's eastern states)
+7. Brandenburg [LOC]
+8. Saxony-Anhalt [LOC]
+9. Brussels [LOC]
+10. Monday [TIME]
+11. Jan.1, 2007 [TIME]
+12. €1.25 trillion [NUM] (aliases: $1.5)
+
+✗ HALLUCINATED ENTITIES (not in gold) (6 total):
+----------------------------------------------------------------------------------------------------
+1. GDR [ORG]
+2. last month [TIME]
+3. 10 [NUM]
+4. 20 percent [NUM]
+5. 47 [NUM]
+6. 50 [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (6 total):
+----------------------------------------------------------------------------------------------------
+1. East Germany [LOC]
+2. European [LOC]
+3. premier [MISC]
+4. German [LOC]
+5. European Commission [ORG]
+6. $1.5 [NUM]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (14 total):
+----------------------------------------------------------------------------------------------------
+1. (Mario Monti) --[agent of]--> (EU)
+2. (Matthias Platzeck) --[head of]--> (Brandenburg)
+3. (Wolfgang Böhmer) --[head of]--> (Saxony-Anhalt)
+4. (Mario Monti) --[based in (city/district)]--> (Brussels)
+5. (EU) --[located in (city/district)]--> (Brussels)
+6. (Eastern Germany) --[part of]--> (Germany)
+7. (Brandenburg) --[part of]--> (Eastern Germany)
+8. (Saxony-Anhalt) --[part of]--> (Eastern Germany)
+9. (Germany) --[part of]--> (EU)
+10. (Eastern Germany) --[event in]--> (Monday)
+11. (Matthias Platzeck) --[appears in]--> (Monday)
+12. (Mario Monti) --[appears in]--> (Monday)
+13. (Eastern Germany) --[artifact of]--> (GDR)
+14. (GDR) --[part of]--> (Eastern Germany)
+
+ MISSED TRIPLES (in gold, not extracted) (16 total):
+----------------------------------------------------------------------------------------------------
+1. (Mario Monti) --[member of]--> (European Union)
+2. (Matthias Platzeck) --[agent of]--> (Brandenburg)
+3. (Matthias Platzeck) --[citizen of]--> (Germany)
+4. (Matthias Platzeck) --[citizen of (inferred)]--> (German)
+5. (Matthias Platzeck) --[head of government]--> (Brandenburg)
+6. (Brandenburg) --[located in (country)]--> (Germany)
+7. (Brandenburg) --[located in (country, inferred)]--> (German)
+8. (German) --[administrative parent (country)]--> (Germany)
+9. (European Commission) --[institution of]--> (European Union)
+10. (European Commission) --[part of]--> (European Union)
+11. (Saxony-Anhalt) --[located in (country)]--> (Germany)
+12. (Saxony-Anhalt) --[located in (country, inferred)]--> (German)
+13. (Wolfgang Böhmer) --[agent of]--> (Saxony-Anhalt)
+14. (Wolfgang Böhmer) --[citizen of]--> (Germany)
+15. (Wolfgang Böhmer) --[citizen of (inferred)]--> (German)
+16. (Wolfgang Böhmer) --[head of government]--> (Saxony-Anhalt)
+
+ RELATION LABEL MISMATCHES (5 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Mario Monti) --[agent of]--> (EU)
+   GOLD: (Mario Monti) --[member of]--> (European Union)
+2. PRED: (Matthias Platzeck) --[head of]--> (Brandenburg)
+   GOLD: (Matthias Platzeck) --[agent of]--> (Brandenburg)
+3. PRED: (Wolfgang Böhmer) --[head of]--> (Saxony-Anhalt)
+   GOLD: (Wolfgang Böhmer) --[agent of]--> (Saxony-Anhalt)
+4. PRED: (Brandenburg) --[part of]--> (Eastern Germany)
+   GOLD: (Brandenburg) --[located in (country)]--> (Germany)
+5. PRED: (Saxony-Anhalt) --[part of]--> (Eastern Germany)
+   GOLD: (Saxony-Anhalt) --[located in (country)]--> (Germany)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-two-adapter
+Model: qwen3.5-9b-dwie-two-adapter | Iteration: 0
+Entity F1: 0.810 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (17 total):
+----------------------------------------------------------------------------------------------------
+1. EU [ORG] (aliases: European Union)
+2. Germany [LOC]
+3. Brandenburg [LOC]
+4. Mario Monti [PER]
+5. European [LOC]
+6. eastern Germany [LOC]
+7. East Germany [LOC]
+8. Monday [TIME]
+9. Matthias Platzeck [PER] (aliases: Platzeck)
+10. European Commission [ORG]
+11. Jan.1, 2007 [TIME]
+12. German [LOC]
+13. €1.25 trillion [NUM]
+14. $1.5 [NUM]
+15. Saxony-Anhalt [LOC]
+16. Wolfgang Böhmer [PER]
+17. Brussels [LOC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (7 total):
+----------------------------------------------------------------------------------------------------
+1. EU Funds [MISC]
+2. 10 [NUM]
+3. GDR [ORG]
+4. Monti [PER]
+5. 20 percent [NUM]
+6. 47 [NUM]
+7. 50 [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (1 total):
+----------------------------------------------------------------------------------------------------
+1. premier [MISC]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (16 total):
+----------------------------------------------------------------------------------------------------
+1. (Mario Monti) --[member of]--> (European Union)
+2. (Matthias Platzeck) --[agent of]--> (Brandenburg)
+3. (Matthias Platzeck) --[citizen of]--> (Germany)
+4. (Matthias Platzeck) --[citizen of (inferred)]--> (German)
+5. (Matthias Platzeck) --[head of government]--> (Brandenburg)
+6. (Brandenburg) --[located in (country)]--> (Germany)
+7. (Brandenburg) --[located in (country, inferred)]--> (German)
+8. (German) --[administrative parent (country)]--> (Germany)
+9. (European Commission) --[institution of]--> (European Union)
+10. (European Commission) --[part of]--> (European Union)
+11. (Saxony-Anhalt) --[located in (country)]--> (Germany)
+12. (Saxony-Anhalt) --[located in (country, inferred)]--> (German)
+13. (Wolfgang Böhmer) --[agent of]--> (Saxony-Anhalt)
+14. (Wolfgang Böhmer) --[citizen of]--> (Germany)
+15. (Wolfgang Böhmer) --[citizen of (inferred)]--> (German)
+16. (Wolfgang Böhmer) --[head of government]--> (Saxony-Anhalt)
+
+
+
+====================================================================================================
+DOCUMENT: DW_1269079
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+German Know-How For China's Energy Sector Energy is becoming a scarce resource in China and Beijing
+is looking for alternatives. On Friday, Germany's foreign minister inaugurated one of the largest
+German-Chinese joint ventures for solar energy there. The facility in Jinan is being billed as the
+largest solar collector plant in the world. The site in this eastern Chinese city, run by a Sino-
+German joint venture, produces solar collectors to heat water. It is a market that promises massive
+electricity savings in a country struggling with a potential shortfall this year of 30 million
+kilowatts. "China has recognized the urgent ecological issues that go along with strong economic
+growth and the increasing need for energy," German Foreign Minister Joschka Fischer told German
+business representatives at the inauguration ceremony. "I am especially happy that China has made
+decisive steps towards using renewable energy and the development of a more environmentally-friendly
+energy sector," he added. Solar power instead of chocolate The joint venture is owned by the German
+vacuum tube solar collector manufacturer Paradigma, Karlsbad, and Chinese glass tubing producer
+Linuo in Jinan. Paradigma's major shareholder is Alfred Ritter, better-known for his chocolate
+company Ritter Sport. "With this joint venture, we are following a strategy to go where the markets
+are," Ritter said. "In China, we're producing for the Asian market, in Germany, for the European
+market." Germany sees the Shangdong Linuo Paradigma plant as the largest new venture in a virtually
+untapped market. "There are extraordinary opportunities here not only for large corporations, but
+also for mid-sized and small German companies," said Fischer, who is currently touring Asia with a
+German business delegation. China's energy resources are running out China, the world's largest
+solar energy market, is facing its worst energy crisis since the 1980s. It has been set off by the
+rapid development of power-hungry industries such as automobiles, iron and steel, as well as rapid
+urbanization and a rise in living standards. Energy production relative to buying power is four
+times more expensive in China than in other industrialized nations. At the same time, it is
+drastically depleting its coal deposits and oil imports are soaring. The symptoms of the shortages
+are visible throughout China. In order to feed Beijing's growing energy needs, frequent blackouts
+occur across the country. Many companies have begun working at night and on weekends to avoid high-
+use periods and more than 6,000 companies in Beijing have ordered one-week paid vacations this
+summer to save energy.
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (22 total):
+----------------------------------------------------------------------------------------------------
+1. China [LOC]
+2. Shangdong Linuo Paradigma [ORG]
+3. Alfred Ritter [PER]
+4. Joschka Fischer [PER]
+5. German [LOC]
+6. Beijing [LOC]
+7. Friday [TIME]
+8. Germany [LOC]
+9. Chinese [LOC]
+10. Jinan [LOC]
+11. Sino [LOC]
+12. Foreign Minister [MISC]
+13. vacuum tube solar collector manufacturer [MISC]
+14. Karlsbad [LOC]
+15. glass tubing producer [MISC]
+16. Linuo [ORG]
+17. chocolate company [MISC]
+18. Ritter Sport [ORG]
+19. Asian [LOC]
+20. European [LOC]
+21. Asia [LOC]
+22. 1980 [TIME]
+
+GOLD STANDARD TRIPLES (23 total):
+----------------------------------------------------------------------------------------------------
+1. (Shangdong Linuo Paradigma) --[based in (country)]--> (Germany)
+2. (Shangdong Linuo Paradigma) --[based in (country, inferred)]--> (German)
+3. (Alfred Ritter) --[head of]--> (Shangdong Linuo Paradigma)
+4. (Alfred Ritter) --[head of]--> (Ritter Sport)
+5. (Alfred Ritter) --[member of]--> (Shangdong Linuo Paradigma)
+6. (Alfred Ritter) --[member of]--> (Ritter Sport)
+7. (Joschka Fischer) --[agent of]--> (Germany)
+8. (Joschka Fischer) --[citizen of]--> (Germany)
+9. (Joschka Fischer) --[citizen of (inferred)]--> (German)
+10. (Joschka Fischer) --[minister of]--> (Germany)
+11. (Joschka Fischer) --[minister of (inferred)]--> (German)
+12. (German) --[administrative parent (country)]--> (Germany)
+13. (Beijing) --[located in (country)]--> (China)
+14. (Beijing) --[located in (country, inferred)]--> (Chinese)
+15. (Chinese) --[administrative parent (country)]--> (China)
+16. (Jinan) --[located in (country)]--> (China)
+17. (Jinan) --[located in (country, inferred)]--> (Chinese)
+18. (Karlsbad) --[located in (country)]--> (Germany)
+19. (Karlsbad) --[located in (country, inferred)]--> (German)
+20. (Linuo) --[based in (country)]--> (China)
+21. (Linuo) --[based in (country, inferred)]--> (Chinese)
+22. (Ritter Sport) --[based in (country)]--> (Germany)
+23. (Ritter Sport) --[based in (country, inferred)]--> (German)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-baseline-no-adapter
+Model: qwen3.5-9b-dwie-baseline-no-adapter | Iteration: 0
+Entity F1: 0.634 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (13 total):
+----------------------------------------------------------------------------------------------------
+1. Germany [LOC]
+2. China [LOC]
+3. Beijing [LOC]
+4. Friday [TIME]
+5. Jinan [LOC]
+6. Joschka Fischer [PER]
+7. Karlsbad [LOC]
+8. Linuo [ORG]
+9. Alfred Ritter [PER]
+10. Ritter Sport [ORG]
+11. Shangdong Linuo Paradigma [ORG]
+12. Asia [LOC]
+13. European [MISC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (6 total):
+----------------------------------------------------------------------------------------------------
+1. Sino-German [MISC]
+2. 30 million [NUM]
+3. Paradigma [ORG]
+4. 1980s [TIME]
+5. four times [NUM]
+6. 6,000 [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (9 total):
+----------------------------------------------------------------------------------------------------
+1. German [LOC]
+2. Chinese [LOC]
+3. Sino [LOC]
+4. Foreign Minister [MISC]
+5. vacuum tube solar collector manufacturer [MISC]
+6. glass tubing producer [MISC]
+7. chocolate company [MISC]
+8. Asian [LOC]
+9. 1980 [TIME]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (23 total):
+----------------------------------------------------------------------------------------------------
+1. (Shangdong Linuo Paradigma) --[based in (country)]--> (Germany)
+2. (Shangdong Linuo Paradigma) --[based in (country, inferred)]--> (German)
+3. (Alfred Ritter) --[head of]--> (Shangdong Linuo Paradigma)
+4. (Alfred Ritter) --[head of]--> (Ritter Sport)
+5. (Alfred Ritter) --[member of]--> (Shangdong Linuo Paradigma)
+6. (Alfred Ritter) --[member of]--> (Ritter Sport)
+7. (Joschka Fischer) --[agent of]--> (Germany)
+8. (Joschka Fischer) --[citizen of]--> (Germany)
+9. (Joschka Fischer) --[citizen of (inferred)]--> (German)
+10. (Joschka Fischer) --[minister of]--> (Germany)
+11. (Joschka Fischer) --[minister of (inferred)]--> (German)
+12. (German) --[administrative parent (country)]--> (Germany)
+13. (Beijing) --[located in (country)]--> (China)
+14. (Beijing) --[located in (country, inferred)]--> (Chinese)
+15. (Chinese) --[administrative parent (country)]--> (China)
+16. (Jinan) --[located in (country)]--> (China)
+17. (Jinan) --[located in (country, inferred)]--> (Chinese)
+18. (Karlsbad) --[located in (country)]--> (Germany)
+19. (Karlsbad) --[located in (country, inferred)]--> (German)
+20. (Linuo) --[based in (country)]--> (China)
+21. (Linuo) --[based in (country, inferred)]--> (Chinese)
+22. (Ritter Sport) --[based in (country)]--> (Germany)
+23. (Ritter Sport) --[based in (country, inferred)]--> (German)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-two-adapter
+Model: qwen3.5-9b-dwie-two-adapter | Iteration: 0
+Entity F1: 0.681 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (16 total):
+----------------------------------------------------------------------------------------------------
+1. China [LOC]
+2. Beijing [LOC]
+3. Friday [TIME]
+4. Germany [LOC]
+5. Jinan [LOC]
+6. Chinese [LOC]
+7. Joschka Fischer [PER] (aliases: Fischer)
+8. Karlsbad [LOC]
+9. Linuo [ORG]
+10. Alfred Ritter [PER] (aliases: Ritter)
+11. Ritter Sport [ORG]
+12. Asian [LOC]
+13. European [LOC]
+14. Shangdong Linuo Paradigma [ORG]
+15. German [LOC]
+16. Asia [LOC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (9 total):
+----------------------------------------------------------------------------------------------------
+1. German Know-How For China's Energy Sector [MISC]
+2. German-Chinese [ORG]
+3. Sino-German [ORG]
+4. 30 million kilowatts [NUM]
+5. Paradigma [ORG]
+6. the 1980s [TIME]
+7. four [NUM]
+8. 6,000 [NUM]
+9. one-week [TIME]
+
+ MISSED ENTITIES (in gold, not extracted) (6 total):
+----------------------------------------------------------------------------------------------------
+1. Sino [LOC]
+2. Foreign Minister [MISC]
+3. vacuum tube solar collector manufacturer [MISC]
+4. glass tubing producer [MISC]
+5. chocolate company [MISC]
+6. 1980 [TIME]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (23 total):
+----------------------------------------------------------------------------------------------------
+1. (Shangdong Linuo Paradigma) --[based in (country)]--> (Germany)
+2. (Shangdong Linuo Paradigma) --[based in (country, inferred)]--> (German)
+3. (Alfred Ritter) --[head of]--> (Shangdong Linuo Paradigma)
+4. (Alfred Ritter) --[head of]--> (Ritter Sport)
+5. (Alfred Ritter) --[member of]--> (Shangdong Linuo Paradigma)
+6. (Alfred Ritter) --[member of]--> (Ritter Sport)
+7. (Joschka Fischer) --[agent of]--> (Germany)
+8. (Joschka Fischer) --[citizen of]--> (Germany)
+9. (Joschka Fischer) --[citizen of (inferred)]--> (German)
+10. (Joschka Fischer) --[minister of]--> (Germany)
+11. (Joschka Fischer) --[minister of (inferred)]--> (German)
+12. (German) --[administrative parent (country)]--> (Germany)
+13. (Beijing) --[located in (country)]--> (China)
+14. (Beijing) --[located in (country, inferred)]--> (Chinese)
+15. (Chinese) --[administrative parent (country)]--> (China)
+16. (Jinan) --[located in (country)]--> (China)
+17. (Jinan) --[located in (country, inferred)]--> (Chinese)
+18. (Karlsbad) --[located in (country)]--> (Germany)
+19. (Karlsbad) --[located in (country, inferred)]--> (German)
+20. (Linuo) --[based in (country)]--> (China)
+21. (Linuo) --[based in (country, inferred)]--> (Chinese)
+22. (Ritter Sport) --[based in (country)]--> (Germany)
+23. (Ritter Sport) --[based in (country, inferred)]--> (German)
+
+
+
+====================================================================================================
+DOCUMENT: DW_1272404
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+German Reality Shows in Need of Reality Check Reality shows are increasingly attracting the ire of
+critics -- some who object to the way animals are treated on a new farm docu-soap, and others who
+worry about the effects such shows have on the human participants. "Die Alm" or "The Alps," is a
+sort of alpine-reality-docu-soap, in which a slew of German B-list celebrities gets down and dirty
+with everyday life on an alpine farm. Of course, no alpine pasture would be complete without real
+live farm animals, which provide the celebs with countless opportunities to boost ratings by
+engaging in gross-out stunts such as having goats lick syrup off their bodies, or sucking milk from
+a cow's udder. But the last straw for German animal activists came when a recent episode showed a
+turkey being slaughtered. Now, the German Society for the Protection of Animals (DTB) says it's
+looking at taking legal steps against the show, which runs on Munich-based private broadcaster,
+ProSieben. "We don't care if third-rate celebrities bathe in manure or throw themselves naked down a
+hillside," said DTB head Thomas Schröder. "But animals can't say yes or no. The show has overstepped
+the legal and ethical boundaries." ProSieben is nonplussed but intends to continue airing the show
+as planned. Tuesday evening's episode includes showing the candidates how to empty the intestines of
+a freshly slaughtered pig, for later use as sausage casings. The executive in charge of the show,
+Christian Asanger, has even invited members of the animal society out to the mountain pasture. "We
+have nothing to hide," he said. Makeover-shows also a target In a world where there's no such thing
+as bad publicity, experts say such protests are a welcome additional marketing strategy for the
+shows, which thrive on high ratings and advertising revenue. If that's true, then other German
+reality TV shows which feature plastic surgery and makeovers instead of farm animals can also expect
+a ratings boost. Cologne-based private broadcaster RTL II whipped up a storm of protest last week
+when it announced it would let candidates participating in its "Big Brother" reality show undergo
+cosmetic surgery. The German Association of Plastic Surgeons (VDÄPC) objected, not just to "Big
+Brother," but also to other makeover reality shows that recently hit the German airwaves. In MTV's
+"I Want a Famous Face," teens put themselves at the mercy of plastic surgeons in order to wake up
+looking like stars such as Brad Pitt or Kate Winslet. ProSieben's "The Swan" is a reality TV-show
+format imported from the US, in which ugly ducklings are turned into…well, swans, with the help of
+plastic surgeons, fitness trainers, nutritionists and psychologists. The most beautiful "swan" to
+emerge out of the 16 candidates wins a modeling contract. Don't blame plastic surgeons These shows
+are giving plastic surgery a bad name, according to the VDÄPC. "What we do is medical work. We treat
+patients. We don't sell the product 'beauty'," said the association's senior president, Constanze
+Neuhann-Lorenz. In a letter sent to the association's 120 members, president Rolf Rüdiger Olbrisch
+wrote: "Let's protect ourselves from landing in the wrong hands and wrong publicity, of the wrong
+business." Germany's media regulatory board said certain boundaries have to be respected, even in an
+industry that's all about erasing the boundaries between private and public life. "Showing plastic
+surgery can hurt the dignity of a human being, even if the person having the surgery doesn't have a
+problem with it," said the head of the director's conference for Germany's state media boards,
+Wolfgang Thaenert. "Basically, it's about respecting the final boundaries that touch on human
+dignity."
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (23 total):
+----------------------------------------------------------------------------------------------------
+1. German Society for the Protection of Animals [ORG]
+2. ProSieben [ORG]
+3. The Alps [MISC]
+4. Germany [LOC]
+5. German Association of Plastic Surgeons [ORG]
+6. German [LOC]
+7. Munich [LOC]
+8. private broadcaster [MISC]
+9. head [MISC]
+10. Thomas Schröder [PER]
+11. Christian Asanger [PER]
+12. Cologne [LOC]
+13. RTL II [ORG]
+14. Big Brother [MISC]
+15. MTV [ORG]
+16. I Want a Famous Face [MISC]
+17. Brad Pitt [PER]
+18. Kate Winslet [PER]
+19. The Swan [MISC]
+20. US [LOC]
+21. Constanze Neuhann-Lorenz [PER]
+22. Rolf Rüdiger Olbrisch [PER]
+23. Wolfgang Thaenert [PER]
+
+GOLD STANDARD TRIPLES (26 total):
+----------------------------------------------------------------------------------------------------
+1. (German Society for the Protection of Animals) --[based in (country)]--> (Germany)
+2. (German Society for the Protection of Animals) --[based in (country, inferred)]--> (German)
+3. (ProSieben) --[based in (country)]--> (Germany)
+4. (ProSieben) --[based in (country, inferred)]--> (German)
+5. (ProSieben) --[based in (city/district)]--> (Munich)
+6. (German Association of Plastic Surgeons) --[based in (country)]--> (Germany)
+7. (German Association of Plastic Surgeons) --[based in (country, inferred)]--> (German)
+8. (German) --[administrative parent (country)]--> (Germany)
+9. (Munich) --[located in (country)]--> (Germany)
+10. (Munich) --[located in (country, inferred)]--> (German)
+11. (Thomas Schröder) --[citizen of]--> (Germany)
+12. (Thomas Schröder) --[citizen of (inferred)]--> (German)
+13. (Thomas Schröder) --[head of]--> (German Society for the Protection of Animals)
+14. (Thomas Schröder) --[member of]--> (German Society for the Protection of Animals)
+15. (Christian Asanger) --[member of]--> (ProSieben)
+16. (Cologne) --[located in (country)]--> (Germany)
+17. (Cologne) --[located in (country, inferred)]--> (German)
+18. (RTL II) --[based in (country)]--> (Germany)
+19. (RTL II) --[based in (country, inferred)]--> (German)
+20. (RTL II) --[based in (city/district)]--> (Cologne)
+21. (I Want a Famous Face) --[product of]--> (MTV)
+22. (The Swan) --[product of]--> (ProSieben)
+23. (Constanze Neuhann-Lorenz) --[head of]--> (German Association of Plastic Surgeons)
+24. (Constanze Neuhann-Lorenz) --[member of]--> (German Association of Plastic Surgeons)
+25. (Rolf Rüdiger Olbrisch) --[head of]--> (German Association of Plastic Surgeons)
+26. (Rolf Rüdiger Olbrisch) --[member of]--> (German Association of Plastic Surgeons)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-baseline-no-adapter
+Model: qwen3.5-9b-dwie-baseline-no-adapter | Iteration: 0
+Entity F1: 0.930 | Triple F1: 0.039
+====================================================================================================
+
+✓ MATCHED ENTITIES (20 total):
+----------------------------------------------------------------------------------------------------
+1. Die Alm [MISC] (aliases: The Alps)
+2. Thomas Schröder [PER]
+3. German Society for the Protection of Animals [ORG] (aliases: DTB)
+4. ProSieben [ORG]
+5. Munich [LOC]
+6. Christian Asanger [PER]
+7. RTL II [ORG]
+8. Cologne [LOC]
+9. Big Brother [MISC]
+10. German Association of Plastic Surgeons [ORG] (aliases: VDÄPC)
+11. MTV [ORG]
+12. I Want a Famous Face [MISC]
+13. Brad Pitt [PER]
+14. Kate Winslet [PER]
+15. The Swan [MISC]
+16. US [LOC]
+17. Constanze Neuhann-Lorenz [PER]
+18. Rolf Rüdiger Olbrisch [PER]
+19. Germany [LOC]
+20. Wolfgang Thaenert [PER]
+
+✗ HALLUCINATED ENTITIES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED ENTITIES (in gold, not extracted) (3 total):
+----------------------------------------------------------------------------------------------------
+1. German [LOC]
+2. private broadcaster [MISC]
+3. head [MISC]
+
+ MATCHED TRIPLES (1 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (ProSieben) --[based in (city/district)]--> (Munich)
+
+ HALLUCINATED TRIPLES (not in gold) (24 total):
+----------------------------------------------------------------------------------------------------
+1. (Die Alm) --[based in (city/district)]--> (Munich)
+2. (Die Alm) --[runs on]--> (ProSieben)
+3. (Die Alm) --[created by]--> (Christian Asanger)
+4. (Die Alm) --[agent of]--> (German Society for the Protection of Animals)
+5. (Die Alm) --[versus]--> (German Society for the Protection of Animals)
+6. (Die Alm) --[located in (country)]--> (Germany)
+7. (ProSieben) --[located in (country)]--> (Germany)
+8. (Big Brother) --[runs on]--> (RTL II)
+9. (Big Brother) --[based in (city/district)]--> (Cologne)
+10. (Big Brother) --[located in (country)]--> (Germany)
+11. (Big Brother) --[versus]--> (German Association of Plastic Surgeons)
+12. (I Want a Famous Face) --[runs on]--> (MTV)
+13. (I Want a Famous Face) --[located in (country)]--> (Germany)
+14. (I Want a Famous Face) --[versus]--> (German Association of Plastic Surgeons)
+15. (The Swan) --[runs on]--> (ProSieben)
+16. (The Swan) --[imported from]--> (US)
+17. (The Swan) --[located in (country)]--> (Germany)
+18. (The Swan) --[versus]--> (German Association of Plastic Surgeons)
+19. (German Society for the Protection of Animals) --[head of]--> (Thomas Schröder)
+20. (German Association of Plastic Surgeons) --[head of]--> (Constanze Neuhann-Lorenz)
+21. (German Association of Plastic Surgeons) --[member of]--> (Rolf Rüdiger Olbrisch)
+22. (German Association of Plastic Surgeons) --[head of]--> (Rolf Rüdiger Olbrisch)
+23. (German Association of Plastic Surgeons) --[located in (country)]--> (Germany)
+24. (Wolfgang Thaenert) --[head of]--> (director's conference for Germany's state media boards)
+
+ MISSED TRIPLES (in gold, not extracted) (25 total):
+----------------------------------------------------------------------------------------------------
+1. (German Society for the Protection of Animals) --[based in (country)]--> (Germany)
+2. (German Society for the Protection of Animals) --[based in (country, inferred)]--> (German)
+3. (ProSieben) --[based in (country)]--> (Germany)
+4. (ProSieben) --[based in (country, inferred)]--> (German)
+5. (German Association of Plastic Surgeons) --[based in (country)]--> (Germany)
+6. (German Association of Plastic Surgeons) --[based in (country, inferred)]--> (German)
+7. (German) --[administrative parent (country)]--> (Germany)
+8. (Munich) --[located in (country)]--> (Germany)
+9. (Munich) --[located in (country, inferred)]--> (German)
+10. (Thomas Schröder) --[citizen of]--> (Germany)
+11. (Thomas Schröder) --[citizen of (inferred)]--> (German)
+12. (Thomas Schröder) --[head of]--> (German Society for the Protection of Animals)
+13. (Thomas Schröder) --[member of]--> (German Society for the Protection of Animals)
+14. (Christian Asanger) --[member of]--> (ProSieben)
+15. (Cologne) --[located in (country)]--> (Germany)
+16. (Cologne) --[located in (country, inferred)]--> (German)
+17. (RTL II) --[based in (country)]--> (Germany)
+18. (RTL II) --[based in (country, inferred)]--> (German)
+19. (RTL II) --[based in (city/district)]--> (Cologne)
+20. (I Want a Famous Face) --[product of]--> (MTV)
+21. (The Swan) --[product of]--> (ProSieben)
+22. (Constanze Neuhann-Lorenz) --[head of]--> (German Association of Plastic Surgeons)
+23. (Constanze Neuhann-Lorenz) --[member of]--> (German Association of Plastic Surgeons)
+24. (Rolf Rüdiger Olbrisch) --[head of]--> (German Association of Plastic Surgeons)
+25. (Rolf Rüdiger Olbrisch) --[member of]--> (German Association of Plastic Surgeons)
+
+ RELATION LABEL MISMATCHES (4 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (ProSieben) --[located in (country)]--> (Germany)
+   GOLD: (ProSieben) --[based in (country)]--> (Germany)
+2. PRED: (I Want a Famous Face) --[runs on]--> (MTV)
+   GOLD: (I Want a Famous Face) --[product of]--> (MTV)
+3. PRED: (The Swan) --[runs on]--> (ProSieben)
+   GOLD: (The Swan) --[product of]--> (ProSieben)
+4. PRED: (German Association of Plastic Surgeons) --[located in (country)]--> (Germany)
+   GOLD: (German Association of Plastic Surgeons) --[based in (country)]--> (Germany)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-two-adapter
+Model: qwen3.5-9b-dwie-two-adapter | Iteration: 0
+Entity F1: 0.723 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (17 total):
+----------------------------------------------------------------------------------------------------
+1. Die Alm [MISC] (aliases: The Alps)
+2. German [LOC]
+3. German Society for the Protection of Animals [ORG] (aliases: DTB)
+4. ProSieben [ORG]
+5. Thomas Schröder [PER]
+6. Christian Asanger [PER]
+7. RTL II [ORG]
+8. Big Brother [MISC]
+9. German Association of Plastic Surgeons [ORG] (aliases: VDÄPC)
+10. I Want a Famous Face [MISC]
+11. Brad Pitt [PER]
+12. Kate Winslet [PER]
+13. The Swan [MISC]
+14. US [LOC]
+15. Constanze Neuhann-Lorenz [PER]
+16. Rolf Rüdiger Olbrisch [PER]
+17. Wolfgang Thaenert [PER]
+
+✗ HALLUCINATED ENTITIES (not in gold) (7 total):
+----------------------------------------------------------------------------------------------------
+1. German Reality Shows in Need of Reality Check [MISC]
+2. Munich-based [LOC]
+3. Cologne-based [LOC]
+4. MTV's [ORG]
+5. 16 [NUM]
+6. 120 [NUM]
+7. Germany's [LOC]
+
+ MISSED ENTITIES (in gold, not extracted) (6 total):
+----------------------------------------------------------------------------------------------------
+1. Germany [LOC]
+2. Munich [LOC]
+3. private broadcaster [MISC]
+4. head [MISC]
+5. Cologne [LOC]
+6. MTV [ORG]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (26 total):
+----------------------------------------------------------------------------------------------------
+1. (German Society for the Protection of Animals) --[based in (country)]--> (Germany)
+2. (German Society for the Protection of Animals) --[based in (country, inferred)]--> (German)
+3. (ProSieben) --[based in (country)]--> (Germany)
+4. (ProSieben) --[based in (country, inferred)]--> (German)
+5. (ProSieben) --[based in (city/district)]--> (Munich)
+6. (German Association of Plastic Surgeons) --[based in (country)]--> (Germany)
+7. (German Association of Plastic Surgeons) --[based in (country, inferred)]--> (German)
+8. (German) --[administrative parent (country)]--> (Germany)
+9. (Munich) --[located in (country)]--> (Germany)
+10. (Munich) --[located in (country, inferred)]--> (German)
+11. (Thomas Schröder) --[citizen of]--> (Germany)
+12. (Thomas Schröder) --[citizen of (inferred)]--> (German)
+13. (Thomas Schröder) --[head of]--> (German Society for the Protection of Animals)
+14. (Thomas Schröder) --[member of]--> (German Society for the Protection of Animals)
+15. (Christian Asanger) --[member of]--> (ProSieben)
+16. (Cologne) --[located in (country)]--> (Germany)
+17. (Cologne) --[located in (country, inferred)]--> (German)
+18. (RTL II) --[based in (country)]--> (Germany)
+19. (RTL II) --[based in (country, inferred)]--> (German)
+20. (RTL II) --[based in (city/district)]--> (Cologne)
+21. (I Want a Famous Face) --[product of]--> (MTV)
+22. (The Swan) --[product of]--> (ProSieben)
+23. (Constanze Neuhann-Lorenz) --[head of]--> (German Association of Plastic Surgeons)
+24. (Constanze Neuhann-Lorenz) --[member of]--> (German Association of Plastic Surgeons)
+25. (Rolf Rüdiger Olbrisch) --[head of]--> (German Association of Plastic Surgeons)
+26. (Rolf Rüdiger Olbrisch) --[member of]--> (German Association of Plastic Surgeons)
+
+
+
+====================================================================================================
+DOCUMENT: DW_1293372
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+Baltic Beach Battle The Baltic Sea stretching from eastern Germany to Poland used to be a Mecca for
+beach bums who prefer skin to skivvies, but is an onslaught of prudish Western visitors spoiling the
+tradition? Back in the days of Communism, as many as 90 percent of beach-goers along the East
+German-controlled stretch of the Baltic Sea preferred to bathe in their birthday suits, au natural.
+Fifteen years after the fall of the Berlin Wall, it's a different story. Today, officials are
+buckling under pressure from tourists from western Germany who have demanded the nudists, known here
+as Free Body Culture (FKK), be pushed to the fringes of public beaches. According to a report by
+news agency Reuters, the tensions have pitted the nudes against the prudes. "I grew up being naked
+at the beach and it's the only way to spend the summer here," Susanne Koch, 31, told Reuters. "Being
+nude on the beach feels completely normal." To cover or uncover? The dispute, unfortunately, has
+also tapped into divisions between the eastern Germans and their western German neighbors, who
+sometimes pejoratively refer to each other as "Ossis" and "Wessis." "Western tourists are ruining
+the atmosphere," Koch said. "The tensions are unfortunate. They don't know what they're missing,
+It's a shame westerners are so intolerant." But the resort town of Warnemünde, a coastal outpost
+near Rostock, is one of many in the area that reply heavily on tourism for its survival. Officials
+in the town have divided the beaches between "textile" areas and "FKK" sections. And there are even
+reported incidents of nudists taking one false step and winding up with a handful of sand in their
+faces. Keen to cash in on their higher spending power, tourism officials have sought to appease
+visitors from the west like Dirk Richter of the central western city of Hanover. "I really don't
+want to see naked bodies all around me," he said. "It's not for everyone and it's often not a very
+attractive sight. It's tough luck for the natives if that's the way it used to be. Times change."
+But few believe the nudists will go without a fight -- including people like Maron Mock. "It's not
+fair," the 25-year-old primary school teacher said. "We're being pushed off our own beach into a
+crummy little zone on the edge. Being nude is not a crime!"
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (22 total):
+----------------------------------------------------------------------------------------------------
+1. Free Body Culture [MISC]
+2. Baltic Sea [LOC]
+3. Germany [LOC]
+4. Susanne Koch [PER]
+5. Baltic [LOC]
+6. Poland [LOC]
+7. Mecca [LOC]
+8. Western [LOC]
+9. Communism [MISC]
+10. East German [LOC]
+11. Berlin Wall [MISC]
+12. news agency [MISC]
+13. Reuters [ORG]
+14. Germans [LOC]
+15. German [LOC]
+16. Ossis [LOC]
+17. Wessis [LOC]
+18. Warnemünde [LOC]
+19. Rostock [LOC]
+20. Dirk Richter [PER]
+21. Hanover [LOC]
+22. Maron Mock [PER]
+
+GOLD STANDARD TRIPLES (17 total):
+----------------------------------------------------------------------------------------------------
+1. (Susanne Koch) --[citizen of]--> (Germany)
+2. (Susanne Koch) --[citizen of (inferred)]--> (Germans)
+3. (Susanne Koch) --[citizen of (inferred)]--> (German)
+4. (Germans) --[administrative parent (country)]--> (Germany)
+5. (German) --[administrative parent (country)]--> (Germany)
+6. (Warnemünde) --[located in (country)]--> (Germany)
+7. (Warnemünde) --[located in (country, inferred)]--> (Germans)
+8. (Warnemünde) --[located in (country, inferred)]--> (German)
+9. (Rostock) --[located in (country)]--> (Germany)
+10. (Rostock) --[located in (country, inferred)]--> (Germans)
+11. (Rostock) --[located in (country, inferred)]--> (German)
+12. (Hanover) --[located in (country)]--> (Germany)
+13. (Hanover) --[located in (country, inferred)]--> (Germans)
+14. (Hanover) --[located in (country, inferred)]--> (German)
+15. (Maron Mock) --[citizen of]--> (Germany)
+16. (Maron Mock) --[citizen of (inferred)]--> (Germans)
+17. (Maron Mock) --[citizen of (inferred)]--> (German)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-baseline-no-adapter
+Model: qwen3.5-9b-dwie-baseline-no-adapter | Iteration: 0
+Entity F1: 0.737 | Triple F1: 0.244
+====================================================================================================
+
+✓ MATCHED ENTITIES (14 total):
+----------------------------------------------------------------------------------------------------
+1. Baltic Sea [LOC]
+2. Germany [LOC] (aliases: eastern Germany, western Germany, eastern Germans, western German neighbors, westerners)
+3. Poland [LOC]
+4. Communism [MISC]
+5. East German [ORG] (aliases: East German-controlled)
+6. Berlin Wall [MISC]
+7. Reuters [ORG] (aliases: news agency Reuters)
+8. Susanne Koch [PER]
+9. Free Body Culture [MISC] (aliases: FKK)
+10. Warnemünde [LOC]
+11. Rostock [LOC]
+12. Dirk Richter [PER]
+13. Hanover [LOC] (aliases: central western city of Hanover)
+14. Maron Mock [PER]
+
+✗ HALLUCINATED ENTITIES (not in gold) (2 total):
+----------------------------------------------------------------------------------------------------
+1. 31 [NUM]
+2. 25 [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (8 total):
+----------------------------------------------------------------------------------------------------
+1. Baltic [LOC]
+2. Mecca [LOC]
+3. Western [LOC]
+4. news agency [MISC]
+5. Germans [LOC]
+6. German [LOC]
+7. Ossis [LOC]
+8. Wessis [LOC]
+
+ MATCHED TRIPLES (5 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Susanne Koch) --[citizen of]--> (Germany)
+2. PRED: (Maron Mock) --[citizen of]--> (Germany)
+3. PRED: (Warnemünde) --[located in (country)]--> (Germany)
+4. PRED: (Rostock) --[located in (country)]--> (Germany)
+5. PRED: (Hanover) --[located in (country)]--> (Germany)
+
+ HALLUCINATED TRIPLES (not in gold) (19 total):
+----------------------------------------------------------------------------------------------------
+1. (Baltic Sea) --[located in (country)]--> (Germany)
+2. (Baltic Sea) --[located in (country)]--> (Poland)
+3. (Baltic Sea) --[event in (country)]--> (Germany)
+4. (Baltic Sea) --[event in (country)]--> (Poland)
+5. (East German) --[based in (country)]--> (Germany)
+6. (East German) --[agency of]--> (Germany)
+7. (East German) --[part of]--> (Germany)
+8. (East German) --[controlled]--> (Baltic Sea)
+9. (Berlin Wall) --[artifact of]--> (East German)
+10. (Reuters) --[agency of]--> (Germany)
+11. (Susanne Koch) --[appears in]--> (Baltic Beach Battle)
+12. (Dirk Richter) --[citizen of]--> (Germany)
+13. (Dirk Richter) --[agent of]--> (Germany)
+14. (Dirk Richter) --[appears in]--> (Baltic Beach Battle)
+15. (Maron Mock) --[appears in]--> (Baltic Beach Battle)
+16. (Warnemünde) --[located in (city/district)]--> (Rostock)
+17. (Hanover) --[located in (city/district)]--> (Germany)
+18. (Communism) --[institution of]--> (Germany)
+19. (Free Body Culture) --[institution of]--> (Germany)
+
+ MISSED TRIPLES (in gold, not extracted) (12 total):
+----------------------------------------------------------------------------------------------------
+1. (Susanne Koch) --[citizen of (inferred)]--> (Germans)
+2. (Susanne Koch) --[citizen of (inferred)]--> (German)
+3. (Germans) --[administrative parent (country)]--> (Germany)
+4. (German) --[administrative parent (country)]--> (Germany)
+5. (Warnemünde) --[located in (country, inferred)]--> (Germans)
+6. (Warnemünde) --[located in (country, inferred)]--> (German)
+7. (Rostock) --[located in (country, inferred)]--> (Germans)
+8. (Rostock) --[located in (country, inferred)]--> (German)
+9. (Hanover) --[located in (country, inferred)]--> (Germans)
+10. (Hanover) --[located in (country, inferred)]--> (German)
+11. (Maron Mock) --[citizen of (inferred)]--> (Germans)
+12. (Maron Mock) --[citizen of (inferred)]--> (German)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-two-adapter
+Model: qwen3.5-9b-dwie-two-adapter | Iteration: 0
+Entity F1: 0.756 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (17 total):
+----------------------------------------------------------------------------------------------------
+1. Baltic Sea [LOC]
+2. Germany [LOC]
+3. Poland [LOC]
+4. Communism [MISC]
+5. Berlin Wall [LOC]
+6. Free Body Culture [ORG] (aliases: FKK)
+7. Reuters [ORG]
+8. Susanne Koch [PER] (aliases: Koch)
+9. Germans [LOC]
+10. German [LOC]
+11. Ossis [ORG]
+12. Wessis [ORG]
+13. Warnemünde [LOC]
+14. Rostock [LOC]
+15. Dirk Richter [PER]
+16. Hanover [LOC]
+17. Maron Mock [PER]
+
+✗ HALLUCINATED ENTITIES (not in gold) (6 total):
+----------------------------------------------------------------------------------------------------
+1. Baltic Beach Battle [MISC]
+2. 90 percent [NUM]
+3. East German-controlled [LOC]
+4. Fifteen years [TIME]
+5. 31 [NUM]
+6. 25-year-old [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (5 total):
+----------------------------------------------------------------------------------------------------
+1. Baltic [LOC]
+2. Mecca [LOC]
+3. Western [LOC]
+4. East German [LOC]
+5. news agency [MISC]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (17 total):
+----------------------------------------------------------------------------------------------------
+1. (Susanne Koch) --[citizen of]--> (Germany)
+2. (Susanne Koch) --[citizen of (inferred)]--> (Germans)
+3. (Susanne Koch) --[citizen of (inferred)]--> (German)
+4. (Germans) --[administrative parent (country)]--> (Germany)
+5. (German) --[administrative parent (country)]--> (Germany)
+6. (Warnemünde) --[located in (country)]--> (Germany)
+7. (Warnemünde) --[located in (country, inferred)]--> (Germans)
+8. (Warnemünde) --[located in (country, inferred)]--> (German)
+9. (Rostock) --[located in (country)]--> (Germany)
+10. (Rostock) --[located in (country, inferred)]--> (Germans)
+11. (Rostock) --[located in (country, inferred)]--> (German)
+12. (Hanover) --[located in (country)]--> (Germany)
+13. (Hanover) --[located in (country, inferred)]--> (Germans)
+14. (Hanover) --[located in (country, inferred)]--> (German)
+15. (Maron Mock) --[citizen of]--> (Germany)
+16. (Maron Mock) --[citizen of (inferred)]--> (Germans)
+17. (Maron Mock) --[citizen of (inferred)]--> (German)
+
+
+
+====================================================================================================
+DOCUMENT: DW_1335037
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+Online Advertising Gathers Momentum At the German Multi-Media Congress, experts agreed that online
+advertising is finally witnessing an upswing after a long downturn. After experiencing a three-year
+slump in online advertising, the situation in today's Internet market is looking promising,
+according to a group of industry experts meeting in Stuttgart this week. Earlier this year,
+Christian Muche from online marketing at the German Multi-Media Association (DMV) predicted that
+Internet advertising could expect a growth rate of 20 percent in 2004. His forecast reflected a
+wider optimistic trend based on the recent upswing in advertising spending. Online ads outstrip
+other media "According to estimates by US company Jupiter Research, turnover from online advertising
+will have overtaken turnover from print media by 2008," wrote German daily Frankfurter Allgemeine
+Zeitung recently. Pressetext.Austria noted a similar development. "In the first half of 2004, online
+advertising spending was twice as high as it was in cinema theaters," it wrote, while the
+Interactive Advertising Bureau in New York, the industry's leading association, pointed out that
+Internet advertising would be outstripping radio advertising by 2007. In the US, the world's largest
+advertising market, Web sites provided turnover of almost €7.3 billion, thereby matching the amount
+spent in 2000, the most lucrative year ever. Advertising also increased by 6.5 percent in Germany in
+the first half of 2004, with a turnover of €8.8 billion for all media. The Internet, meanwhile,
+registered a drop of 2.6 percent. Nonetheless, Bernd Henning from DMV market research told DW-WORLD
+that other studies showed the market was improving. After years of ad price dumping, prices are once
+again rising, he said. That's because cost-per-thousand -- the average cost for achieving a thousand
+exposures for a commercial against a target audience -- rises in accordance with the number of users
+a site attracts, and the cost of advertising rises with it. The new face of online advertising Like
+cinema advertising, experts agree that Internet advertising has a slow-burn effect on the consumer.
+Current online advertising is now far more complex and less click-oriented than it was ten years
+ago. 'Sticky ads' and 'Interstitials', for example -- ads that display between two pages of a
+website -- are interruptive, like television advertising, rather than passive, like Web banner
+advertising. Another trend is keyword marketing. Search engines like Google and Yahoo auction off
+prime positions on their pages, primarily to Internet traders with a vested interest in appearing at
+the top of the list in response to a query for, for example, 'digital camera'. These hits are known
+as "sponsored listings". Even though the growth in the online advertising market is considerable,
+its budgets are still far smaller than in other media. According to the 2003 Focus Mediaguide, the
+online share of the total US advertising budget was just three percent. Even in Norway, Denmark and
+Estonia, the European countries spending most on online advertising, the budget is negligible.
+Mediterranean countries spend even less. "The North-South divide correlates with national statistics
+on Internet use," says Bernd Henning. "The worse the weather, the more time people spend on the
+Internet."
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (35 total):
+----------------------------------------------------------------------------------------------------
+1. Germany [LOC]
+2. German Multi-Media Association [ORG]
+3. Christian Muche [PER]
+4. Stuttgart [LOC]
+5. German Multi-Media Congress [MISC]
+6. Internet [MISC]
+7. 2004 [TIME]
+8. US [LOC]
+9. company [MISC]
+10. Jupiter Research [ORG]
+11. 2008 [TIME]
+12. German [LOC]
+13. daily [MISC]
+14. Frankfurter Allgemeine Zeitung [ORG]
+15. Pressetext.Austria [ORG]
+16. Interactive Advertising Bureau [ORG]
+17. New York [LOC]
+18. 2007 [TIME]
+19. €7.3 billion [NUM]
+20. 2000 [TIME]
+21. €8.8 billion [NUM]
+22. Bernd Henning [PER]
+23. DW-WORLD [ORG]
+24. Web [MISC]
+25. Google [ORG]
+26. Yahoo [ORG]
+27. 2003 [TIME]
+28. Focus Mediaguide [MISC]
+29. Norway [LOC]
+30. Denmark [LOC]
+31. Estonia [LOC]
+32. European [LOC]
+33. Mediterranean [LOC]
+34. North [LOC]
+35. South [LOC]
+
+GOLD STANDARD TRIPLES (22 total):
+----------------------------------------------------------------------------------------------------
+1. (German Multi-Media Association) --[based in (country)]--> (Germany)
+2. (German Multi-Media Association) --[based in (country, inferred)]--> (German)
+3. (Christian Muche) --[citizen of]--> (Germany)
+4. (Christian Muche) --[citizen of (inferred)]--> (German)
+5. (Christian Muche) --[member of]--> (German Multi-Media Association)
+6. (Stuttgart) --[located in (country)]--> (Germany)
+7. (Stuttgart) --[located in (country, inferred)]--> (German)
+8. (German Multi-Media Congress) --[based in (country)]--> (Germany)
+9. (German Multi-Media Congress) --[based in (country, inferred)]--> (German)
+10. (German Multi-Media Congress) --[based in (city/district)]--> (Stuttgart)
+11. (Jupiter Research) --[based in (country)]--> (US)
+12. (German) --[administrative parent (country)]--> (Germany)
+13. (Frankfurter Allgemeine Zeitung) --[based in (country)]--> (Germany)
+14. (Frankfurter Allgemeine Zeitung) --[based in (country, inferred)]--> (German)
+15. (Interactive Advertising Bureau) --[based in (country)]--> (US)
+16. (Interactive Advertising Bureau) --[based in (city/district)]--> (New York)
+17. (New York) --[located in (country)]--> (US)
+18. (Bernd Henning) --[citizen of]--> (Germany)
+19. (Bernd Henning) --[citizen of (inferred)]--> (German)
+20. (Bernd Henning) --[member of]--> (German Multi-Media Association)
+21. (DW-WORLD) --[based in (country)]--> (Germany)
+22. (DW-WORLD) --[based in (country, inferred)]--> (German)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-baseline-no-adapter
+Model: qwen3.5-9b-dwie-baseline-no-adapter | Iteration: 0
+Entity F1: 0.724 | Triple F1: 0.162
+====================================================================================================
+
+✓ MATCHED ENTITIES (21 total):
+----------------------------------------------------------------------------------------------------
+1. German Multi-Media Congress [ORG]
+2. Christian Muche [PER]
+3. German Multi-Media Association [ORG] (aliases: DMV)
+4. Jupiter Research [ORG]
+5. Frankfurter Allgemeine Zeitung [ORG]
+6. Pressetext.Austria [ORG]
+7. Interactive Advertising Bureau [ORG]
+8. New York [LOC]
+9. US [LOC]
+10. €7.3 billion [NUM]
+11. 2000 [TIME]
+12. Germany [LOC]
+13. €8.8 billion [NUM]
+14. Bernd Henning [PER]
+15. DW-WORLD [ORG]
+16. Google [ORG]
+17. Yahoo [ORG]
+18. Norway [LOC]
+19. Denmark [LOC]
+20. Estonia [LOC]
+21. Mediterranean [LOC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (2 total):
+----------------------------------------------------------------------------------------------------
+1. 2003 Focus Mediaguide [MISC]
+2. three percent [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (14 total):
+----------------------------------------------------------------------------------------------------
+1. Stuttgart [LOC]
+2. Internet [MISC]
+3. 2004 [TIME]
+4. company [MISC]
+5. 2008 [TIME]
+6. German [LOC]
+7. daily [MISC]
+8. 2007 [TIME]
+9. Web [MISC]
+10. 2003 [TIME]
+11. Focus Mediaguide [MISC]
+12. European [LOC]
+13. North [LOC]
+14. South [LOC]
+
+ MATCHED TRIPLES (3 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Jupiter Research) --[based in (country)]--> (US)
+2. PRED: (Frankfurter Allgemeine Zeitung) --[based in (country)]--> (Germany)
+3. PRED: (Interactive Advertising Bureau) --[based in (city/district)]--> (New York)
+
+ HALLUCINATED TRIPLES (not in gold) (12 total):
+----------------------------------------------------------------------------------------------------
+1. (German Multi-Media Congress) --[event in (city/district)]--> (Stuttgart)
+2. (Christian Muche) --[agent of]--> (German Multi-Media Association)
+3. (Pressetext.Austria) --[based in (country)]--> (Austria)
+4. (Interactive Advertising Bureau) --[member of]--> (German Multi-Media Association)
+5. (Bernd Henning) --[agent of]--> (German Multi-Media Association)
+6. (Bernd Henning) --[agent of]--> (DW-WORLD)
+7. (Google) --[located in (country)]--> (US)
+8. (Yahoo) --[located in (country)]--> (US)
+9. (Norway) --[administrative parent (country)]--> (Europe)
+10. (Denmark) --[administrative parent (country)]--> (Europe)
+11. (Estonia) --[administrative parent (country)]--> (Europe)
+12. (Mediterranean) --[located in (country)]--> (Europe)
+
+ MISSED TRIPLES (in gold, not extracted) (19 total):
+----------------------------------------------------------------------------------------------------
+1. (German Multi-Media Association) --[based in (country)]--> (Germany)
+2. (German Multi-Media Association) --[based in (country, inferred)]--> (German)
+3. (Christian Muche) --[citizen of]--> (Germany)
+4. (Christian Muche) --[citizen of (inferred)]--> (German)
+5. (Christian Muche) --[member of]--> (German Multi-Media Association)
+6. (Stuttgart) --[located in (country)]--> (Germany)
+7. (Stuttgart) --[located in (country, inferred)]--> (German)
+8. (German Multi-Media Congress) --[based in (country)]--> (Germany)
+9. (German Multi-Media Congress) --[based in (country, inferred)]--> (German)
+10. (German Multi-Media Congress) --[based in (city/district)]--> (Stuttgart)
+11. (German) --[administrative parent (country)]--> (Germany)
+12. (Frankfurter Allgemeine Zeitung) --[based in (country, inferred)]--> (German)
+13. (Interactive Advertising Bureau) --[based in (country)]--> (US)
+14. (New York) --[located in (country)]--> (US)
+15. (Bernd Henning) --[citizen of]--> (Germany)
+16. (Bernd Henning) --[citizen of (inferred)]--> (German)
+17. (Bernd Henning) --[member of]--> (German Multi-Media Association)
+18. (DW-WORLD) --[based in (country)]--> (Germany)
+19. (DW-WORLD) --[based in (country, inferred)]--> (German)
+
+ RELATION LABEL MISMATCHES (3 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (German Multi-Media Congress) --[event in (city/district)]--> (Stuttgart)
+   GOLD: (German Multi-Media Congress) --[based in (city/district)]--> (Stuttgart)
+2. PRED: (Christian Muche) --[agent of]--> (German Multi-Media Association)
+   GOLD: (Christian Muche) --[member of]--> (German Multi-Media Association)
+3. PRED: (Bernd Henning) --[agent of]--> (German Multi-Media Association)
+   GOLD: (Bernd Henning) --[member of]--> (German Multi-Media Association)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-two-adapter
+Model: qwen3.5-9b-dwie-two-adapter | Iteration: 0
+Entity F1: 0.829 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (29 total):
+----------------------------------------------------------------------------------------------------
+1. German Multi-Media Congress [MISC]
+2. Internet [MISC]
+3. Stuttgart [LOC]
+4. Christian Muche [PER]
+5. German Multi-Media Association [ORG] (aliases: DMV)
+6. 2004 [TIME]
+7. US [LOC]
+8. Jupiter Research [ORG]
+9. 2008 [TIME]
+10. Frankfurter Allgemeine Zeitung [ORG]
+11. Pressetext.Austria [ORG]
+12. Interactive Advertising Bureau [ORG]
+13. New York [LOC]
+14. 2007 [TIME]
+15. €7.3 billion [NUM]
+16. 2000 [TIME]
+17. Germany [LOC]
+18. €8.8 billion [NUM]
+19. Bernd Henning [PER]
+20. DW-WORLD [ORG]
+21. Google [ORG]
+22. Yahoo [ORG]
+23. 2003 [TIME]
+24. Focus Mediaguide [MISC]
+25. Norway [LOC]
+26. Denmark [LOC]
+27. Estonia [LOC]
+28. European [LOC]
+29. Mediterranean [LOC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (6 total):
+----------------------------------------------------------------------------------------------------
+1. three-year [TIME]
+2. 20 percent [NUM]
+3. 6.5 percent [NUM]
+4. 2.6 percent [NUM]
+5. ten years [TIME]
+6. three percent [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (6 total):
+----------------------------------------------------------------------------------------------------
+1. company [MISC]
+2. German [LOC]
+3. daily [MISC]
+4. Web [MISC]
+5. North [LOC]
+6. South [LOC]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (22 total):
+----------------------------------------------------------------------------------------------------
+1. (German Multi-Media Association) --[based in (country)]--> (Germany)
+2. (German Multi-Media Association) --[based in (country, inferred)]--> (German)
+3. (Christian Muche) --[citizen of]--> (Germany)
+4. (Christian Muche) --[citizen of (inferred)]--> (German)
+5. (Christian Muche) --[member of]--> (German Multi-Media Association)
+6. (Stuttgart) --[located in (country)]--> (Germany)
+7. (Stuttgart) --[located in (country, inferred)]--> (German)
+8. (German Multi-Media Congress) --[based in (country)]--> (Germany)
+9. (German Multi-Media Congress) --[based in (country, inferred)]--> (German)
+10. (German Multi-Media Congress) --[based in (city/district)]--> (Stuttgart)
+11. (Jupiter Research) --[based in (country)]--> (US)
+12. (German) --[administrative parent (country)]--> (Germany)
+13. (Frankfurter Allgemeine Zeitung) --[based in (country)]--> (Germany)
+14. (Frankfurter Allgemeine Zeitung) --[based in (country, inferred)]--> (German)
+15. (Interactive Advertising Bureau) --[based in (country)]--> (US)
+16. (Interactive Advertising Bureau) --[based in (city/district)]--> (New York)
+17. (New York) --[located in (country)]--> (US)
+18. (Bernd Henning) --[citizen of]--> (Germany)
+19. (Bernd Henning) --[citizen of (inferred)]--> (German)
+20. (Bernd Henning) --[member of]--> (German Multi-Media Association)
+21. (DW-WORLD) --[based in (country)]--> (Germany)
+22. (DW-WORLD) --[based in (country, inferred)]--> (German)
+
+
+
+====================================================================================================
+DOCUMENT: DW_1399966
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+Cloudy Skies Ahead for German Growth A group of leading economic experts have given a less-than-
+sunny forecast for Germany's economic growth, as the high euro and surging oil prices dampen the
+modest recovery in the euro zone's biggest economy. In their widely watched autumn report, the
+German government's so-called "Five Wise Men" -- independent economic advisors -- said they were
+expecting the country's gross domestic product (GDP) to expand by just 1.4 percent next year,
+compared with an anticipated 1.8 percent this year. Those figures fall far short of the government's
+official forecasts that put growth at 1.8 percent this year and 1.7 percent next year. Coupled with
+a stark decline in domestic consumer spending and a growing dependency on exports, the slower
+economic growth rate will further burden the already critical state of Germany's public finances.
+High euro, low domestic spending to blame The runaway strength of the euro against the dollar is
+partially to blame for the downturn in the German economy, which is heavily dependent on exports,
+the experts said. "A further rise in the euro would result in risks for growth momentum next year,"
+said the report, which was published on Wednesday. The panel of experts, which actually comprises
+four men and one woman, said that strong export growth this year had "enabled Germany to break out
+of a three-year period of economic stagnation." "But the weakening in growth since this autumn
+emphatically illustrates the vulnerability of a recovery driven primarily by external economic
+factors," the experts said. "While global economic developments remain robust, they will be slowed
+by the rise in oil prices and it is therefore decisive that domestic investment and private
+consumption get on a better footing in Germany," they diagnosed. A modest upturn in equipment
+spending in the second half of this year provided the "first encouraging sign" for a possible
+improvement in domestic demand. "Our prognosis for next year is a gradual revival in domestic demand
+coupled with fundamentally positive impulses from the global economy." Nevertheless, "we're still a
+long way from seeing a sweeping upturn in the domestic economy," the experts said. The modest pace
+of growth will remain more or less unchanged in 2004 and 2005, the report estimated. Public finances
+at risk The absence of a stronger pick-up in the economy also spelled bad news for Germany's public
+finances. "The state of Germany's public finances remains critical," the experts wrote, predicting
+that the German public deficit would breach EU budget rules for the fourth year in a row next year.
+Under the terms of the European Stability and Growth Pact, drawn up in 1997 largely at Germany's
+behest, euro zone countries are prohibited from running up public deficits in excess of 3.0 percent
+of GDP. But the German deficit already breached that level in 2002 and 2003, and is expected to do
+so again this year. German Finance Minister Hans Eichel has pledged to bring the deficit back below
+the 3.0 percent ceiling in 2005. However, the "Five Wise Men" predicted the deficit ratio would
+remain at 3.5 percent again in 2005. In a sign that the government has acknowledged, if not
+accepted, the cloudy forecast, Chancellor Gerhard Schröder said it "won't be easy" to bring the
+public deficit back under 3.0 of GDP next year.
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (16 total):
+----------------------------------------------------------------------------------------------------
+1. Germany [LOC]
+2. European Stability and Growth Pact [MISC]
+3. Hans Eichel [PER]
+4. Gerhard Schröder [PER]
+5. German [LOC]
+6. gross domestic product [MISC]
+7. GDP [MISC]
+8. Wednesday [TIME]
+9. 2004 [TIME]
+10. 2005 [TIME]
+11. EU [ORG]
+12. 1997 [TIME]
+13. 2002 [TIME]
+14. 2003 [TIME]
+15. Finance Minister [MISC]
+16. Chancellor [MISC]
+
+GOLD STANDARD TRIPLES (11 total):
+----------------------------------------------------------------------------------------------------
+1. (Hans Eichel) --[agent of]--> (Germany)
+2. (Hans Eichel) --[citizen of]--> (Germany)
+3. (Hans Eichel) --[citizen of (inferred)]--> (German)
+4. (Hans Eichel) --[minister of]--> (Germany)
+5. (Hans Eichel) --[minister of (inferred)]--> (German)
+6. (Gerhard Schröder) --[agent of]--> (Germany)
+7. (Gerhard Schröder) --[citizen of]--> (Germany)
+8. (Gerhard Schröder) --[citizen of (inferred)]--> (German)
+9. (Gerhard Schröder) --[head of government]--> (Germany)
+10. (Gerhard Schröder) --[head of government (inferred)]--> (German)
+11. (German) --[administrative parent (country)]--> (Germany)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-baseline-no-adapter
+Model: qwen3.5-9b-dwie-baseline-no-adapter | Iteration: 0
+Entity F1: 0.605 | Triple F1: 0.364
+====================================================================================================
+
+✓ MATCHED ENTITIES (13 total):
+----------------------------------------------------------------------------------------------------
+1. Germany [LOC]
+2. GDP [MISC] (aliases: gross domestic product)
+3. Wednesday [TIME]
+4. 2004 [NUM]
+5. 2005 [NUM]
+6. European Stability and Growth Pact [ORG]
+7. 1997 [NUM]
+8. EU [ORG]
+9. 2002 [NUM]
+10. 2003 [NUM]
+11. Hans Eichel [PER]
+12. Gerhard Schröder [PER]
+13. Chancellor [PER]
+
+✗ HALLUCINATED ENTITIES (not in gold) (14 total):
+----------------------------------------------------------------------------------------------------
+1. euro zone [LOC]
+2. Five Wise Men [MISC]
+3. 1.4 percent [NUM]
+4. next year [TIME]
+5. 1.8 percent [NUM]
+6. this year [TIME]
+7. 1.7 percent [NUM]
+8. four men and one woman [NUM]
+9. three-year period [TIME]
+10. this autumn [TIME]
+11. second half of this year [TIME]
+12. 3.0 percent [NUM]
+13. German Finance Minister [PER]
+14. 3.5 percent [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (3 total):
+----------------------------------------------------------------------------------------------------
+1. German [LOC]
+2. gross domestic product [MISC]
+3. Finance Minister [MISC]
+
+ MATCHED TRIPLES (4 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Hans Eichel) --[minister of]--> (Germany)
+2. PRED: (Hans Eichel) --[citizen of]--> (Germany)
+3. PRED: (Gerhard Schröder) --[head of government]--> (Germany)
+4. PRED: (Gerhard Schröder) --[citizen of]--> (Germany)
+
+ HALLUCINATED TRIPLES (not in gold) (7 total):
+----------------------------------------------------------------------------------------------------
+1. (Five Wise Men) --[advisor of]--> (Germany)
+2. (Five Wise Men) --[member of]--> (German government)
+3. (European Stability and Growth Pact) --[law of]--> (EU)
+4. (European Stability and Growth Pact) --[created by]--> (Germany)
+5. (euro zone) --[part of]--> (EU)
+6. (Germany) --[part of]--> (euro zone)
+7. (Germany) --[located in (country)]--> (Europe)
+
+ MISSED TRIPLES (in gold, not extracted) (7 total):
+----------------------------------------------------------------------------------------------------
+1. (Hans Eichel) --[agent of]--> (Germany)
+2. (Hans Eichel) --[citizen of (inferred)]--> (German)
+3. (Hans Eichel) --[minister of (inferred)]--> (German)
+4. (Gerhard Schröder) --[agent of]--> (Germany)
+5. (Gerhard Schröder) --[citizen of (inferred)]--> (German)
+6. (Gerhard Schröder) --[head of government (inferred)]--> (German)
+7. (German) --[administrative parent (country)]--> (Germany)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-two-adapter
+Model: qwen3.5-9b-dwie-two-adapter | Iteration: 0
+Entity F1: 0.650 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (13 total):
+----------------------------------------------------------------------------------------------------
+1. German [LOC]
+2. Germany [LOC]
+3. GDP [MISC]
+4. Wednesday [TIME]
+5. 2004 [TIME]
+6. 2005 [TIME]
+7. EU [ORG]
+8. European Stability and Growth Pact [MISC]
+9. 1997 [TIME]
+10. 2002 [TIME]
+11. 2003 [TIME]
+12. Hans Eichel [PER]
+13. Gerhard Schröder [PER]
+
+✗ HALLUCINATED ENTITIES (not in gold) (11 total):
+----------------------------------------------------------------------------------------------------
+1. euro [MISC]
+2. Five Wise Men [ORG]
+3. 1.4 percent [NUM]
+4. 1.8 percent [NUM]
+5. 1.7 percent [NUM]
+6. dollar [MISC]
+7. four [NUM]
+8. one [NUM]
+9. three-year [TIME]
+10. 3.0 percent [NUM]
+11. 3.5 percent [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (3 total):
+----------------------------------------------------------------------------------------------------
+1. gross domestic product [MISC]
+2. Finance Minister [MISC]
+3. Chancellor [MISC]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (11 total):
+----------------------------------------------------------------------------------------------------
+1. (Hans Eichel) --[agent of]--> (Germany)
+2. (Hans Eichel) --[citizen of]--> (Germany)
+3. (Hans Eichel) --[citizen of (inferred)]--> (German)
+4. (Hans Eichel) --[minister of]--> (Germany)
+5. (Hans Eichel) --[minister of (inferred)]--> (German)
+6. (Gerhard Schröder) --[agent of]--> (Germany)
+7. (Gerhard Schröder) --[citizen of]--> (Germany)
+8. (Gerhard Schröder) --[citizen of (inferred)]--> (German)
+9. (Gerhard Schröder) --[head of government]--> (Germany)
+10. (Gerhard Schröder) --[head of government (inferred)]--> (German)
+11. (German) --[administrative parent (country)]--> (Germany)
+
+
+
+====================================================================================================
+DOCUMENT: DW_1439598
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+Gap Growing Between Poor and Rich A government-commissioned report on the rich-poor divide has found
+that poverty is on the rise in Germany and that the state might in fact be exacerbating it. The gap
+between the rich and poor in Germany has drastically increased since 1998 when the ruling coalition
+government of Social Democrats and Greens took over from its conservative predecessors. That's the
+core finding of a draft study commissioned by Chancellor Gerhard Schröder's government and released
+on Thursday. The draft report minces no words. Poverty is on the rise in what is still considered to
+be one of the richest countries in the world, it says. Children worst affected The situation is
+particularly drastic in Germany’s big cities where children are among those worst affected in
+families with either lower incomes and reduced subsidies or suffering from long-term unemployment. 5
+percent of the households concerned have to make do with less than 60 percent of average earnings,
+which is generally accepted by social scientists in the western world as the definition of poverty.
+This means that these households have fewer than €938 ($1,269) a month at their disposal. 15 percent
+of children up to 14 years of age are registered as being poor, and 19 percent of young people
+between 14 and 19 years of age. German social scientist Klaus Hurrelmann maintains that families and
+particularly single-parent households are not adequately supported by the state. "The social
+situation of many children is getting worse," he said. "Of course the problems that children in rich
+Germany face cannot be compared to those of children in the developing world. However, the
+psychological pressure cannot be overlooked." "Government making people poorer" Faced with an ageing
+population and an overburdened welfare system as a result, the coalition government of Social
+Democrats and Greens has set out to overhaul mechanisms of granting benefits for the needy. Of the
+measures to come into effect as of January next year will be the merging of unemployment and welfare
+benefits at a low level which will see a good proportion of people, first and foremost the long-term
+unemployed, in an even greater financial plight. Barbara Stolterfoht, head of the country’s welfare
+umbrella organization, predicts poverty levels going up even further as a result. "The merging of
+social and unemployment benefits is a good idea, not a bad one," she said. "But, merging this on the
+level of social benefits which is very low and which means poverty is a bad idea." Stolterfoht said
+poverty was bound to be the final outcome. "What this government is doing is just making people
+poorer without giving them work." It's a view shared by Walter Hanesch, a professor of social
+sciences in Darmstadt. He reckons that with an ongoing polarization in society more unrest is
+programmed. essence this means that we’re drifting more and more towards a greater potential of
+social unrest in the country, he said. "It’ll be interesting to see what impact the government’s
+social reforms will have in 2005." Hanesch contended that the merging of unemployment and welfare
+benefits will not be conducive to reducing poverty levels. "On the contrary, some of the poorest –
+particularly the long-term unemployed – will even get poorer.” Rich getting richer? While more and
+more people have to turn over every cent, there’s also an increasing number of people at the other
+side of the spectrum who can afford to spend money like water. 10 percent of people with the highest
+earnings now account for almost half of all net incomes in the country. Some 1.6 million Germans own
+at least half a million euros each, and an unspecified number can proudly call themselves
+billionaires.
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (19 total):
+----------------------------------------------------------------------------------------------------
+1. Germany [LOC]
+2. Gerhard Schröder [PER]
+3. Barbara Stolterfoht [PER]
+4. Walter Hanesch [PER]
+5. 1998 [TIME]
+6. Social Democrats [ORG]
+7. Greens [ORG]
+8. Chancellor [NUM]
+9. Thursday [TIME]
+10. €938 [NUM]
+11. $1,269 [NUM]
+12. German [LOC]
+13. social scientist [MISC]
+14. Klaus Hurrelmann [PER]
+15. January [TIME]
+16. Darmstadt [LOC]
+17. 2005 [TIME]
+18. Germans [LOC]
+19. half a million euros [NUM]
+
+GOLD STANDARD TRIPLES (24 total):
+----------------------------------------------------------------------------------------------------
+1. (Gerhard Schröder) --[agent of]--> (Germany)
+2. (Gerhard Schröder) --[citizen of]--> (Germany)
+3. (Gerhard Schröder) --[citizen of (inferred)]--> (German)
+4. (Gerhard Schröder) --[citizen of (inferred)]--> (Germans)
+5. (Gerhard Schröder) --[head of government]--> (Germany)
+6. (Gerhard Schröder) --[head of government (inferred)]--> (German)
+7. (Gerhard Schröder) --[head of government (inferred)]--> (Germans)
+8. (Barbara Stolterfoht) --[agent of]--> (Germany)
+9. (Barbara Stolterfoht) --[agent of (inferred)]--> (German)
+10. (Barbara Stolterfoht) --[agent of (inferred)]--> (Germans)
+11. (Social Democrats) --[based in (country)]--> (Germany)
+12. (Social Democrats) --[based in (country, inferred)]--> (German)
+13. (Social Democrats) --[based in (country, inferred)]--> (Germans)
+14. (Greens) --[based in (country)]--> (Germany)
+15. (Greens) --[based in (country, inferred)]--> (German)
+16. (Greens) --[based in (country, inferred)]--> (Germans)
+17. (German) --[administrative parent (country)]--> (Germany)
+18. (Klaus Hurrelmann) --[citizen of]--> (Germany)
+19. (Klaus Hurrelmann) --[citizen of (inferred)]--> (German)
+20. (Klaus Hurrelmann) --[citizen of (inferred)]--> (Germans)
+21. (Darmstadt) --[located in (country)]--> (Germany)
+22. (Darmstadt) --[located in (country, inferred)]--> (German)
+23. (Darmstadt) --[located in (country, inferred)]--> (Germans)
+24. (Germans) --[administrative parent (country)]--> (Germany)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-baseline-no-adapter
+Model: qwen3.5-9b-dwie-baseline-no-adapter | Iteration: 0
+Entity F1: 0.714 | Triple F1: 0.114
+====================================================================================================
+
+✓ MATCHED ENTITIES (15 total):
+----------------------------------------------------------------------------------------------------
+1. Germany [LOC]
+2. 1998 [TIME]
+3. Social Democrats [ORG]
+4. Greens [ORG]
+5. Gerhard Schröder [PER]
+6. Thursday [TIME]
+7. €938 [NUM]
+8. $1,269 [NUM]
+9. Klaus Hurrelmann [PER]
+10. January [TIME]
+11. Barbara Stolterfoht [PER]
+12. Walter Hanesch [PER]
+13. Darmstadt [LOC]
+14. 2005 [TIME]
+15. half a million euros [NUM]
+
+✗ HALLUCINATED ENTITIES (not in gold) (8 total):
+----------------------------------------------------------------------------------------------------
+1. western world [LOC]
+2. 15 percent [NUM]
+3. 14 [NUM]
+4. 19 percent [NUM]
+5. 14 [NUM]
+6. 19 [NUM]
+7. 10 percent [NUM]
+8. 1.6 million [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (4 total):
+----------------------------------------------------------------------------------------------------
+1. Chancellor [NUM]
+2. German [LOC]
+3. social scientist [MISC]
+4. Germans [LOC]
+
+ MATCHED TRIPLES (2 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Gerhard Schröder) --[head of government]--> (Germany)
+2. PRED: (Darmstadt) --[located in (country)]--> (Germany)
+
+ HALLUCINATED TRIPLES (not in gold) (9 total):
+----------------------------------------------------------------------------------------------------
+1. (Germany) --[located in (country)]--> (western world)
+2. (Social Democrats) --[member of]--> (ruling coalition government)
+3. (Greens) --[member of]--> (ruling coalition government)
+4. (Gerhard Schröder) --[agent of]--> (Social Democrats)
+5. (Gerhard Schröder) --[agent of]--> (Greens)
+6. (Barbara Stolterfoht) --[head of]--> (welfare umbrella organization)
+7. (Walter Hanesch) --[located in (city/district)]--> (Darmstadt)
+8. (Social Democrats) --[founder of]--> (ruling coalition government)
+9. (Greens) --[founder of]--> (ruling coalition government)
+
+ MISSED TRIPLES (in gold, not extracted) (22 total):
+----------------------------------------------------------------------------------------------------
+1. (Gerhard Schröder) --[agent of]--> (Germany)
+2. (Gerhard Schröder) --[citizen of]--> (Germany)
+3. (Gerhard Schröder) --[citizen of (inferred)]--> (German)
+4. (Gerhard Schröder) --[citizen of (inferred)]--> (Germans)
+5. (Gerhard Schröder) --[head of government (inferred)]--> (German)
+6. (Gerhard Schröder) --[head of government (inferred)]--> (Germans)
+7. (Barbara Stolterfoht) --[agent of]--> (Germany)
+8. (Barbara Stolterfoht) --[agent of (inferred)]--> (German)
+9. (Barbara Stolterfoht) --[agent of (inferred)]--> (Germans)
+10. (Social Democrats) --[based in (country)]--> (Germany)
+11. (Social Democrats) --[based in (country, inferred)]--> (German)
+12. (Social Democrats) --[based in (country, inferred)]--> (Germans)
+13. (Greens) --[based in (country)]--> (Germany)
+14. (Greens) --[based in (country, inferred)]--> (German)
+15. (Greens) --[based in (country, inferred)]--> (Germans)
+16. (German) --[administrative parent (country)]--> (Germany)
+17. (Klaus Hurrelmann) --[citizen of]--> (Germany)
+18. (Klaus Hurrelmann) --[citizen of (inferred)]--> (German)
+19. (Klaus Hurrelmann) --[citizen of (inferred)]--> (Germans)
+20. (Darmstadt) --[located in (country, inferred)]--> (German)
+21. (Darmstadt) --[located in (country, inferred)]--> (Germans)
+22. (Germans) --[administrative parent (country)]--> (Germany)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-two-adapter
+Model: qwen3.5-9b-dwie-two-adapter | Iteration: 0
+Entity F1: 0.739 | Triple F1: 0.065
+====================================================================================================
+
+✓ MATCHED ENTITIES (17 total):
+----------------------------------------------------------------------------------------------------
+1. Germany [LOC]
+2. 1998 [TIME]
+3. Social Democrats [ORG]
+4. Greens [ORG]
+5. Gerhard Schröder [PER]
+6. Thursday [TIME]
+7. €938 [NUM]
+8. $1,269 [NUM]
+9. German [LOC]
+10. Klaus Hurrelmann [PER]
+11. January [TIME]
+12. Barbara Stolterfoht [PER] (aliases: Stolterfoht)
+13. Walter Hanesch [PER] (aliases: Hanesch)
+14. Darmstadt [LOC]
+15. 2005 [TIME]
+16. Germans [LOC]
+17. half a million euros [NUM]
+
+✗ HALLUCINATED ENTITIES (not in gold) (10 total):
+----------------------------------------------------------------------------------------------------
+1. Gap Growing Between Poor and Rich [MISC]
+2. 5 percent [NUM]
+3. 60 percent [NUM]
+4. 15 percent [NUM]
+5. 14 years [TIME]
+6. 19 percent [NUM]
+7. 14 [NUM]
+8. 19 years [TIME]
+9. 10 percent [NUM]
+10. 1.6 million [NUM]
+
+ MISSED ENTITIES (in gold, not extracted) (2 total):
+----------------------------------------------------------------------------------------------------
+1. Chancellor [NUM]
+2. social scientist [MISC]
+
+ MATCHED TRIPLES (2 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Gerhard Schröder) --[citizen of]--> (Germany)
+2. PRED: (Klaus Hurrelmann) --[citizen of]--> (Germany)
+
+ HALLUCINATED TRIPLES (not in gold) (36 total):
+----------------------------------------------------------------------------------------------------
+1. (Germany) --[head of government]--> (Gerhard Schröder)
+2. (Germany) --[ethnic group]--> (Germans)
+3. (Germany) --[head of government]--> (Germans)
+4. (Gerhard Schröder) --[country of citizenship]--> (Germany)
+5. (Gerhard Schröder) --[country of citizenship]--> (German)
+6. (Gerhard Schröder) --[country of citizenship]--> (Germans)
+7. (Gerhard Schröder) --[citizen of]--> (German)
+8. (Gerhard Schröder) --[citizen of]--> (Germans)
+9. (Klaus Hurrelmann) --[country of citizenship]--> (Germany)
+10. (Klaus Hurrelmann) --[country of citizenship]--> (German)
+11. (Klaus Hurrelmann) --[country of citizenship]--> (Germans)
+12. (Klaus Hurrelmann) --[citizen of]--> (German)
+13. (Klaus Hurrelmann) --[citizen of]--> (Germans)
+14. (Barbara Stolterfoht) --[country of citizenship]--> (Germany)
+15. (Barbara Stolterfoht) --[country of citizenship]--> (German)
+16. (Barbara Stolterfoht) --[citizen of]--> (Germany)
+17. (Barbara Stolterfoht) --[country of citizenship]--> (Germans)
+18. (Barbara Stolterfoht) --[citizen of]--> (German)
+19. (Barbara Stolterfoht) --[citizen of]--> (Germans)
+20. (Walter Hanesch) --[country of citizenship]--> (Germany)
+21. (Walter Hanesch) --[country of citizenship]--> (German)
+22. (Walter Hanesch) --[citizen of]--> (Germany)
+23. (Walter Hanesch) --[country of citizenship]--> (Germans)
+24. (Walter Hanesch) --[citizen of]--> (German)
+25. (Walter Hanesch) --[citizen of]--> (Germans)
+26. (Germans) --[located in (country)]--> (Germany)
+27. (Germans) --[country]--> (Germany)
+28. (Germans) --[located in (country)]--> (German)
+29. (Germans) --[country]--> (German)
+30. (Germans) --[located in (country)]--> (Germans)
+31. (Germans) --[country]--> (Germans)
+32. (German) --[head of government]--> (Gerhard Schröder)
+33. (German) --[ethnic group]--> (Germans)
+34. (German) --[head of government]--> (Germans)
+35. (Germans) --[head of government]--> (Gerhard Schröder)
+36. (Germans) --[head of government]--> (Germans)
+
+ MISSED TRIPLES (in gold, not extracted) (22 total):
+----------------------------------------------------------------------------------------------------
+1. (Gerhard Schröder) --[agent of]--> (Germany)
+2. (Gerhard Schröder) --[citizen of (inferred)]--> (German)
+3. (Gerhard Schröder) --[citizen of (inferred)]--> (Germans)
+4. (Gerhard Schröder) --[head of government]--> (Germany)
+5. (Gerhard Schröder) --[head of government (inferred)]--> (German)
+6. (Gerhard Schröder) --[head of government (inferred)]--> (Germans)
+7. (Barbara Stolterfoht) --[agent of]--> (Germany)
+8. (Barbara Stolterfoht) --[agent of (inferred)]--> (German)
+9. (Barbara Stolterfoht) --[agent of (inferred)]--> (Germans)
+10. (Social Democrats) --[based in (country)]--> (Germany)
+11. (Social Democrats) --[based in (country, inferred)]--> (German)
+12. (Social Democrats) --[based in (country, inferred)]--> (Germans)
+13. (Greens) --[based in (country)]--> (Germany)
+14. (Greens) --[based in (country, inferred)]--> (German)
+15. (Greens) --[based in (country, inferred)]--> (Germans)
+16. (German) --[administrative parent (country)]--> (Germany)
+17. (Klaus Hurrelmann) --[citizen of (inferred)]--> (German)
+18. (Klaus Hurrelmann) --[citizen of (inferred)]--> (Germans)
+19. (Darmstadt) --[located in (country)]--> (Germany)
+20. (Darmstadt) --[located in (country, inferred)]--> (German)
+21. (Darmstadt) --[located in (country, inferred)]--> (Germans)
+22. (Germans) --[administrative parent (country)]--> (Germany)
+
+ RELATION LABEL MISMATCHES (11 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (Gerhard Schröder) --[country of citizenship]--> (Germany)
+   GOLD: (Gerhard Schröder) --[agent of]--> (Germany)
+2. PRED: (Gerhard Schröder) --[country of citizenship]--> (German)
+   GOLD: (Gerhard Schröder) --[citizen of (inferred)]--> (German)
+3. PRED: (Gerhard Schröder) --[country of citizenship]--> (Germans)
+   GOLD: (Gerhard Schröder) --[citizen of (inferred)]--> (Germans)
+4. PRED: (Gerhard Schröder) --[citizen of]--> (German)
+   GOLD: (Gerhard Schröder) --[head of government (inferred)]--> (German)
+5. PRED: (Gerhard Schröder) --[citizen of]--> (Germans)
+   GOLD: (Gerhard Schröder) --[head of government (inferred)]--> (Germans)
+6. PRED: (Klaus Hurrelmann) --[citizen of]--> (German)
+   GOLD: (Klaus Hurrelmann) --[citizen of (inferred)]--> (German)
+7. PRED: (Klaus Hurrelmann) --[citizen of]--> (Germans)
+   GOLD: (Klaus Hurrelmann) --[citizen of (inferred)]--> (Germans)
+8. PRED: (Barbara Stolterfoht) --[country of citizenship]--> (Germany)
+   GOLD: (Barbara Stolterfoht) --[agent of]--> (Germany)
+9. PRED: (Barbara Stolterfoht) --[country of citizenship]--> (German)
+   GOLD: (Barbara Stolterfoht) --[agent of (inferred)]--> (German)
+10. PRED: (Barbara Stolterfoht) --[country of citizenship]--> (Germans)
+   GOLD: (Barbara Stolterfoht) --[agent of (inferred)]--> (Germans)
+11. PRED: (Germans) --[country]--> (Germany)
+   GOLD: (Germans) --[administrative parent (country)]--> (Germany)
+
+
+
+====================================================================================================
+DOCUMENT: DW_14739175
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+For drivers in Germany, 2010 was the most expensive year ever Owning and operating a car in Germany
+has never been cheap, but it's never been more expensive than in 2010. German auto club ADAC says
+costs associated with owning a car have risen more than 40 percent since 1995. In 2010, German car
+owners had to pay a high price for their mobility, according to ADAC, which cited record-high fuel
+prices as the major cost factor. "For drivers, 2010 will go down in history as the most costly year
+ever," ADAC said in a statement. High taxes The cost of acquiring and operating a car has risen 42
+percent since 1995, compared to a 24 percent increase in the general cost of living. Due to tax
+increases and higher production costs, fuel prices soared 86 percent over the 15-year period. In
+2010 alone, the average price for a liter of super gasoline was more than 1.40 euros ($1.84) - the
+highest the average price ever. According to ADAC, urban singles spent an average of 3,340 euros on
+their cars in 2000. Five years later, that figure had jumped to 3,900 euros. By the end of 2010,
+their expenses reached 4,380 euros, or 1,000 euros more than a decade earlier. Driving is also
+pricey for four-person families with two cars. According to the automobile club, their annual costs
+have risen 30 percent over the past 10 years from 5,940 euros to 7,740 euros. Taxes account for the
+lion's share of gasoline and diesel prices. The German government's mineral oil and value added
+taxes account for nearly 88 cents of the 1.35-euro price of a liter of fuel. Low toll revenue While
+the German government reaps more revenue year for year from vehicle-related taxes, income generated
+by its highway toll for trucks is expected to fall this year for the first time since the haulage
+charges were introduced in 2005. The government predicts this year's toll revenues will amount to
+4.2 billion euros, down from 4.3 billion euros in 2009. Author: John Blau Editor: Sam Edmonds
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (21 total):
+----------------------------------------------------------------------------------------------------
+1. Germany [LOC]
+2. ADAC [ORG]
+3. 2010 [TIME]
+4. German [LOC]
+5. auto club [MISC]
+6. 1995 [TIME]
+7. 1.40 euros [NUM]
+8. $1.84 [NUM]
+9. 3,340 euros [NUM]
+10. 2000 [TIME]
+11. 3,900 euros [NUM]
+12. 4,380 euros [NUM]
+13. 1,000 euros [NUM]
+14. 5,940 euros [NUM]
+15. 7,740 euros [NUM]
+16. 1.35-euro [NUM]
+17. 2005 [TIME]
+18. 4.2 billion euros [NUM]
+19. 4.3 billion euros [NUM]
+20. 2009 [TIME]
+21. Author: John Blau Editor: Sam Edmonds [MISC]
+
+GOLD STANDARD TRIPLES (3 total):
+----------------------------------------------------------------------------------------------------
+1. (ADAC) --[based in (country)]--> (Germany)
+2. (ADAC) --[based in (country, inferred)]--> (German)
+3. (German) --[administrative parent (country)]--> (Germany)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-baseline-no-adapter
+Model: qwen3.5-9b-dwie-baseline-no-adapter | Iteration: 0
+Entity F1: 0.630 | Triple F1: 0.333
+====================================================================================================
+
+✓ MATCHED ENTITIES (15 total):
+----------------------------------------------------------------------------------------------------
+1. Germany [LOC]
+2. ADAC [ORG] (aliases: German auto club)
+3. 1.40 euros [NUM] (aliases: $1.84)
+4. 2000 [TIME]
+5. 3,340 euros [NUM]
+6. 3,900 euros [NUM]
+7. 4,380 euros [NUM]
+8. 1,000 euros [NUM]
+9. 5,940 euros [NUM]
+10. 7,740 euros [NUM]
+11. 1.35-euro [NUM]
+12. 2005 [TIME]
+13. 4.2 billion euros [NUM]
+14. 4.3 billion euros [NUM]
+15. 2009 [TIME]
+
+✗ HALLUCINATED ENTITIES (not in gold) (16 total):
+----------------------------------------------------------------------------------------------------
+1. 1995 [TIME]
+2. 40 percent [NUM]
+3. 2010 [TIME]
+4. ADAC [ORG]
+5. 42 percent [NUM]
+6. 24 percent [NUM]
+7. 86 percent [NUM]
+8. 15-year [TIME]
+9. 2010 [TIME]
+10. 2010 [TIME]
+11. 30 percent [NUM]
+12. 10 years [TIME]
+13. 88 cents [NUM]
+14. this year [TIME]
+15. John Blau [PER]
+16. Sam Edmonds [PER]
+
+ MISSED ENTITIES (in gold, not extracted) (4 total):
+----------------------------------------------------------------------------------------------------
+1. German [LOC]
+2. auto club [MISC]
+3. $1.84 [NUM]
+4. Author: John Blau Editor: Sam Edmonds [MISC]
+
+ MATCHED TRIPLES (1 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (ADAC) --[based in (country)]--> (Germany)
+
+ HALLUCINATED TRIPLES (not in gold) (2 total):
+----------------------------------------------------------------------------------------------------
+1. (ADAC) --[agency of (inferred)]--> (Germany)
+2. (Germany) --[located in (country)]--> (Germany)
+
+ MISSED TRIPLES (in gold, not extracted) (2 total):
+----------------------------------------------------------------------------------------------------
+1. (ADAC) --[based in (country, inferred)]--> (German)
+2. (German) --[administrative parent (country)]--> (Germany)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-two-adapter
+Model: qwen3.5-9b-dwie-two-adapter | Iteration: 0
+Entity F1: 0.692 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (18 total):
+----------------------------------------------------------------------------------------------------
+1. German [LOC] (aliases: Germany)
+2. 2010 [TIME]
+3. ADAC [ORG] (aliases: German auto club)
+4. 1995 [TIME]
+5. 1.40 euros [NUM]
+6. $1.84 [NUM]
+7. 3,340 euros [NUM]
+8. 2000 [TIME]
+9. 3,900 euros [NUM]
+10. 4,380 euros [NUM]
+11. 1,000 euros [NUM]
+12. 5,940 euros [NUM]
+13. 7,740 euros [NUM]
+14. 1.35-euro [NUM]
+15. 2005 [TIME]
+16. 4.2 billion euros [NUM]
+17. 4.3 billion euros [NUM]
+18. 2009 [TIME]
+
+✗ HALLUCINATED ENTITIES (not in gold) (13 total):
+----------------------------------------------------------------------------------------------------
+1. 40 percent [NUM]
+2. 42 percent [NUM]
+3. 24 percent [NUM]
+4. 86 percent [NUM]
+5. 15-year [TIME]
+6. Five years [TIME]
+7. four-person [NUM]
+8. two [NUM]
+9. 30 percent [NUM]
+10. 10 years [TIME]
+11. 88 cents [NUM]
+12. John Blau [PER]
+13. Sam Edmonds [PER]
+
+ MISSED ENTITIES (in gold, not extracted) (3 total):
+----------------------------------------------------------------------------------------------------
+1. Germany [LOC]
+2. auto club [MISC]
+3. Author: John Blau Editor: Sam Edmonds [MISC]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (2 total):
+----------------------------------------------------------------------------------------------------
+1. (ADAC) --[country]--> (German)
+2. (ADAC) --[located in (country)]--> (German)
+
+ MISSED TRIPLES (in gold, not extracted) (3 total):
+----------------------------------------------------------------------------------------------------
+1. (ADAC) --[based in (country)]--> (Germany)
+2. (ADAC) --[based in (country, inferred)]--> (German)
+3. (German) --[administrative parent (country)]--> (Germany)
+
+ RELATION LABEL MISMATCHES (1 total):
+----------------------------------------------------------------------------------------------------
+1. PRED: (ADAC) --[country]--> (German)
+   GOLD: (ADAC) --[based in (country, inferred)]--> (German)
+
+
+
+====================================================================================================
+DOCUMENT: DW_14745887
+====================================================================================================
+
+ORIGINAL TEXT:
+----------------------------------------------------------------------------------------------------
+Belarus orders international watchdog to close its Minsk office The world's largest regional
+security organization must close its doors in Minsk, after the Belarusian government refused to
+extend its mandate. The OSCE had criticized the election of President Alexander Lukashenko. Belarus
+has ordered the closure of the office of Europe's main rights watchdog, the Organization of Security
+and Cooperation in Europe (OSCE), in Minsk after the body issued a report critical of the December
+election, in which incumbent President Alexander Lukashenko won around 80 percent of votes. "The
+Belarusian side has taken the decision not to continue the operations of the OSCE office in Minsk,"
+Foreign Ministry spokesman Andrei Savinykh said Friday. He added that an evaluation of the OSCE's
+activities in Minsk showed that the mission, which was set up in 2003, had fulfilled its mandate.
+The government has the right to revoke the mission's permit or refuse to renew it. Tense relations
+with West Critics expressed concern that the closure of the OSCE office in Minsk would have negative
+ramifications for Belarus' relationship with its western neighbors. "This will lead to a worsening
+of relations with the European Union and increase the influence of Russia in Belarus," Grigory
+Kostusev, a member of the Belarusian National Front party who opposed Lukashenko, told Reuters news
+agency. Lukashenko, who has ruled Belarus since 1992, has been accused by Western leaders in the
+past of dictatorial rule and suppressing independent media. Germany condemned the OSCE office
+closure, saying the move was another step backwards for democratic rights in the country. "With its
+authoritarian direction, the government in Minsk is separating the country even more from European
+values of freedom," said German Foreign Minister Guido Westerwelle. "We will discuss with our
+partners what consequences are required in the face of the Belarusian government's voluntary policy
+of isolation." In a statement issued Friday evening, the foreign minister of neighboring Lithuania,
+Audronius Azubalis, expressed "deep regret" over Minsk's refusal to extend the mandate of the OSCE
+office. Ongoing detentions Minsk is still holding hundreds of demonstrators who were arrested during
+protests following the December 19 election. Five opposition candidates and 22 activists have been
+charged with organizing mass disorder, which could carry a jail sentence of up to 15 years. Belarus
+is part of the 56-member OSCE, which was set up during the Cold War as a forum for dialogue between
+communist states and the West. The organization is made up of European and Central Asian countries
+as well as the US and Canada. Author: Darren Mara, Sarah Harman (AFP, Reuters) Editor: Nancy Isenson
+----------------------------------------------------------------------------------------------------
+
+GOLD STANDARD ENTITIES (34 total):
+----------------------------------------------------------------------------------------------------
+1. Western [LOC]
+2. Minsk [LOC]
+3. Organization of Security and Cooperation in Europe [ORG]
+4. Alexander Lukashenko [PER]
+5. Belarus [LOC]
+6. Belarusian [LOC]
+7. President [MISC]
+8. Europe [LOC]
+9. December [TIME]
+10. Foreign Ministry [ORG]
+11. spokesman [MISC]
+12. Andrei Savinykh [PER]
+13. Friday [TIME]
+14. 2003 [TIME]
+15. West Critics [MISC]
+16. European Union [ORG]
+17. Russia [LOC]
+18. Grigory Kostusev [PER]
+19. Belarusian National Front [ORG]
+20. Reuters [ORG]
+21. 1992 [TIME]
+22. Germany [LOC]
+23. European [LOC]
+24. German [LOC]
+25. Foreign Minister [MISC]
+26. Guido Westerwelle [PER]
+27. Lithuania [LOC]
+28. Audronius Azubalis [PER]
+29. December 19 [TIME]
+30. Cold War [MISC]
+31. Central Asian [LOC]
+32. US [LOC]
+33. Canada [LOC]
+34. Author: Darren Mara, Sarah Harman (AFP, Reuters) Editor: Nancy Isenson [MISC]
+
+GOLD STANDARD TRIPLES (32 total):
+----------------------------------------------------------------------------------------------------
+1. (Minsk) --[located in (country)]--> (Belarus)
+2. (Minsk) --[located in (country, inferred)]--> (Belarusian)
+3. (Organization of Security and Cooperation in Europe) --[based in (country)]--> (Belarus)
+4. (Organization of Security and Cooperation in Europe) --[based in (country, inferred)]--> (Belarusian)
+5. (Alexander Lukashenko) --[agent of]--> (Belarus)
+6. (Alexander Lukashenko) --[citizen of]--> (Belarus)
+7. (Alexander Lukashenko) --[citizen of (inferred)]--> (Belarusian)
+8. (Alexander Lukashenko) --[head of state]--> (Belarus)
+9. (Alexander Lukashenko) --[head of state (inferred)]--> (Belarusian)
+10. (Belarusian) --[administrative parent (country)]--> (Belarus)
+11. (Foreign Ministry) --[agency of]--> (Belarus)
+12. (Foreign Ministry) --[agency of (inferred)]--> (Belarusian)
+13. (Foreign Ministry) --[based in (country)]--> (Belarus)
+14. (Foreign Ministry) --[based in (country, inferred)]--> (Belarusian)
+15. (Foreign Ministry) --[ministry of]--> (Belarus)
+16. (Andrei Savinykh) --[citizen of]--> (Belarus)
+17. (Andrei Savinykh) --[citizen of (inferred)]--> (Belarusian)
+18. (Andrei Savinykh) --[member of]--> (Foreign Ministry)
+19. (Grigory Kostusev) --[citizen of]--> (Belarus)
+20. (Grigory Kostusev) --[citizen of (inferred)]--> (Belarusian)
+21. (Grigory Kostusev) --[member of]--> (Belarusian National Front)
+22. (Belarusian National Front) --[based in (country)]--> (Belarus)
+23. (Belarusian National Front) --[based in (country, inferred)]--> (Belarusian)
+24. (German) --[administrative parent (country)]--> (Germany)
+25. (Guido Westerwelle) --[agent of]--> (Germany)
+26. (Guido Westerwelle) --[citizen of]--> (Germany)
+27. (Guido Westerwelle) --[citizen of (inferred)]--> (German)
+28. (Guido Westerwelle) --[minister of]--> (Germany)
+29. (Guido Westerwelle) --[minister of (inferred)]--> (German)
+30. (Audronius Azubalis) --[agent of]--> (Lithuania)
+31. (Audronius Azubalis) --[citizen of]--> (Lithuania)
+32. (Audronius Azubalis) --[minister of]--> (Lithuania)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-baseline-no-adapter
+Model: qwen3.5-9b-dwie-baseline-no-adapter | Iteration: 0
+Entity F1: 0.656 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (20 total):
+----------------------------------------------------------------------------------------------------
+1. Minsk [LOC]
+2. Belarus [ORG] (aliases: Belarusian government, government in Minsk)
+3. OSCE [ORG] (aliases: Organization of Security and Cooperation in Europe, Europe's main rights watchdog, international watchdog, the body, the mission, the organization)
+4. Alexander Lukashenko [PER] (aliases: President Alexander Lukashenko, incumbent President, Lukashenko)
+5. December [TIME]
+6. Andrei Savinykh [PER]
+7. Friday [TIME]
+8. 2003 [NUM]
+9. European Union [ORG] (aliases: EU)
+10. Russia [ORG]
+11. Grigory Kostusev [PER]
+12. Belarusian National Front [ORG]
+13. Reuters [ORG] (aliases: Reuters news agency)
+14. 1992 [NUM]
+15. Germany [ORG]
+16. Guido Westerwelle [PER] (aliases: German Foreign Minister)
+17. Lithuania [ORG] (aliases: neighboring Lithuania)
+18. Audronius Azubalis [PER] (aliases: foreign minister of neighboring Lithuania)
+19. December 19 [TIME]
+20. Cold War [MISC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (7 total):
+----------------------------------------------------------------------------------------------------
+1. Western neighbors [MISC]
+2. 15 years [NUM]
+3. 56 [NUM]
+4. Darren Mara [PER]
+5. Sarah Harman [PER]
+6. AFP [ORG]
+7. Nancy Isenson [PER]
+
+ MISSED ENTITIES (in gold, not extracted) (14 total):
+----------------------------------------------------------------------------------------------------
+1. Western [LOC]
+2. Belarusian [LOC]
+3. President [MISC]
+4. Europe [LOC]
+5. Foreign Ministry [ORG]
+6. spokesman [MISC]
+7. West Critics [MISC]
+8. European [LOC]
+9. German [LOC]
+10. Foreign Minister [MISC]
+11. Central Asian [LOC]
+12. US [LOC]
+13. Canada [LOC]
+14. Author: Darren Mara, Sarah Harman (AFP, Reuters) Editor: Nancy Isenson [MISC]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (32 total):
+----------------------------------------------------------------------------------------------------
+1. (Minsk) --[located in (country)]--> (Belarus)
+2. (Minsk) --[located in (country, inferred)]--> (Belarusian)
+3. (Organization of Security and Cooperation in Europe) --[based in (country)]--> (Belarus)
+4. (Organization of Security and Cooperation in Europe) --[based in (country, inferred)]--> (Belarusian)
+5. (Alexander Lukashenko) --[agent of]--> (Belarus)
+6. (Alexander Lukashenko) --[citizen of]--> (Belarus)
+7. (Alexander Lukashenko) --[citizen of (inferred)]--> (Belarusian)
+8. (Alexander Lukashenko) --[head of state]--> (Belarus)
+9. (Alexander Lukashenko) --[head of state (inferred)]--> (Belarusian)
+10. (Belarusian) --[administrative parent (country)]--> (Belarus)
+11. (Foreign Ministry) --[agency of]--> (Belarus)
+12. (Foreign Ministry) --[agency of (inferred)]--> (Belarusian)
+13. (Foreign Ministry) --[based in (country)]--> (Belarus)
+14. (Foreign Ministry) --[based in (country, inferred)]--> (Belarusian)
+15. (Foreign Ministry) --[ministry of]--> (Belarus)
+16. (Andrei Savinykh) --[citizen of]--> (Belarus)
+17. (Andrei Savinykh) --[citizen of (inferred)]--> (Belarusian)
+18. (Andrei Savinykh) --[member of]--> (Foreign Ministry)
+19. (Grigory Kostusev) --[citizen of]--> (Belarus)
+20. (Grigory Kostusev) --[citizen of (inferred)]--> (Belarusian)
+21. (Grigory Kostusev) --[member of]--> (Belarusian National Front)
+22. (Belarusian National Front) --[based in (country)]--> (Belarus)
+23. (Belarusian National Front) --[based in (country, inferred)]--> (Belarusian)
+24. (German) --[administrative parent (country)]--> (Germany)
+25. (Guido Westerwelle) --[agent of]--> (Germany)
+26. (Guido Westerwelle) --[citizen of]--> (Germany)
+27. (Guido Westerwelle) --[citizen of (inferred)]--> (German)
+28. (Guido Westerwelle) --[minister of]--> (Germany)
+29. (Guido Westerwelle) --[minister of (inferred)]--> (German)
+30. (Audronius Azubalis) --[agent of]--> (Lithuania)
+31. (Audronius Azubalis) --[citizen of]--> (Lithuania)
+32. (Audronius Azubalis) --[minister of]--> (Lithuania)
+
+====================================================================================================
+MODEL/RUN: FINETUNING/results_qwen3.5-9b-dwie-two-adapter
+Model: qwen3.5-9b-dwie-two-adapter | Iteration: 0
+Entity F1: 0.789 | Triple F1: 0.000
+====================================================================================================
+
+✓ MATCHED ENTITIES (28 total):
+----------------------------------------------------------------------------------------------------
+1. Belarus [LOC]
+2. Minsk [LOC]
+3. Belarusian [LOC]
+4. OSCE [ORG] (aliases: Organization of Security and Cooperation in Europe)
+5. Alexander Lukashenko [PER] (aliases: Lukashenko)
+6. Europe [LOC]
+7. December [TIME]
+8. Andrei Savinykh [PER]
+9. Friday [TIME]
+10. 2003 [TIME]
+11. West Critics [ORG]
+12. European Union [ORG]
+13. Russia [LOC]
+14. Grigory Kostusev [PER]
+15. Belarusian National Front [ORG]
+16. Reuters [ORG]
+17. 1992 [TIME]
+18. Western [LOC]
+19. Germany [LOC]
+20. German [LOC]
+21. Guido Westerwelle [PER]
+22. Lithuania [LOC]
+23. Audronius Azubalis [PER]
+24. December 19 [TIME]
+25. Cold War [MISC]
+26. Central Asian [LOC]
+27. US [LOC]
+28. Canada [LOC]
+
+✗ HALLUCINATED ENTITIES (not in gold) (9 total):
+----------------------------------------------------------------------------------------------------
+1. 80 percent [NUM]
+2. Five [NUM]
+3. 22 [NUM]
+4. 15 years [TIME]
+5. 56-member [NUM]
+6. Darren Mara [PER]
+7. Sarah Harman [PER]
+8. AFP [ORG]
+9. Nancy Isenson [PER]
+
+ MISSED ENTITIES (in gold, not extracted) (6 total):
+----------------------------------------------------------------------------------------------------
+1. President [MISC]
+2. Foreign Ministry [ORG]
+3. spokesman [MISC]
+4. European [LOC]
+5. Foreign Minister [MISC]
+6. Author: Darren Mara, Sarah Harman (AFP, Reuters) Editor: Nancy Isenson [MISC]
+
+ MATCHED TRIPLES (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ HALLUCINATED TRIPLES (not in gold) (0 total):
+----------------------------------------------------------------------------------------------------
+(none)
+
+ MISSED TRIPLES (in gold, not extracted) (32 total):
+----------------------------------------------------------------------------------------------------
+1. (Minsk) --[located in (country)]--> (Belarus)
+2. (Minsk) --[located in (country, inferred)]--> (Belarusian)
+3. (Organization of Security and Cooperation in Europe) --[based in (country)]--> (Belarus)
+4. (Organization of Security and Cooperation in Europe) --[based in (country, inferred)]--> (Belarusian)
+5. (Alexander Lukashenko) --[agent of]--> (Belarus)
+6. (Alexander Lukashenko) --[citizen of]--> (Belarus)
+7. (Alexander Lukashenko) --[citizen of (inferred)]--> (Belarusian)
+8. (Alexander Lukashenko) --[head of state]--> (Belarus)
+9. (Alexander Lukashenko) --[head of state (inferred)]--> (Belarusian)
+10. (Belarusian) --[administrative parent (country)]--> (Belarus)
+11. (Foreign Ministry) --[agency of]--> (Belarus)
+12. (Foreign Ministry) --[agency of (inferred)]--> (Belarusian)
+13. (Foreign Ministry) --[based in (country)]--> (Belarus)
+14. (Foreign Ministry) --[based in (country, inferred)]--> (Belarusian)
+15. (Foreign Ministry) --[ministry of]--> (Belarus)
+16. (Andrei Savinykh) --[citizen of]--> (Belarus)
+17. (Andrei Savinykh) --[citizen of (inferred)]--> (Belarusian)
+18. (Andrei Savinykh) --[member of]--> (Foreign Ministry)
+19. (Grigory Kostusev) --[citizen of]--> (Belarus)
+20. (Grigory Kostusev) --[citizen of (inferred)]--> (Belarusian)
+21. (Grigory Kostusev) --[member of]--> (Belarusian National Front)
+22. (Belarusian National Front) --[based in (country)]--> (Belarus)
+23. (Belarusian National Front) --[based in (country, inferred)]--> (Belarusian)
+24. (German) --[administrative parent (country)]--> (Germany)
+25. (Guido Westerwelle) --[agent of]--> (Germany)
+26. (Guido Westerwelle) --[citizen of]--> (Germany)
+27. (Guido Westerwelle) --[citizen of (inferred)]--> (German)
+28. (Guido Westerwelle) --[minister of]--> (Germany)
+29. (Guido Westerwelle) --[minister of (inferred)]--> (German)
+30. (Audronius Azubalis) --[agent of]--> (Lithuania)
+31. (Audronius Azubalis) --[citizen of]--> (Lithuania)
+32. (Audronius Azubalis) --[minister of]--> (Lithuania)
+
+
+

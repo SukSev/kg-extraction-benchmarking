@@ -1,0 +1,55 @@
+# Python bytecode and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Editors / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# API keys and secrets
+*.key
+secrets.yaml
+config.local.yaml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Test and type-checking artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+
+# Logs
+logs/
+*.log
+
+# Project specific (cache)
+cache/
